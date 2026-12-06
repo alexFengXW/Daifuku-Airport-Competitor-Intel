@@ -1,64 +1,76 @@
-# 德利 · 大福航空竞品观察
+# 德利 · 大福机场竞品情报
 
-以 **CIMC｜pteris** 标识呈现的独立竞品研究平台，研究对象为 Daifuku / Daifuku Airport Technologies 在机场行李处理系统（BHS）、自助托运、托运行李安检、旅客安检、机场软件和设备运维中的公开业务。**这不是大福官方页面，也不是招标监控服务。**
+**独立研究，不是大福官方站点。** 使用用户提供的 CIMC｜pteris 标识。站点按三个独立页面组织：
 
-资料快照：**2026-12-06（Asia/Shanghai）**。当前包含 **10 个研究参数、24 条研究发现、30 个可追溯来源、8 个待验证问题**。所有事实和金额均应以链接所指原文及其时间范围为准。
+1. [了解大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/)：项目地图、地区、财务口径、登记股东、机场业务收购链、项目伙伴。
+2. [追踪大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/tracking.html)：逐机场台账、当前待核线索、有效链接、轮巡优先级和频率。
+3. [大福 × Pteris](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/comparison.html)：同一维度的双方证据与待验证的竞争判断。
 
-## 快速浏览
+**2026-12-06 首轮快照：22 个逐机场项目样本、12 个国家和中国台湾地区、57 条来源链接、6 个追踪事项、6 组竞争对比。** 地图为可追溯样本，而非大福完整客户名单。大福自述 500 多座机场安装量，但没有公开逐国完整列表。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
 
-- [在线私有预览](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site)：仅按当前 Site 访问设置开放；静态源码在 [`dist/`](dist/)。
-- 本地预览：在项目根目录运行 `python3 -m http.server 8000 -d dist`，打开 `http://localhost:8000/`。直接用 `file://` 打开会受到浏览器对 `fetch('data.json')` 的限制。
-- 完整数据：[`dist/data.json`](dist/data.json)。页面可按研究领域、证据性质、关键词筛选；点击卡片查阅原文，页面顶部可下载数据快照。
+仓库私有，站点沿用原有私有访问设置。未经用户授权，请不要公开竞争研究、Logo 或访问链接。
 
-## 如何阅读这份竞品调研
+## 已落地的数据
 
-| 参数 | 要解决的问题 | 当前发现与下一步 |
+| 维度 | 数据点 | 可用边界 |
 | --- | --- | --- |
-| 业务边界与归属 | 自有产品、系统集成、跨品牌设备维保怎么区分？ | 官网确认 PBB/GSE 维保；**未据此确认自有整桥制造**。查产品型录与授标包。 |
-| BHS 全链路覆盖 | 从托运、安检、分拣、EBS 到到达提取覆盖什么？ | 核对 Drop-UX、Bag-UX、ST100、BTS、EBS、MIT 及整线交付。 |
-| 性能与可靠性 | 宣传值对应什么场景？ | BTS 最高 36 km/h、TTS 可用率超过 99.9% 为厂商宣称；求验收测试、峰值 bags/h 和 SLA。 |
-| 软件、控制与数据 | 软件如何与机械、EDS 和航司联动？ | 分清 Airflow / WebbView / Smartflow / Sym3 与 AODB/FIDS 的用途，补齐接口和故障切换资料。 |
-| 安检与跨界集成 | 托运行李安检、旅客安检和 CT 主机责任如何划分？ | Scarabee CPSS 集成 Smiths CT；项目级 EDS 厂商仍需单独查。 |
-| 项目与交付 | 项目是什么阶段、实际范围和金额口径？ | 关西、SEA BOP2、KLIA2、MIA、IAH、墨尔本、JAL 等案例记录到航站楼与工艺环节。 |
-| 区域与产能 | 生产地与项目地有何关系？ | 年报列机场业务生产在美国、英国、马来西亚；不能由集团办公室推定 BHS 授标。 |
-| 经营规模与商业模式 | Airport 收入和 BHS 收入是同一口径吗？ | **不是。** FY2025 Airport 行业收入 76,853 百万日元；2026 年 1–9 月 65,244 百万日元。 |
-| 伙伴与竞争接口 | 总包、CT 厂商、运维商各承担什么？ | 在各项目核对合同主体、伙伴、第三方主机品牌和长期服务约束。 |
-| 最新信号与缺口 | 哪些变化可影响下一轮竞争研判？ | 2026 年关西访谈是较新案例；开放招标须另查采购人原公告。 |
+| 财务 | FY2025 集团营业利润率 **15.3%**；2026 年 1–9 月 **15.1%** | 集团合并口径，不能代表 BHS 项目利润率。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=2) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6) |
+| 机场行业收入 | FY2025 **¥76,853 百万**；2026 年 1–9 月 **¥65,244 百万** | 按客户行业拆分收入，不含对应行业利润。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=30) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf#page=22) |
+| 战略 | 北美继续扩张；亚洲、欧洲建立增长基础；运输系统技术和机场数字化 | 公司 2026 版战略原文，不是已取得订单。[公司概览](https://www.daifuku.com/ir/assets/profile2026_en.pdf#page=5) |
+| 股东 | 日本主信托银行信托账户 13.76%；日本托管银行信托账户 8.65%；瑞穗银行 2.49% | 2026-06-30 的登记股东，托管账户不等于单一最终受益人。[股东表](https://www.daifuku.com/ir/stock/info/) |
+| 项目 | SEA BOP2、MIA、IAH、LGA、KIX、WUH、KLIA2、ATH、ORY 等 | 每个卡片保留航站楼/范围/阶段日期/原文；金额写明合同额还是项目投资。 |
+| 伙伴 | Smiths Detection、SITA、IPC Lydon、VECA、Hensel Phelps、Babbage | 仅有项目级技术/集成/分包/总包关系；不是全球采购份额排名。 |
 
-更多逐项核查方法与搜寻词见 [`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md)。
+**近期重点复核：** SEA BOP3 的业主项目继续推进，Port of Seattle 公示的 GC/CM 总包为 Hensel Phelps；大福完成 BOP2，但本轮没有公开材料证明它已获 BOP3 BHS 分包。不能把旧项目自动转成新合同。[业主进度](https://www.portseattle.org/projects/baggage-handling-system-optimization) · [总包合同](https://hosting.portseattle.org/contractsweb/ConDetailsPage.aspx?id=MC-0321114)
 
-## 第一轮有出处的结论
+Pteris 的 2025 济南 T2/GTC BHS 中标额约人民币 5.57 亿元；其官网披露 PBB 供货。大福官网可证实多品牌 PBB 维保，本轮未证实自产整桥。双方项目量厂商统计口径不同，不能直接作市场份额计算。[济南项目](https://www.cimc-tdholding.com/en/news/info_itemid_180_lcid_21.html) · [Pteris 业务](https://pterisglobal.com/about-us/) · [大福 PBB 维保](https://daifukuatec.com/airport-technologies/operations-maintenance/passenger-boarding-bridges)
 
-1. **整线能力是明确定位。** 大福机场业务页面覆盖 BHS、旅客安检、机场运营软件和 O&M，BHS 页面自述覆盖全球 500 多座机场；这不是市场份额，也不代表每座机场均采购完整 BHS。 [机场业务](https://www.daifuku.com/solution/airport/) · [BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
-2. **软硬件协同是应研究的竞争点。** Airflow / WebbView 用于 BHS 控制，Smartflow 用于全站路由，Sym3 是可视化软件；rapidsuite 属于机场运营系统，不能合并为一个产品。 [控制系统](https://daifukuatec.com/airport-technologies/baggage-handling-systems/control-systems) · [软件](https://daifukuatec.com/airport-technologies/baggage-software-solutions) · [机场运营系统](https://daifukuatec.com/airport-technologies/airport-operation-systems)
-3. **在役机场改造有具体案例。** 关西机场 T1 的客户访谈披露多层冗余、RFID 托盘追踪、EBS 与 1.8 米长件混流；BHS 更新于 2026 年 4 月基本完成，航站楼改造于同年 6 月完成。 [客户访谈，2026-11-19](https://www.daifuku.com/jp/daifuku-square/article/002148/)
-4. **财务必须按口径使用。** FY2025 财报 Airport 行业销售为 76,853 百万日元；2026 年 1–9 月同口径 65,244 百万日元，对应 2025 年同期 53,684 百万日元，按表中数据算约增长 21.5%。这不是单独披露的 BHS 收入或机场业务利润。 [FY2025 财报](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf) · [FY2026 Q3 财报](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf)
-5. **PBB 目前证实的是维保角色。** 大福列明维护多个 PBB 品牌及其相关 PCA/GPU/供水设备；不能据此写成大福自产旅客登机桥。 [PBB 维保](https://daifukuatec.com/airport-technologies/operations-maintenance/passenger-boarding-bridges)
+## 数据结构与更新
 
-项目金额边界：SEA BOP2 案例提到的 **1.9 亿美元 BHS 投资额**、MIA 的 **1.03 亿美元投资额**及 IAH 的 **3,800 万美元 BHS 投资额**，都不自动等于大福合同额；KLIA2 案例则明确称 **5,000 万美元合同额**。每条条目均保留原始出处和注意事项。
+`data/daifuku_intel.sqlite3` 是**持续跟踪的规范数据源**。`sources` 表存储 URL、发布方、主题、国家、优先级、`frequency_days`、启用状态、访问状态、最后检查时间；`checks` 追加每次检查的结果和变化前后状态。`projects`、`partners`、`facts`、`signals`、`comparisons` 存储有来源编号的研究结果。结构见 [`data/schema.sql`](data/schema.sql)。
 
-## 文件结构
+`dist/intel.json` 是从数据库导出的**只读站点快照**，不是第二份手工维护的真相。`dist/world-110m-lite.json` 是 Natural Earth 1:110m 世界边界的简化版本，来自 [datasets/geo-boundaries-world-110m](https://github.com/datasets/geo-boundaries-world-110m)（PDDL），只作底图，地点用近似坐标。旧版 `dist/data.json` 留作首轮证据档案；它不是后续更新的数据库基准。
 
-```text
-.
-├── .openai/hosting.json        # 私有 Site 部署身份；复制到别的 Site 前需重新注册
-├── README.md                   # 研究摘要与使用说明
-├── RESEARCH_PLAYBOOK.md       # 参数、核查口径和后续调研任务
-└── dist/
-    ├── index.html              # 静态研究界面
-    ├── app.js                  # 搜索、筛选、证据详情
-    ├── styles.css              # 响应式界面
-    ├── data.json               # 10 参数 / 24 发现 / 30 来源 / 8 缺口
-    └── assets/                 # 用户提供的 CIMC｜pteris Logo 与自制图标
+```bash
+python3 scripts/export_snapshot.py
+python3 -m json.tool dist/intel.json > /dev/null
+node --check dist/app.js
+python3 -m http.server 8000 -d dist
 ```
 
-没有服务端数据库或自动抓取。更新内容时编辑 `dist/data.json`，为新增 `finding` 填写独立 ID、`parameter`、`area`、`tier`、`summary`、`detail`、`implication`、`sources`；`sources` 必须指向 `sources` 数组中的原始网址。随后校验 JSON、逐个打开新增来源、核对日期和金额口径，再提交新的版本。不要以缺失消息推定项目没有变化。
+直接用 `file://` 打开页面会阻止 `fetch()` 读取数据，请通过本地静态服务器或线上站点访问。第一次建库可运行 `python3 scripts/seed_initial.py`，但**该脚本检测到已有数据库就拒绝覆盖**。后续只在最新 SQLite 上执行增量变更，并用 `scripts/log_check.py SOURCE_ID outcome "检查摘要"` 追加检查记录；数据改变时还需在同一事务中更新关联项目与信号，然后重新导出。
 
-## 证据与使用边界
+下一次轮巡的到期条件示例：
 
-- “厂商自述”是找到了厂商原文，**不是独立验收**。例如可用率、能耗和设备速度在未取得工况与第三方数据前，只保留为产品主张。
-- “客户访谈”由厂商站点刊载，即使引述业主，仍可继续寻找业主独立资料。
-- “分析推断”是我们基于多条来源形成的研究判断，页面会标明性质。
-- 只记录有实证的机场、航站楼和项目范围；不将机场建设新闻泛化成 BHS 招标，也不将第三方招标聚合站当成授标依据。
-- 现有样本偏向公开英文/日文的一手案例，**尚不足以判断中东、中亚、东欧的真实覆盖、当地代理或市占率**。
-- Logo 来自用户提供的项目素材。这个仓库不授权第三方重用 CIMC｜pteris 或 Daifuku 商标；页面仅使用前者作为研究方标识，并未使用大福官方 Logo。
+```sql
+SELECT id, title, url, priority, frequency_days, last_checked
+FROM sources
+WHERE active=1 AND (last_checked IS NULL OR date(last_checked, '+' || frequency_days || ' days') <= date('now'))
+ORDER BY priority, COALESCE(last_checked, '0000-01-01'), id;
+```
+
+`TRACKING_TASK_PROMPT.md` 是可直接粘贴进 ChatGPT 定时任务的完整说明。**目前尚未创建定时任务，也没有自动爬取或实时数据库 API。** 每次定时任务需要读取 GitHub main 最新 SQLite，核对到期来源、记录日志、生成快照，然后同步 GitHub 和私有站点。请不要用 `seed_initial.py`、旧附件或旧 JSON 回滚较新的数据库。
+
+## 研究边界
+
+- 项目“已交付”是历史业绩，“阶段待核实”不得解释为在建或可投标。业主公告优先于厂商案例；供应商自述的性能和装机量仍要独立验证。
+- `Airport` 行业收入和集团利润率来自不同披露维度，不能相除得出 Airport/BHS 利润率。合同总额、项目总投资和收入确认也须分别记录。
+- 旅客安检 CPSS 与托运行李安检 BHS 是不同采购包；PBB 制造与多品牌 PBB 运维是不同业务。
+- 供应商清单目前仅能证明披露过的项目关系。PLC、电机、输送件、EDS 等全球主要采购商及份额未由公开资料核实，不能编造。
+- 更多字段、来源优先级和补查计划见 [`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md)。
+
+## 文件
+
+```text
+data/schema.sql                 SQL 结构
+data/daifuku_intel.sqlite3     持续更新的数据库（GitHub main 版本为准）
+scripts/seed_initial.py        仅首次初始化，拒绝覆盖
+scripts/log_check.py           追加资源检查记录
+scripts/export_snapshot.py     校验关系并导出站点 JSON
+dist/index.html                了解大福及地图
+dist/tracking.html             追踪项目和资源
+dist/comparison.html           大福 × Pteris 对比
+dist/intel.json                数据库生成快照
+dist/world-110m-lite.json      Natural Earth 简化底图
+dist/data.json                 首轮旧档案（只读保留）
+```

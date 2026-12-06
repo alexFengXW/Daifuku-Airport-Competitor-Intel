@@ -1,0 +1,98 @@
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE IF NOT EXISTS sources (
+  id TEXT PRIMARY KEY,
+  url TEXT NOT NULL UNIQUE CHECK (url LIKE 'https://%'),
+  title TEXT NOT NULL,
+  publisher TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  category TEXT NOT NULL,
+  country_code TEXT,
+  priority INTEGER NOT NULL DEFAULT 2 CHECK (priority BETWEEN 1 AND 3),
+  frequency_days INTEGER NOT NULL DEFAULT 30 CHECK (frequency_days > 0),
+  active INTEGER NOT NULL DEFAULT 1 CHECK (active IN (0, 1)),
+  access_status TEXT NOT NULL DEFAULT 'open' CHECK (access_status IN ('open','blocked','review')),
+  first_seen TEXT NOT NULL,
+  last_checked TEXT,
+  last_change TEXT,
+  note TEXT NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS projects (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  airport TEXT NOT NULL,
+  iata TEXT,
+  country_code TEXT NOT NULL,
+  country TEXT NOT NULL,
+  region TEXT NOT NULL,
+  latitude REAL NOT NULL CHECK (latitude BETWEEN -90 AND 90),
+  longitude REAL NOT NULL CHECK (longitude BETWEEN -180 AND 180),
+  category TEXT NOT NULL CHECK (category IN ('BHS','自助托运','旅客安检','综合')),
+  scope TEXT NOT NULL,
+  stage TEXT NOT NULL CHECK (stage IN ('已交付','已授标','实施中','阶段待核实')),
+  stage_asof TEXT NOT NULL,
+  milestone TEXT NOT NULL,
+  metric TEXT NOT NULL DEFAULT '',
+  amount TEXT NOT NULL DEFAULT '',
+  amount_basis TEXT NOT NULL DEFAULT '',
+  caveat TEXT NOT NULL DEFAULT '',
+  source_ids TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS partners (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  role TEXT NOT NULL,
+  project TEXT NOT NULL,
+  relationship TEXT NOT NULL,
+  caveat TEXT NOT NULL,
+  source_ids TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS facts (
+  id TEXT PRIMARY KEY,
+  group_key TEXT NOT NULL,
+  label TEXT NOT NULL,
+  value TEXT NOT NULL,
+  context TEXT NOT NULL,
+  asof TEXT NOT NULL,
+  source_ids TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS signals (
+  id TEXT PRIMARY KEY,
+  event_date TEXT NOT NULL,
+  priority TEXT NOT NULL CHECK (priority IN ('高','中','低')),
+  status TEXT NOT NULL CHECK (status IN ('待核实','跟进中','已确认','已关闭')),
+  topic TEXT NOT NULL,
+  title TEXT NOT NULL,
+  summary TEXT NOT NULL,
+  next_action TEXT NOT NULL,
+  source_ids TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS comparisons (
+  id TEXT PRIMARY KEY,
+  dimension TEXT NOT NULL,
+  daifuku TEXT NOT NULL,
+  pteris TEXT NOT NULL,
+  readout TEXT NOT NULL,
+  confidence TEXT NOT NULL,
+  source_ids TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS checks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  source_id TEXT NOT NULL REFERENCES sources(id),
+  checked_at TEXT NOT NULL,
+  outcome TEXT NOT NULL CHECK (outcome IN ('unchanged','changed','blocked','closed','error')),
+  observed_date TEXT,
+  summary TEXT NOT NULL,
+  previous_state TEXT,
+  new_state TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_sources_due ON sources(active, priority, last_checked, frequency_days);
+CREATE INDEX IF NOT EXISTS idx_checks_source_date ON checks(source_id, checked_at DESC);
+CREATE INDEX IF NOT EXISTS idx_projects_region ON projects(region, country_code);

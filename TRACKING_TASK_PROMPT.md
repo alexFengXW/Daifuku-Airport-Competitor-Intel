@@ -1,0 +1,16 @@
+# 定时任务提示词：大福机场竞品情报更新
+
+建议设置为工作日或每日运行。范围只限 Daifuku / Daifuku Airport Technologies 在机场 BHS、自助托运、旅客安检、机场运营软件、O&M、PBB/GSE 维保，以及与 Pteris 有直接可比性的项目与披露。
+
+请维护私有 GitHub 仓库 `alexFengXW/Daifuku-Airport-Competitor-Intel` 的 `main`，以及现有私有站点 `appgprj_6b15693df50c8191ac5e2f770b203efd`。首先读取 **main 最新** `README.md`、`data/schema.sql`、`data/daifuku_intel.sqlite3`、`scripts/export_snapshot.py`、`dist/intel.json` 和三个 HTML 页面。检查提交版本、数据库完整性与上次检查记录。旧附件、`dist/data.json` 和 `scripts/seed_initial.py` 只能作为历史资料，不能覆盖较新的 SQLite。
+
+每轮执行：
+
+1. 查询 `sources` 所有 `active=1` 且 `last_checked IS NULL` 或 `last_checked + frequency_days` 已到期的资源，按 `priority`、最久未查、ID 排序。**完整处理本轮所有到期资源**；若平台限制导致无法查完，在结果中明确列出未核数量和 ID，不能宣称完成轮巡。
+2. 逐条访问原始发布方，并交叉核对机场业主、政府采购、财报、集团公告、承包商、技术伙伴的材料。先记录消息的**发生日期**和发布/更新日期，再判断是否为 BHS 或航空设备相关的实质变化。验证码、付费墙、登录或不可访问时记录 `blocked` / `error`，不要编造内容。
+3. 对每条资源在 `checks` 追加时间、outcome、摘要和必要的前后状态；更新 `sources.last_checked`、`last_change`、`access_status`。新资料先去重 URL 再加入 `sources`。发生变化时按证据更新 `projects`、`partners`、`facts`、`signals`、`comparisons`，注明阶段截至日期、金额性质、来源 ID。历史项目不能自动变成当前开放招标。
+4. 特别核查大福 Airport 行业收入与集团营业利润率的披露口径，北美 BHS 改造进展，亚洲/欧洲新增合同，Scarabee/Smiths 旅客安检项目，以及 Pteris 在同一机场或同一采购包的参与情况。重点跟进 SEA BOP3 的 BHS 包实际承包方；已知 GC/CM 总包为 Hensel Phelps，不代表大福获得 BHS 分包。
+5. 在同一最新数据库上提交增量修改，运行 `PRAGMA integrity_check`、`python3 scripts/export_snapshot.py`、`python3 -m json.tool dist/intel.json`、`node --check dist/app.js`，核对地图的国家/地区和项目数、所有来源 ID 与 URL。将 SQLite、导出 JSON、必要页面/README 更新到 GitHub `main`，并从同一版本更新私有站点。发布失败时如实报告 GitHub 与站点各自状态，不要说两者已同步。
+6. 回报本轮：核查总数、变更/无变更/受限数、新增资源数、重要项目变化、仍未核项、GitHub commit 与站点版本。每条新事实附原始链接。缺乏证据的字段留空或明确标待核实；不编造覆盖国、市占率、供应商份额或 BHS 利润率。
+
+项目位置、频率及研究边界以当次 `main` 为准；不要以此提示词中的旧数量替代数据库现状。
