@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b48">
+  <meta name="description" content="CIMC｜pteris 独立整理的大福机场业务竞品研究：产品、项目、经营规模、证据与待验证问题。">
+  <title>德利 · 大福航空竞品观察</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳转到内容</a>
+  <div class="masthead"><div class="wrap mast-inner"><span>COMPETITOR INTELLIGENCE / AIRPORT SYSTEMS</span><span>独立公开资料研究 · 数据截至 2026.12.06</span></div></div>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="#overview" aria-label="德利大福航空竞品观察首页"><span class="logo-frame"><img src="assets/cimc-pteris-logo.png" alt="CIMC pteris"></span><span class="brand-divider"></span><span class="brand-copy"><strong>竞品观察</strong><small>DAIFUKU / AIRPORT</small></span></a>
+    <nav aria-label="主导航"><a href="#overview" data-nav="overview">总览</a><a href="#parameters" data-nav="parameters">研究参数</a><a href="#intelligence" data-nav="intelligence">证据档案</a><a href="#gaps" data-nav="gaps">待验证</a></nav>
+    <a class="header-action" href="data.json" download="daifuku-airport-intel-2026-12-06.json">下载数据 <span aria-hidden="true">↧</span></a>
+  </div></header>
+  <main id="main">
+    <section class="hero" id="overview"><div class="wrap hero-layout">
+      <div class="hero-copy"><div class="eyebrow"><span class="rule"></span> DAIFUKU COMPETITOR PROFILE <span class="edition">研究版 01 / 2026.12</span></div>
+        <h1>从行李流程到机场运营，<br><em>看清大福的竞争边界。</em></h1>
+        <p>围绕 BHS 全链路、航空设备、软件与运维，按“参数 → 证据 → 判断 → 缺口”组织公开资料。每条结论都能追溯到原始来源。</p>
+        <div class="hero-actions"><a href="#intelligence" class="primary-btn">进入证据档案</a><a href="#parameters" class="text-btn">查看研究框架 <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-disclaimer">由 CIMC｜pteris 整理 · 非大福官方页面 · 不构成开放招标判断</div>
+      </div>
+      <div class="hero-art" aria-label="BHS 行李流程示意"><div class="art-top"><span>PROCESS MAP / 01</span><span>BHS × AIRPORT TECH</span></div>
+        <div class="process-track"><div class="track-line"></div><div class="track-stop"><span>01</span><b>托运</b><small>DROP</small></div><div class="track-stop"><span>02</span><b>安检</b><small>SCREEN</small></div><div class="track-stop"><span>03</span><b>分拣</b><small>SORT</small></div><div class="track-stop"><span>04</span><b>存储</b><small>STORE</small></div></div>
+        <div class="art-bottom"><div class="art-orbit"></div><div class="art-legend"><i></i>软件与运维贯穿整条链路</div><div class="art-grid" aria-hidden="true"></div></div>
+      </div>
+    </div></section>
+    <section class="signal-strip"><div class="wrap signal-grid"><div><strong id="count-findings">—</strong><span>有来源的研究条目</span></div><div><strong id="count-sources">—</strong><span>原始资料入口</span></div><div><strong id="count-params">—</strong><span>竞品研究参数</span></div><div class="strip-note"><span class="signal-dot"></span>资料快照 · 人工复核，非实时抓取</div></div></section>
+
+    <section class="intro section wrap" id="parameters"><div class="section-heading"><div><div class="overline">RESEARCH MODEL / 研究方法</div><h2>先定义参数，再读竞品。</h2></div><p>初次做竞品调研，先把“能比较什么”定义清楚。点开参数可查看核查方式与可比指标。</p></div><div id="parameter-grid" class="param-grid" aria-live="polite"></div></section>
+
+    <section class="intel-section" id="intelligence"><div class="wrap section"><div class="section-heading intel-title"><div><div class="overline">EVIDENCE DESK / 证据档案</div><h2>一条判断，一组出处。</h2></div><p>按参数和场景筛选；点开条目看证据边界、商业含义及原文。</p></div>
+      <div class="workspace"><aside class="filters" aria-label="档案筛选"><div class="filter-head"><span>筛选档案</span><button type="button" id="reset">清除</button></div><label for="search">关键词</label><input id="search" type="search" placeholder="产品 / 机场 / 型号 / 参数" autocomplete="off"><div class="filter-group-title">研究参数</div><div id="parameter-filters" class="filter-list"></div><div class="filter-group-title">证据性质</div><div id="tier-filters" class="filter-list"></div><div class="filter-note"><b>阅读提示</b><p>“厂商自述”表示查到原文，不等于独立性能验证。案例中的项目投资额不自动等于大福合同收入。</p></div></aside>
+        <div class="results"><div class="results-toolbar"><div><span class="results-kicker">INTELLIGENCE RECORDS</span><h3 id="result-heading">全部发现</h3></div><span id="result-count" class="result-count"></span></div><div id="findings" class="findings" aria-live="polite"></div><div id="empty" class="empty" hidden>没有符合条件的条目。试试调整关键词或筛选条件。</div></div>
+      </div></div></section>
+
+    <section class="takeaways section wrap"><div class="section-heading"><div><div class="overline">FIRST READ / 第一轮发现</div><h2>三个值得带入业务讨论的信号。</h2></div></div><div class="takeaway-grid"><article><span>01 / 产品</span><h3>BHS 和自助设备正在连接</h3><p>Drop-UX、Bag-UX、托盘系统和追踪软件形成从前端托运到分拣的连续方案。先核查机场实际采购包是否覆盖全部链路。</p><a href="https://daifukuatec.com/airport-technologies/baggage-handling-systems" target="_blank" rel="noopener noreferrer">查看产品目录</a></article><article><span>02 / 改造</span><h3>不停航施工是一项竞争能力</h3><p>关西机场 T1 的客户访谈披露多层冗余、长件混流和约 3 小时夜间窗口；这对既有航站楼升级具有参照意义。</p><a href="https://www.daifuku.com/jp/daifuku-square/article/002148/" target="_blank" rel="noopener noreferrer">查看机场方访谈</a></article><article><span>03 / 边界</span><h3>把 PBB 维保与 PBB 制造分开</h3><p>目前一手资料明确展示大福维护多品牌登机桥；尚未据此确认其自有整桥制造。与我们的设备业务比较时须单列服务竞争。</p><a href="https://daifukuatec.com/airport-technologies/operations-maintenance/passenger-boarding-bridges" target="_blank" rel="noopener noreferrer">查看维保服务</a></article></div></section>
+
+    <section class="gaps-section" id="gaps"><div class="wrap section"><div class="section-heading"><div><div class="overline">NEXT QUESTIONS / 待验证</div><h2>下一轮调查从这里开始。</h2></div><p>公开资料没有回答的问题直接留白，给下一轮业主、招标及项目核查提供方向。</p></div><div id="gap-list" class="gap-list"></div></div></section>
+    <section class="source-section section wrap" id="sources"><div class="section-heading"><div><div class="overline">SOURCE REGISTER / 来源目录</div><h2>打开原文，复核结论。</h2></div><p>现有来源以大福财报、官网、客户访谈和项目案例为主。数据文件保留每条结论的来源编号。</p></div><div id="source-list" class="source-list"></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><div><img src="assets/cimc-pteris-logo.png" alt="CIMC pteris"><span>独立竞品研究 / 大福 Airport Technologies</span></div><p>资料截至 2026-12-06 · 需按原文与新公告持续复核 · <a href="data.json">完整数据</a></p></div></footer>
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-head"><span>RESEARCH RECORD</span><button type="button" id="dialog-close" aria-label="关闭详情">×</button></div><div id="detail-content"></div></dialog>
+</body>
+</html>
