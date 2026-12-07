@@ -121,7 +121,7 @@ try:
     db.executescript((ROOT/'data'/'schema.sql').read_text(encoding='utf-8'))
     db.executemany('INSERT INTO sources VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',source_rows)
     db.executemany('INSERT INTO projects VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',projects)
-    db.executemany('INSERT INTO partners VALUES (?,?,?,?,?,?,?)',partners)
+    db.executemany('INSERT INTO partners (id,name,role,project,relationship,caveat,source_ids) VALUES (?,?,?,?,?,?,?)',partners)
     db.executemany('INSERT INTO facts VALUES (?,?,?,?,?,?,?)',facts)
     db.executemany('INSERT INTO signals VALUES (?,?,?,?,?,?,?,?,?)',signals)
     db.executemany('INSERT INTO comparisons VALUES (?,?,?,?,?,?,?)',comparisons)

@@ -12,9 +12,10 @@
   const links = ids => `<div class="source-links">${ids.map(id => {const s=source(id);return s ? `<a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer">${esc(id)} · ${esc(s.publisher)}</a>` : '';}).join('')}</div>`;
   const options = (el, values) => values.forEach(x => {const o=document.createElement('option');o.value=x;o.textContent=x;el.append(o);});
   const unique = values => [...new Set(values)];
-  const compactMoney = value => Number(value).toLocaleString('en-US',{maximumFractionDigits:1});
+  const compactMoney = value => Number(value).toLocaleString('en-US',{maximumFractionDigits:Number(value)<1?2:1});
   const fxNote = () => `按 ${esc(data.fx.asof)} 欧洲央行参考汇率换算：US$1 ≈ ¥${Number(data.fx.usd_jpy).toFixed(2)}；只作展示，不代表历史交易汇率。`;
   const money = p => p.money_display ? `<strong class="money-main">US$${compactMoney(p.money_display.usd_m)}m${p.money_display.qualifier}</strong><small class="money-secondary">≈ ¥${compactMoney(p.money_display.jpy_m)}m${p.money_display.qualifier} · ${esc(fxNote())}</small><p>${esc(p.amount_basis)}</p>` : '';
+  const partnerMoney = p => p.money_display ? `<div class="partner-amount"><strong>US$${compactMoney(p.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(p.money_display.jpy_m)}m · 2026-12-04 参考汇率约算</small><small>${esc(p.amount_basis)}</small></div>` : '';
 
   function showProject(p) {
     const body = $('dialog-body');
@@ -147,7 +148,8 @@
     $('map-zoom-in').addEventListener('click',()=>{market.scale=Math.min(12,market.scale*1.35);updateMap();});
     $('map-zoom-out').addEventListener('click',()=>{if(market.scale/1.35<=1.25)selectRegion('全部');else{market.scale/=1.35;updateMap();}});
     const partners=$('partner-grid');
-    data.partners.forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p><small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
+    const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
+    [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
     const geo=await fetch('world-110m-lite.json').then(r=>{if(!r.ok)throw Error('地图数据不可用');return r.json();});drawMap(geo);
   }
 
@@ -176,11 +178,11 @@
     ['project-region','project-category','project-stage','project-search'].forEach(id=>$(id).addEventListener(id==='project-search'?'input':'change',renderProjects));renderProjects();
     const renderSources=()=>{
       const q=$('source-search').value.trim().toLocaleLowerCase(),status=$('source-filter').value;
-      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.country_code].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='待复查'?due(s):!!s.last_checked)));
+      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.kind,s.country_code,s.note].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='外部'?s.kind==='一手外部资料':status==='待复查'?due(s):!!s.last_checked)));
       filtered.sort((a,b)=>a.priority-b.priority||a.id.localeCompare(b.id));
       $('source-result').textContent=`显示 ${filtered.length} / ${data.sources.length} 条；“待复查”依据快照日期和 frequency_days 计算。`;
       const root=$('source-list');root.replaceChildren();
-      filtered.forEach(s=>{const a=document.createElement('a');a.className='resource-item';a.href=safe(s.url);a.target='_blank';a.rel='noopener noreferrer';a.innerHTML=`<div><b>${esc(s.id)} · ${esc(s.title)}</b><small>${esc(s.publisher)} / ${esc(s.category)} / ${s.priority} 级优先 / 每 ${s.frequency_days} 天 · ${s.last_checked?'上次核查 '+esc(s.last_checked.slice(0,10)):'本轮待核查'}</small></div><span>${due(s)?'待复查':'已登记'} ${s.access_status==='blocked'?'· 受限':''}</span>`;root.append(a);});
+      filtered.forEach(s=>{const a=document.createElement('a');a.className='resource-item';a.href=safe(s.url);a.target='_blank';a.rel='noopener noreferrer';a.innerHTML=`<div><b>${esc(s.id)} · ${esc(s.title)}</b><small>${esc(s.publisher)} / ${esc(s.kind)} / ${esc(s.category)} / ${s.priority} 级优先 / 每 ${s.frequency_days} 天 · ${s.last_checked?'上次核查 '+esc(s.last_checked.slice(0,10)):'本轮待核查'}</small></div><span>${due(s)?'待复查':'已登记'} ${s.access_status==='blocked'?'· 受限':''}</span>`;root.append(a);});
     };
     $('source-search').addEventListener('input',renderSources);$('source-filter').addEventListener('change',renderSources);renderSources();
   }

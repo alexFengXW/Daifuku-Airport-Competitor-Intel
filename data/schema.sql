@@ -47,7 +47,10 @@ CREATE TABLE IF NOT EXISTS partners (
   project TEXT NOT NULL,
   relationship TEXT NOT NULL,
   caveat TEXT NOT NULL,
-  source_ids TEXT NOT NULL
+  source_ids TEXT NOT NULL,
+  amount TEXT NOT NULL DEFAULT '',
+  amount_basis TEXT NOT NULL DEFAULT '',
+  evidence_level TEXT NOT NULL DEFAULT '项目公开关系'
 );
 
 CREATE TABLE IF NOT EXISTS facts (

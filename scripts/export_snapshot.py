@@ -47,6 +47,8 @@ def main():
         r['active'] = bool(r['active'])
     for r in rows['projects']:
         r['money_display'] = converted_project(r['amount'])
+    for r in rows['partners']:
+        r['money_display'] = converted_project(r['amount'])
     out = {'asof': datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat(),
            'method': '已核实公开项目样本，不是完整全球客户名单；财务为集团口径。',
            'fx': FX, **rows}

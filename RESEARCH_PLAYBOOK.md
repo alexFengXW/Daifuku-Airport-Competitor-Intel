@@ -16,7 +16,7 @@
 | 经营规模 | Airport 行业收入、接单、利润、维保收入、单项目金额口径 | 财报、IR 材料、业主资本支出文件 | BHS 产品及区域拆分未披露 |
 | 项目地图 | 国家/地区、机场、航站楼、经纬度、产品类别、实施阶段及截至日期 | 可定位到机场的业主或供应商项目原文 | 500+ 安装量的逐国全量名录未公开 |
 | 股权与资本链 | 登记股东、最终受益权、收购时间、当时持股比例、现有法律实体 | 股票信息与集团历史、最新年报 | 托管账户的最终受益人及现时子公司持股穿透 |
-| 供应链 | CT 主机、CUSS 平台、PLC/电机、安装分包、总包角色 | 项目设备表、供应合同、伙伴双方公告 | 全球采购金额排名或“主要供应商”清单 |
+| 供应链 | CT 主机、CUSS 平台、PLC/电机、安装分包、总包角色、直接/间接合同相对方、已授标/拟签/投标状态 | 总包分层授标清单、业主 GMP 附件、设备商案例与验收 | 全球采购金额排名、TPA 拟签伙伴最终合同、Crossbelt 设备商 |
 | Pteris 对比 | 同机场/同采购包的 BHS、PBB、CPSS、O&M 与付款边界 | 双方项目业绩、业主授标及验收 | 相同口径的报价、SLA、利润和市占率 |
 
 ## 来源优先级
@@ -26,11 +26,23 @@
 3. **大福与项目伙伴的一手材料**：产品页、2026 产品手册、财报、总包项目页、客户访谈。分清宣传值与合同事实。
 4. **可信行业报道**：用于发现线索，然后回到原始公告；不能独自决定授标、开放状态或合同额。
 
+## 外部资源如何反推
+
+| 查询入口 | 已取得的证据 | 后续监测 |
+| --- | --- | --- |
+| [美国机场董事会与市议会](https://www.mwaa.com/about-authority/board-directors/board-resolutions)（另查 Phoenix / El Paso / Detroit / MSP / Port of Seattle） | DCA、ELP、DTW 授标；PHX 既有合同延期；SEA 驻场工程师预算 | 决议、合同编号、后续续约、最终验收与开放招标 |
+| [CMH 总包分包公开名单](https://cmhterminal.henselphelps.com/wp-content/uploads/2024/05/Awarded-Firms-2025.pdf#page=1)及 [TPA 业主 GMP 附件](https://www.tampaairport.com/sites/default/files/2026-02/2026-12%20Airside%20D%20SupC.pdf#page=98) | 大福名下三笔已授标分包；TPA 六家获标后拟签名单与系统成本结构 | 分包是否执行、变更单、合同相对方、报价是否转签约 |
+| [爱尔兰 eTenders](https://www.etenders.gov.ie/epps/quickSearchAction.do?searchType=cftFTS) / [欧盟 TED](https://ted.europa.eu/) | Shannon 超规格行李系统中标、合同日期与金额 | 逐机场按企业名称和 CPV 34961000 查其他欧洲授标 |
+| [设备厂商 NORD](https://www.nord.com/us/solutions/all-references/intralogistics-airport/logan-teleflex/baggage-handling.jsp)、[安装商 Sun Engineering](https://suneng.com.au/project/brisbane-airport-corporation-brisbane-domestic-airport/)、[ICM / Gilmore 通报](https://airportimprovement.com/article/gilmore-daifuku-and-icm-partner-to-install-concourse-a-baggage-handling-system-at-denver-international-airport/) | 部件/安装/总包角色分别可见，不能一概叫“大福供方” | 厂商交叉确认型号、机场/航站楼、直接合同与供货期 |
+| [法院采购争议](https://jpr.azcourts.gov/Portals/1/OpinionFiles/Div1/2026/1%20CA-CV%2025-0886%20-%20DAIFUKU%20v.%20CITY%20OF%20PHOENIX.pdf?ver=COYzA7gqdIzwbj4_KRgzQQ%3D%3D#page=2)及 [RNO 董事会包](https://www.renoairport.com/wp-content/uploads/2026/06/11-12-2026-Board-Agenda_packet.pdf#page=38) | PHX 新标可能失去优势；RNO 大福参与评估但控制升级拟由 Brock 承包 | 最终裁判与授标、控制软件升级是否由竞品取得 |
+
+注意：法院记录或业主预算可验证竞争压力与交付结构，但“公开证据集中于北美”也可能只是公开采购制度更透明，不能直接代表大福真实全球收入权重。
+
 每条记录建议保留：`source_url`、`published_at`、`checked_at`、`airport`、`terminal`、`project_name`、`contracting_party`、`scope`、`equipment`、`contract_amount_basis`、`status`、`confidence`、`open_questions`。日期分开记录原文发表、项目发生与本次核查时间。
 
 ## 下一轮深挖顺序
 
-1. **项目反查**：针对关西 T1、SEA BOP3、IAH T-A，找业主自身的招标、验收、年度资本支出和维保采购资料；核对厂商案例的投资额与实际合同主体。SEA BOP3 已有 Hensel Phelps GC/CM 合同，仍须追查 BHS 分包是否与大福有关。
+1. **项目反查**：优先取得 TPA 的 Daifuku 最终合同与六家拟签企业执行名单、PHX 新 RFP 最终结果、SEA 驻场合同、RNO Brock 正式授标、GET Rapiscan 集成分包、MSP 2024 全委会决议。并继续核对关西 T1、SEA BOP3、IAH T-A 的业主验收；不能将历史 BOP2 关系迁移到 BOP3。
 2. **产品对表**：选 BTS/TTS、EBS、SBD/Bag-UX、MIT/CBRA、Airflow/Smartflow 五类，做同工况比较：产能、适用行李、占地、接口、冗余、能耗、价格及 SLA。
 3. **重点区域**：先查土耳其、俄罗斯、中亚五国以及中东机场的采购原文和业主案例。集团分支或营销目录不构成项目授标证据；若搜索无结果，写“本轮未找到可核实项目”，不写“没有项目”。
 4. **商业模型**：单列整线交付、软件许可证、系统升级、O&M、PBB/GSE 维保；获取合同期限、备件和响应时间，分析锁定效应。
@@ -47,6 +59,10 @@
 "Daifuku" (PBB OR passenger boarding bridge) (maintenance OR manufacture)
 "Scarabee" (CPSS OR screening lane) "(airport)"
 "Airflow" "WebbView" "Smartflow" "(airport)" interface
+"Daifuku" site:机场/市议会域名 (board OR resolution OR award OR amendment)
+"Daifuku" site:总包域名 (tiered subcontract OR GMP OR awarded firms)
+"Daifuku Logan" site:etenders.gov.ie (baggage OR airport)
+"Logan Teleflex" site:设备厂商域名 (motor OR drive OR controls)
 ```
 
 多语种市场应加当地语 BHS、行李输送/分拣、安检系统、EBS、运维的同义词。对每一个所谓新标，回查采购人原文的公告编号、发布日期、截止时间、专业范围和是否有更正/授标。
