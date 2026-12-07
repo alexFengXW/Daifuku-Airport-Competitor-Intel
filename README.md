@@ -2,11 +2,11 @@
 
 **独立研究，不是大福官方站点。** 使用用户提供的 CIMC｜pteris 标识。站点按三个独立页面组织：
 
-1. [了解大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/)：项目地图、机场业务公司地图、公司级经营与财务、股东、并购链、项目伙伴。
+1. [了解大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/)：项目地图、集团公司地点图、当地公司业务与经营数字、股东、并购链、项目伙伴。
 2. [追踪大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/tracking.html)：逐机场台账、当前待核线索、有效链接、轮巡优先级和频率。
 3. [大福 × Pteris](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/comparison.html)：同一维度的双方证据与待验证的竞争判断。
 
-**2026-12-07 快照：101 条逐机场项目记录、89 座可定位机场、26 个国家和地区、148 条来源链接、13 个追踪事项、8 组竞争对比；另有 9 家机场相关法人、17 处办公室／工厂地点，覆盖 10 国。** 项目地图可进入区域后拖动、缩放、按城市和机场定位。公司地图按地区聚合，点击城市进入当地公司照片、业务、经营情况及原文；办公室、分支和工厂不会重复计为法人。来源扩展到业主采购附件、承包商财报、安装伙伴、法定账目和日本子公司决算公告；“阶段待核实”的名录机场只代表历史参考，不能视为当前项目。大福自述 500 多座机场安装量，但没有公开逐国完整列表。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
+**2026-12-07 快照：101 条逐机场项目记录、89 座可定位机场、26 个项目国家和地区、161 条来源记录、13 个追踪事项、8 组竞争对比。集团公司网络新增 53 家公开公司档案、123 处可定位办公室／工厂地点，涉及 25 个地图国家。** 项目地图可进入区域后拖动、缩放、按城市和机场定位；集团公司地图按地区聚合，点击地点可看当地公司照片、负责业务、经营情况与来源。大福 FY2026 三季报披露 71 家合并子公司；2026 公司简介列示集团覆盖 24 个国家和地区、约 55 家日本销售／服务办公室（2025 年末口径）。公司没有公布可核实的全球办公室总数，也未完整列出 71 家并表公司的名称，因此地图是公开资料样本，不是并表清单。大福自述 500 多座机场安装量，但没有公开逐国完整列表。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
 
 仓库私有，站点沿用原有私有访问设置。未经用户授权，请不要公开竞争研究、Logo 或访问链接。
 
@@ -17,7 +17,7 @@
 | 财务 | FY2025 集团营业利润率 **15.3%**；2026 年 1–9 月 **15.1%** | 集团合并口径，不能代表 BHS 项目利润率。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=2) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6) |
 | 英国机场法人 | 2024 年营收约 **US$30.49m** <small>约 ¥4,910m</small>；营业亏损约 **US$1.64m** <small>约 ¥264m</small>，营业利润率约 **−5.38%**；维护服务收入约 **US$3.47m** <small>约 ¥560m</small> | [Daifuku Logan 2024 法定财报](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history/MzQ3MDU1NjI0MGFkaXF6a2N4/document#page=13)。英国单一法人，非全球 BHS 业务。 |
 | 日本机场法人 | Airport Technologies Japan 2025 净利约 **US$0.081m** <small>原始 ¥13.008m</small>，净资产约 **−US$9.12m** <small>原始 −¥1,468.43m</small>；Scarabee Japan 2025 净利约 **US$0.488m** <small>原始 ¥78.559m</small> | [前者公告](https://www.daifuku.com/jp/ir/assets/202512_APJP.pdf) · [后者公告](https://www.daifuku.com/jp/ir/assets/202512_SAGJ.pdf)仅披露资产负债与净利，**没有营收，不能计算利润率**。 |
-| 机场业务公司地图 | [9 家法人、17 处地点](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/#company-network)：美国、加拿大、英国、法国、荷兰、新西兰、澳大利亚、马来西亚、日本和中国 | 机场相关样本，不是集团全量网络。官方 [集团网络](https://www.daifuku.com/company/groupcompanies/) 的“24 个国家及地区”涵盖集团全部业务，不能当作机场业务覆盖数。部分照片为有出处的业务照片，已注明不是当地办公楼。 |
+| 集团公司地图 | [53 家公开公司档案、123 处地点、25 个地图国家](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/#company-network)；可点击地点查看当地照片、业务职责、经营数据与原文 | FY2026 Q3 披露合并子公司 **71 家**（截至 2026-09-30）；2026 公司简介口径为 24 个国家／地区、约 55 家日本销售／服务办公室（2025 年末）。全球办公室总数未披露。53 家档案是可定位的公开样本，不能视为 71 家完整名单或全部办公室；8 家新增并表公司未逐一命名。照片类型和公司级／分部级财务口径在详情中注明。[FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf) · [2026 公司简介](https://www.daifuku.com/ir/assets/profile2026_en.pdf) |
 | 机场行业收入 | FY2025 **约 US$477.2m** <small>原始 ¥76,853m</small>；2026 年 1–9 月 **约 US$405.1m** <small>原始 ¥65,244m</small> | 按客户行业拆分收入，不含对应行业利润。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=30) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf#page=22) |
 | BHS 单项目定价样本 | TPA 报价列分包成本 **US$117.0m** <small>约 ¥18,848.9m</small>、自实施成本 **US$91.8m** <small>约 ¥14,786.7m</small>，对应加费 10% 和 16% | [机场业主档案](https://www.tampaairport.com/sites/default/files/2026-02/2026-12%20Airside%20D%20SupC.pdf#page=102)注明是非合同报价附件；加费不是 BHS 垂直利润率，也不是已实现收入。 |
 | 战略 | 北美大型 BHS 工程、存量运维、Hull 跨地区生产、荷兰旅客设备／软件、马来西亚区域交付 | [六张通俗化战略卡片](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/#strategy)逐项写“做什么／证据／竞争含义”。由外部项目和法定财报反推，非管理层预算；英国 2024 亏损说明扩张仍有执行压力。[UK 财报](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history/MzQ3MDU1NjI0MGFkaXF6a2N4/document#page=4) |
@@ -78,6 +78,7 @@ scripts/expand_airports_20261207.py  本轮增量来源与项目（可重复执�
 scripts/external_evidence_20261207.py  外部采购、供应商与战略线索增量（可重复执行）
 scripts/map_city_and_projects_20261207.py  城市字段、地图扩充与 BOP3 纠正（可重复执行）
 scripts/company_network_20261207.py  机场法人／地点／经营指标及来源增量（可重复执行）
+scripts/group_network_20261207.py  集团公开公司、地点、并表数量与Eisenmann信息增量（可重复执行）
 scripts/export_snapshot.py     校验关系并导出站点 JSON
 dist/index.html                了解大福及地图
 dist/tracking.html             追踪项目和资源

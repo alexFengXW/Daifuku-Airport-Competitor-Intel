@@ -43,6 +43,8 @@
 
 **法人网络的复核入口：** [英国 Companies House](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history) 的 Daifuku Airport UK（旧名 Logan）2024 法定账目可拆出营收、营业亏损及维护业务收入；[日本两家机场子公司公告](https://www.daifuku.com/jp/ir/stock/notice/)有 2025 净利润、净资产，但没有营收，不能计算利润率。[荷兰公司工商索引](https://companyinfo.nl/organisatieprofiel/dienstverlening-voor-de-luchtvaart/daifuku-airport-netherlands-b-v-hoofddorp-24166429-000001701045)显示运营法人不同于官网列名的 Group B.V.；马来西亚官网新旧名称并存，后续以当地登记核对。每个图片在 `companies` 中写明是办公楼、团队还是业务示意，不能将通用照片冒充当地厂区。
 
+**集团公司网络更新（2026-12-07）：** FY2026 三季报截至 2026-09-30 披露合并子公司 71 家；九家新纳入实体中报告只点名 Eisenmann GmbH，另八家没有逐一公布。大福 2026 公司简介（2025 年末口径）列出集团覆盖 24 个国家和地区、约 55 家日本销售／服务办公室，但没有全球办公室总数。站点地图记录 53 家有公开公司信息的档案和 123 处可定位地点，包含集团其他业务公司、机场法人和部分分支，不等于 71 家并表清单。Eisenmann 于 2026-07-01 完成收购，战略含义是扩大汽车涂装系统与欧洲工程服务能力，不能据此说机场 BHS 扩张。更新时分别维护集团总数、公司目录样本、办公地点和法律实体身份。
+
 每条记录建议保留：`source_url`、`published_at`、`checked_at`、`airport`、`terminal`、`project_name`、`contracting_party`、`scope`、`equipment`、`contract_amount_basis`、`status`、`confidence`、`open_questions`。日期分开记录原文发表、项目发生与本次核查时间。
 
 ## 下一轮深挖顺序

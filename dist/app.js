@@ -224,7 +224,7 @@
     const locations=data.company_locations.filter(x=>x.company_id===c.id);
     const photo=c.image_url?`<figure class="entity-photo"><img src="${safe(c.image_url)}" alt="${esc(c.image_caption)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>影像暂无法加载，请打开图片来源查看。</span><figcaption>${esc(c.image_caption)} <a href="${safe(c.image_source_url)}" target="_blank" rel="noopener noreferrer">原图来源 ↗</a></figcaption></figure>`:'';
     $('detail-kind').textContent='COMPANY DOSSIER';
-    $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 机场业务网络</div><h2>${esc(c.name)}</h2>${c.former_name?`<p>原名：${esc(c.former_name)}</p>`:''}${photo}<h3>当地据点</h3><p><b>${esc(l.city)} · ${esc(l.location_type)}</b>：${esc(l.local_role)}</p><p>${esc(l.address)}</p><h3>这家公司负责什么</h3><p>${esc(c.business)}</p><h3>经营与布局</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>公司级经营数字</h3>${metricsHtml}<p class="entity-disclosure">${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑；日本两家公司原始币种为日元。</p><h3>其他有出处的地点</h3><div class="entity-location-chips">${locations.map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)}</button>`).join('')}</div><h3>原始来源</h3>${links(unique([...c.source_ids,...l.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
+    $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 集团公司网络</div><h2>${esc(c.name)}</h2>${c.former_name?`<p>曾用名：${esc(c.former_name)}</p>`:''}${photo}<h3>当地据点</h3><p><b>${esc(l.city)} · ${esc(l.location_type)}</b>：${esc(l.local_role)}</p><p>${esc(l.address)}</p><h3>主要负责的业务</h3><p>${esc(c.business)}</p><h3>经营情况与区域职责</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>可查经营数字（单体或报告分部口径）</h3>${metricsHtml}<p class="entity-disclosure">${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑，日本公司原始币种为日元，Eisenmann 原始币种为欧元。</p><h3>其他有出处的地点</h3><div class="entity-location-chips">${locations.map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)}</button>`).join('')}</div><h3>原始来源</h3>${links(unique([...c.source_ids,...l.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
     $('dialog-body').querySelectorAll('[data-location]').forEach(b=>b.addEventListener('click',()=>{const x=locations.find(a=>a.id===b.dataset.location);if(x)showCompany(x);}));
     companyMap.selected=l.id;renderCompanyMap();if(!$('detail-dialog').open)$('detail-dialog').showModal();
   }
@@ -285,8 +285,8 @@
       });
     }
     const visible=region==='全部'?data.company_locations:data.company_locations.filter(l=>l.region===region);
-    $('company-region-name').textContent=region==='全部'?'全球机场业务据点':region;
-    $('company-region-description').textContent=`${visible.length} 处地点 · ${unique(visible.map(l=>l.company_id)).length} 家相关法人。点城市查看业务照片与经营数据。`;
+    $('company-region-name').textContent=region==='全部'?'全球集团公司据点':region;
+    $('company-region-description').textContent=`${visible.length} 处可定位地点 · ${unique(visible.map(l=>l.company_id)).length} 家公司档案。点城市查看业务照片与经营数据。`;
     $('company-location-list').replaceChildren(...[...visible].sort((a,b)=>a.country.localeCompare(b.country,'zh-CN')||a.city.localeCompare(b.city,'zh-CN')).map(l=>{
       const b=document.createElement('button');b.type='button';b.className='company-location'+(companyMap.selected===l.id?' selected':'');
       b.innerHTML=`<b>${esc(l.city)} <span>${esc(l.location_type)}</span></b><small>${esc(companyOf(l).name)} · ${esc(l.country)}</small>`;
@@ -331,7 +331,7 @@
     const partners=$('partner-grid');
     const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
     [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
-    $('company-summary').textContent=`${data.companies.length} 家机场相关法人、${data.company_locations.length} 处地点、${unique(data.company_locations.map(l=>l.country_code)).length} 个国家`;
+    $('company-summary').textContent=`${data.companies.length} 家公司档案、${data.company_locations.length} 处地点，分布在 ${unique(data.company_locations.map(l=>l.country_code)).length} 个国家`;
     options($('company-region'),unique(data.company_locations.map(l=>l.region)));
     $('company-region').addEventListener('change',e=>selectCompanyRegion(e.target.value));
     $('company-reset').addEventListener('click',()=>selectCompanyRegion('全部'));

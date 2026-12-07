@@ -27,7 +27,16 @@ def converted_project(amount):
             'qualifier': '+' if lower_bound else '', 'original_currency': 'EUR' if unit == '€' else 'USD'}
 
 def converted_company(amount_m, currency):
-    usd = amount_m if currency == 'USD' else amount_m / FX['usd_jpy'] if currency == 'JPY' else amount_m * FX['eur_usd'] / FX['eur_gbp']
+    if currency == 'USD':
+        usd = amount_m
+    elif currency == 'JPY':
+        usd = amount_m / FX['usd_jpy']
+    elif currency == 'GBP':
+        usd = amount_m * FX['eur_usd'] / FX['eur_gbp']
+    elif currency == 'EUR':
+        usd = amount_m * FX['eur_usd']
+    else:
+        raise SystemExit(f'Unsupported company currency: {currency}')
     return {'usd_m': round(usd, 5), 'jpy_m': round(usd * FX['usd_jpy'], 3),
             'original_m': amount_m, 'original_currency': currency}
 

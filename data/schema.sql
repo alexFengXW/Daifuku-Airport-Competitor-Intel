@@ -123,7 +123,7 @@ CREATE TABLE IF NOT EXISTS company_metrics (
   period TEXT NOT NULL,
   metric TEXT NOT NULL,
   amount_m REAL NOT NULL,
-  currency TEXT NOT NULL CHECK (currency IN ('GBP','JPY','USD')),
+  currency TEXT NOT NULL CHECK (currency IN ('GBP','JPY','USD','EUR')),
   note TEXT NOT NULL DEFAULT '',
   source_ids TEXT NOT NULL
 );
