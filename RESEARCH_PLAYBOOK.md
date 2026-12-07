@@ -41,11 +41,22 @@
 
 注意：法院记录或业主预算可验证竞争压力与交付结构，但“公开证据集中于北美”也可能只是公开采购制度更透明，不能直接代表大福真实全球收入权重。
 
+**新增长期追踪表（2026-12-07）：** `corporate_events` 把成立、重要更名、机场业务收购、持股比例、出售/退出、子公司全资化与吸收合并按事件日期保存；`tender_outcomes` 按机场记录近期结果。首页跟踪页已用这两张表替换旧的泛化项目卡片，当前含17个组织/控制权节点与10条机场招标结果样本。PHX 的JSM推荐授标及Daifuku抗议/司法程序属于“竞争对手被推荐、争议未决”，不是流标；SEA、YYG、BWI等需把厂商公告和机场/政府资料的证据层级拆开。**截至本快照，数据库已纳入来源未提供Daifuku参与项目被业主正式宣布流标/废标的证据；这不是“全球没有流标项目”的结论。**
+
+| 来源入口 | 页面记录用途 | 监测词与证据边界 |
+| --- | --- | --- |
+| [Daifuku公司历史](https://www.daifuku.com/company/history/)、[Daifuku Report 2024收购史](https://www.daifuku.com/ir/assets/24_full_e.pdf#page=41)、[北美控股平台](https://www.daifuku.com/company/groupcompanies/north-america-holding/) | 成立、Webb、Logan、Elite Line Services、BCS、Wynright、Scarabee/Intersystems、名称调整 | 记录年份、持股比例和机场业务关联；集团其他业务收购单独标注 |
+| [Phoenix授标档案](https://solicitations.phoenix.gov/Awards)、[Phoenix市议会RFP议案](https://phoenix.legistar.com/LegislationDetail.aspx?GUID=7E39FB71-85E7-4024-9F3A-A0BB2884051A&ID=7423031&Options=&Search=)、[亚利桑那上诉法院意见](https://jpr.azcourts.gov/Portals/1/OpinionFiles/Div1/2026/1%20CA-CV%2025-0886%20-%20DAIFUKU%20v.%20CITY%20OF%20PHOENIX.pdf?ver=COYzA7gqdIzwbj4_KRgzQQ%3D%3D#page=2) | 评标分数、推荐授标、抗议/诉讼和过渡延期 | 继续查最终签约、法院终局和采购是否重新启动；推荐结果不是最终签署 |
+| [Denver机场采购](https://www.flydenver.com/business-and-community/procurement/opportunities/)、[Port of Seattle采购](https://www.portseattle.org/business/bid-opportunities)、[Phoenix Award档案](https://solicitations.phoenix.gov/Awards) | 招标、补遗、撤销、合同/变更及公开结果 | 一条采购可能有多个公告；总包金额不代表大福分包金额 |
+| [Ireland eTenders](https://www.etenders.gov.ie/epps/quickSearchAction.do?searchType=noticeFTS)、[EU TED](https://ted.europa.eu/en/search-results)、[UK Find a Tender](https://www.find-tender.service.gov.uk/Search) | 标准化的合同通知和授标通知 | 用公司名、机场名、CPV 34961000及 baggage/BHS 搜索，也查取消/无结果公告 |
+| [新西兰 GETS](https://www.gets.govt.nz/ExternalIndex.htm)、[澳大利亚 AusTender](https://www.tenders.gov.au/)、[Queensland Airports Tenderlink](https://portal.tenderlink.com/qldairports/login) | 公共采购以及Gold Coast运营商的供应商招标入口 | 不覆盖所有私有机场；需将受限登录标记为blocked并找机场公开公告替代 |
+| [Maryland Board of Public Works](https://bpw.maryland.gov/MeetingDocs/2025-Jan-29-Agenda.pdf#page=52)、[YYG扩建进度](https://flyyyg.com/corporate/expansion/) | BWI总包授标、YYG系统安装进度等独立交叉证据 | 业主确认安装进度不一定直接披露品牌；同时保留大福/分包商公告并注明来源层级 |
+
 **法人网络的复核入口：** [英国 Companies House](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history) 的 Daifuku Airport UK（旧名 Logan）2024 法定账目可拆出营收、营业亏损及维护业务收入；[日本两家机场子公司公告](https://www.daifuku.com/jp/ir/stock/notice/)有 2025 净利润、净资产，但没有营收，不能计算利润率。[荷兰公司工商索引](https://companyinfo.nl/organisatieprofiel/dienstverlening-voor-de-luchtvaart/daifuku-airport-netherlands-b-v-hoofddorp-24166429-000001701045)显示运营法人不同于官网列名的 Group B.V.；马来西亚官网新旧名称并存，后续以当地登记核对。每个图片在 `companies` 中写明是办公楼、团队还是业务示意，不能将通用照片冒充当地厂区。
 
 **集团公司网络更新（2026-12-07）：** FY2026 三季报截至 2026-09-30 披露合并子公司 71 家；九家新纳入实体中报告只点名 Eisenmann GmbH，另八家没有逐一公布。大福 2026 公司简介（2025 年末口径）列出集团覆盖 24 个国家和地区、约 55 家日本销售／服务办公室，但没有全球办公室总数。站点地图记录 53 家有公开公司信息的档案和 123 处可定位地点，包含集团其他业务公司、机场法人和部分分支，不等于 71 家并表清单。Eisenmann 于 2026-07-01 完成收购，战略含义是扩大汽车涂装系统与欧洲工程服务能力，不能据此说机场 BHS 扩张。更新时分别维护集团总数、公司目录样本、办公地点和法律实体身份。
 
-每条记录建议保留：`source_url`、`published_at`、`checked_at`、`airport`、`terminal`、`project_name`、`contracting_party`、`scope`、`equipment`、`contract_amount_basis`、`status`、`confidence`、`open_questions`。日期分开记录原文发表、项目发生与本次核查时间。
+每条记录建议保留：`source_url`、`published_at`、`checked_at`、`airport`、`terminal`、`project_name`、`contracting_party`、`scope`、`equipment`、`contract_amount_basis`、`status`、`confidence`、`open_questions`。日期分开记录原文发表、项目发生与本次核查时间。公司变化另存 `corporate_events`：事件日、变化类型、实体、交易前后控制关系、机场业务关联、来源ID；机场结果另存 `tender_outcomes`：发生日、更新时间、IATA、结果分类、Daifuku角色、证据等级、金额性质和下一步。
 
 ## 下一轮深挖顺序
 

@@ -346,26 +346,40 @@
     return Number.isFinite(last)&&now-last>=s.frequency_days*86400000;
   }
   function tracking() {
-    $('track-project-count').textContent=data.projects.length;
-    $('track-market-count').textContent=countries().length;
+    $('track-outcome-count').textContent=data.tender_outcomes.length;
+    $('track-airport-count').textContent=unique(data.tender_outcomes.map(x=>x.iata)).length;
     $('track-source-count').textContent=data.sources.length;
     $('track-due-count').textContent=data.sources.filter(s=>s.active&&due(s)).length;
-    const signals=$('signal-list');
-    const priority={高:0,中:1,低:2};
-    [...data.signals].sort((a,b)=>priority[a.priority]-priority[b.priority]||b.event_date.localeCompare(a.event_date)).forEach(t=>{const card=document.createElement('article');card.className='signal-card';card.innerHTML=`<div class="signal-meta"><span class="badge ${t.priority==='高'?'high':''}">${esc(t.priority)}优先</span><span>${esc(t.status)}</span><span>${esc(t.topic)}</span><span>消息时间 ${esc(t.event_date)}</span></div><h3>${esc(t.title)}</h3><p>${esc(t.summary)}</p>${t.id==='T03'?`<small class="money-secondary">原始披露：¥65,244m；同期 ¥53,684m · ${esc(fxNote())}</small>`:''}<p class="next"><b>下一步：</b>${esc(t.next_action)}</p>${links(t.source_ids)}`;signals.append(card);});
-    options($('project-region'),unique(data.projects.map(p=>p.region)));
-    options($('project-category'),unique(data.projects.map(p=>p.category)));
-    options($('project-stage'),unique(data.projects.map(p=>p.stage)));
-    const renderProjects=()=>{
-      const region=$('project-region').value,cat=$('project-category').value,stage=$('project-stage').value,q=$('project-search').value.trim().toLocaleLowerCase();
-      const filtered=data.projects.filter(p=>(region==='全部'||p.region===region)&&(cat==='全部'||p.category===cat)&&(stage==='全部'||p.stage===stage)&&[p.name,p.airport,p.city,p.iata,p.country,p.scope,p.stage,p.metric].join(' ').toLocaleLowerCase().includes(q));
-      $('project-result').textContent=`显示 ${filtered.length} / ${data.projects.length} 个项目；已交付并不表示有当前开放招标。`;
-      $('project-list').replaceChildren(...filtered.map(p=>projectButton(p)));
+
+    const timeline=$('corporate-timeline');
+    const events=[...data.corporate_events].sort((a,b)=>a.event_date.localeCompare(b.event_date)||a.id.localeCompare(b.id));
+    $('corporate-summary').textContent=`${events.length} 个关键节点 · 从创立、机场业务并购到 2026 年最新并表披露；这不是所有法人变更的完整登记册。`;
+    timeline.replaceChildren(...events.map(e=>{
+      const card=document.createElement('article');card.className='timeline-event';
+      const moneyBlock=e.money_display?`<div class="evidence-money"><strong>US$${compactMoney(e.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(e.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(e.amount_basis)}</small></div>`:'';
+      card.innerHTML=`<time>${esc(e.event_date)}</time><div class="timeline-event-body"><span class="timeline-type">${esc(e.event_type)}</span><h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p><p class="timeline-control"><b>控制权 / 组织变化：</b>${esc(e.ownership_change)}</p><p class="timeline-airport"><b>与机场业务的关系：</b>${esc(e.airport_relevance)}</p>${moneyBlock}${links(e.source_ids)}</div>`;
+      return card;
+    }));
+
+    options($('outcome-region'),unique(data.tender_outcomes.map(x=>x.region)).sort((a,b)=>a.localeCompare(b,'zh-CN')));
+    options($('outcome-status'),unique(data.tender_outcomes.map(x=>x.outcome)).sort((a,b)=>a.localeCompare(b,'zh-CN')));
+    const renderOutcomes=()=>{
+      const region=$('outcome-region').value,status=$('outcome-status').value,q=$('outcome-search').value.trim().toLocaleLowerCase();
+      const filtered=[...data.tender_outcomes].filter(o=>(region==='全部'||o.region===region)&&(status==='全部'||o.outcome===status)&&[o.iata,o.airport,o.country,o.region,o.category,o.outcome,o.summary,o.daifuku_role,o.next_action].join(' ').toLocaleLowerCase().includes(q)).sort((a,b)=>b.event_date.localeCompare(a.event_date)||a.iata.localeCompare(b.iata));
+      $('outcome-result').textContent=`显示 ${filtered.length} / ${data.tender_outcomes.length} 条；记录的是可追溯公开样本，不是大福全球全部投标。`;
+      $('outcome-list').replaceChildren(...filtered.map(o=>{
+        const card=document.createElement('article');card.className='tender-card';
+        const statusClass=/争议|未决|未获|待决/.test(o.outcome)?'disputed':/正式授标|获标|续约|签约/.test(o.outcome)?'confirmed':'observed';
+        const moneyBlock=o.money_display?`<div class="tender-money"><strong>US$${compactMoney(o.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(o.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(o.amount_basis)}</small></div>`:'';
+        card.innerHTML=`<div class="tender-meta"><span>${esc(o.region)} · ${esc(o.country)} · ${esc(o.category)}</span><time>事件 ${esc(o.event_date)} · 更新 ${esc(o.updated_asof)}</time></div><div class="tender-heading"><span class="outcome-badge ${statusClass}">${esc(o.outcome)}</span><span class="airport-code">${esc(o.iata)}</span></div><h3>${esc(o.airport)}</h3><p>${esc(o.summary)}</p><div class="tender-role"><b>大福角色</b><span>${esc(o.daifuku_role)}</span></div>${moneyBlock}<div class="tender-next"><b>下一步</b><span>${esc(o.next_action)}</span></div><div class="tender-confidence">证据把握：${esc(o.confidence)}</div>${links(o.source_ids)}`;
+        return card;
+      }));
     };
-    ['project-region','project-category','project-stage','project-search'].forEach(id=>$(id).addEventListener(id==='project-search'?'input':'change',renderProjects));renderProjects();
+    ['outcome-region','outcome-status'].forEach(id=>$(id).addEventListener('change',renderOutcomes));$('outcome-search').addEventListener('input',renderOutcomes);renderOutcomes();
+
     const renderSources=()=>{
       const q=$('source-search').value.trim().toLocaleLowerCase(),status=$('source-filter').value;
-      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.kind,s.country_code,s.note].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='外部'?['一手外部资料','法定申报','工商登记'].includes(s.kind):status==='待复查'?due(s):!!s.last_checked)));
+      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.kind,s.country_code,s.note].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='外部'?['一手外部资料','法定申报','工商登记','机场/政府公告','政府采购平台','机场采购平台','财报'].includes(s.kind):status==='待复查'?due(s):!!s.last_checked)));
       filtered.sort((a,b)=>a.priority-b.priority||a.id.localeCompare(b.id));
       $('source-result').textContent=`显示 ${filtered.length} / ${data.sources.length} 条；“待复查”依据快照日期和 frequency_days 计算。`;
       const root=$('source-list');root.replaceChildren();

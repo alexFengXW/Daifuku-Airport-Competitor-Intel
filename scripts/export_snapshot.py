@@ -40,6 +40,11 @@ def converted_company(amount_m, currency):
     return {'usd_m': round(usd, 5), 'jpy_m': round(usd * FX['usd_jpy'], 3),
             'original_m': amount_m, 'original_currency': currency}
 
+def converted_evidence_amount(amount_m, currency):
+    if amount_m is None or currency is None:
+        return None
+    return converted_company(amount_m, currency)
+
 def main():
     if not DB.is_file():
         raise SystemExit(f'Missing database: {DB}')
@@ -49,7 +54,8 @@ def main():
     if errors != 'ok':
         raise SystemExit(f'SQLite integrity check failed: {errors}')
     tables = ('sources', 'projects', 'partners', 'facts', 'signals', 'comparisons',
-              'companies', 'company_locations', 'company_metrics')
+              'companies', 'company_locations', 'company_metrics', 'corporate_events',
+              'tender_outcomes')
     rows = {name: [dict(r) for r in db.execute(f'SELECT * FROM {name} ORDER BY id')] for name in tables}
     ids = {s['id'] for s in rows['sources']}
     for name in tables[1:]:
@@ -71,6 +77,9 @@ def main():
                 raise SystemExit(f'Unknown company in {name}/{r["id"]}')
     for r in rows['company_metrics']:
         r['money_display'] = converted_company(r['amount_m'],r['currency'])
+    for name in ('corporate_events','tender_outcomes'):
+        for r in rows[name]:
+            r['money_display'] = converted_evidence_amount(r['amount_m'],r['currency'])
     out = {'asof': datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat(),
            'method': '公开项目与机场业务子公司样本，并非集团全部公司/全球客户；财务字段各自标明集团或公司口径。',
            'fx': FX, **rows}

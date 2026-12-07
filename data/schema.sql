@@ -128,6 +128,46 @@ CREATE TABLE IF NOT EXISTS company_metrics (
   source_ids TEXT NOT NULL
 );
 
+-- Ownership, acquisition and legal-entity changes from Daifuku's founding to
+-- the latest disclosed consolidation perimeter. Dates are event dates, not
+-- necessarily the announcement/publication dates.
+CREATE TABLE IF NOT EXISTS corporate_events (
+  id TEXT PRIMARY KEY,
+  event_date TEXT NOT NULL,
+  event_type TEXT NOT NULL,
+  title TEXT NOT NULL,
+  summary TEXT NOT NULL,
+  ownership_change TEXT NOT NULL,
+  airport_relevance TEXT NOT NULL,
+  source_ids TEXT NOT NULL,
+  amount_m REAL,
+  currency TEXT CHECK(currency IS NULL OR currency IN ('USD','EUR','JPY','GBP')),
+  amount_basis TEXT NOT NULL DEFAULT ''
+);
+
+-- Airport tender/award/decision tracking. Statuses deliberately separate an
+-- owner award from a vendor claim, an award recommendation, a renewal, and a
+-- formally cancelled/voided procurement.
+CREATE TABLE IF NOT EXISTS tender_outcomes (
+  id TEXT PRIMARY KEY,
+  event_date TEXT NOT NULL,
+  updated_asof TEXT NOT NULL,
+  airport TEXT NOT NULL,
+  iata TEXT NOT NULL,
+  country TEXT NOT NULL,
+  region TEXT NOT NULL,
+  category TEXT NOT NULL,
+  outcome TEXT NOT NULL,
+  summary TEXT NOT NULL,
+  daifuku_role TEXT NOT NULL,
+  confidence TEXT NOT NULL,
+  next_action TEXT NOT NULL,
+  source_ids TEXT NOT NULL,
+  amount_m REAL,
+  currency TEXT CHECK(currency IS NULL OR currency IN ('USD','EUR','JPY','GBP')),
+  amount_basis TEXT NOT NULL DEFAULT ''
+);
+
 CREATE TABLE IF NOT EXISTS checks (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   source_id TEXT NOT NULL REFERENCES sources(id),
@@ -144,3 +184,5 @@ CREATE INDEX IF NOT EXISTS idx_checks_source_date ON checks(source_id, checked_a
 CREATE INDEX IF NOT EXISTS idx_projects_region ON projects(region, country_code);
 CREATE INDEX IF NOT EXISTS idx_company_locations_region ON company_locations(region, country_code);
 CREATE INDEX IF NOT EXISTS idx_company_metrics_company ON company_metrics(company_id, period);
+CREATE INDEX IF NOT EXISTS idx_corporate_events_date ON corporate_events(event_date);
+CREATE INDEX IF NOT EXISTS idx_tender_outcomes_date ON tender_outcomes(event_date DESC, region, iata);

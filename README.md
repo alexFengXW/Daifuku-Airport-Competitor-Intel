@@ -3,10 +3,10 @@
 **独立研究，不是大福官方站点。** 使用用户提供的 CIMC｜pteris 标识。站点按三个独立页面组织：
 
 1. [了解大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/)：项目地图、集团公司地点图、当地公司业务与经营数字、股东、并购链、项目伙伴。
-2. [追踪大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/tracking.html)：逐机场台账、当前待核线索、有效链接、轮巡优先级和频率。
+2. [追踪大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/tracking.html)：公司控制与收购时间线、机场中标/失标/争议结果、资源链接与轮巡状态。
 3. [大福 × Pteris](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/comparison.html)：同一维度的双方证据与待验证的竞争判断。
 
-**2026-12-07 快照：101 条逐机场项目记录、89 座可定位机场、26 个项目国家和地区、161 条来源记录、13 个追踪事项、8 组竞争对比。集团公司网络新增 53 家公开公司档案、123 处可定位办公室／工厂地点，涉及 25 个地图国家。** 项目地图可进入区域后拖动、缩放、按城市和机场定位；集团公司地图按地区聚合，点击地点可看当地公司照片、负责业务、经营情况与来源。大福 FY2026 三季报披露 71 家合并子公司；2026 公司简介列示集团覆盖 24 个国家和地区、约 55 家日本销售／服务办公室（2025 年末口径）。公司没有公布可核实的全球办公室总数，也未完整列出 71 家并表公司的名称，因此地图是公开资料样本，不是并表清单。大福自述 500 多座机场安装量，但没有公开逐国完整列表。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
+**2026-12-07 快照：101 条逐机场项目记录、89 座可定位机场、26 个项目国家和地区、186 条来源记录、17 个组织/控股时间节点、10 条机场招标结果样本、8 组竞争对比。集团公司网络新增 53 家公开公司档案、123 处可定位办公室／工厂地点，涉及 25 个地图国家。** 项目地图可进入区域后拖动、缩放、按城市和机场定位；集团公司地图按地区聚合，点击地点可看当地公司照片、负责业务、经营情况与来源。大福 FY2026 三季报披露 71 家合并子公司；2026 公司简介列示集团覆盖 24 个国家和地区、约 55 家日本销售／服务办公室（2025 年末口径）。公司没有公布可核实的全球办公室总数，也未完整列出 71 家并表公司的名称，因此地图是公开资料样本，不是并表清单。大福自述 500 多座机场安装量，但没有公开逐国完整列表。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
 
 仓库私有，站点沿用原有私有访问设置。未经用户授权，请不要公开竞争研究、Logo 或访问链接。
 
@@ -33,7 +33,7 @@ Pteris 的 2025 济南 T2/GTC BHS 中标额按展示汇率约 **US$83.5m** <smal
 
 ## 数据结构与更新
 
-`data/daifuku_intel.sqlite3` 是**持续跟踪的规范数据源**。`sources` 表存储 URL、发布方、主题、国家、优先级、`frequency_days`、启用状态、访问状态、最后检查时间；`checks` 追加每次检查的结果和变化前后状态。`projects`、`partners`、`facts`、`signals`、`comparisons` 存储项目研究；`companies` 保存法人、业务、披露边界和照片出处，`company_locations` 保存办公地点／工厂及所属法人，`company_metrics` 保存原币、年度和来源，导出时统一换算美元和日元。结构见 [`data/schema.sql`](data/schema.sql)。
+`data/daifuku_intel.sqlite3` 是**持续跟踪的规范数据源**。`sources` 表存储 URL、发布方、主题、国家、优先级、`frequency_days`、启用状态、访问状态、最后检查时间；`checks` 追加每次检查的结果和变化前后状态。`corporate_events` 存储公司控制权与收购时间线；`tender_outcomes` 存储机场正式授标、厂商获标公告、竞品推荐/争议、续约及正式取消状态；`projects`、`partners`、`facts`、`signals`、`comparisons` 存储其他项目研究；`companies` 保存法人、业务、披露边界和照片出处，`company_locations` 保存办公地点／工厂及所属法人，`company_metrics` 保存原币、年度和来源，导出时统一换算美元和日元。结构见 [`data/schema.sql`](data/schema.sql)。
 
 `dist/intel.json` 是从数据库导出的**只读站点快照**，不是第二份手工维护的真相。`dist/world-110m-lite.json` 是 Natural Earth 1:110m 世界边界的简化版本，来自 [datasets/geo-boundaries-world-110m](https://github.com/datasets/geo-boundaries-world-110m)（PDDL），只作底图，地点用近似坐标。`intel.json` 里的 `fx` 是 [欧洲央行 2026-12-04 参考汇率](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1)：EUR 1 = USD 1.0801 = JPY 173.95 = GBP 0.83413，因此 USD 1 ≈ JPY 161.05。页面金额以美元为主、日元小字为辅，保留原始币种与性质在 SQLite；这是统一展示日的约算，不是历史合同当日的实际汇率。旧版 `dist/data.json` 留作首轮证据档案；它不是后续更新的数据库基准。
 
@@ -79,9 +79,10 @@ scripts/external_evidence_20261207.py  外部采购、供应商与战略线索�
 scripts/map_city_and_projects_20261207.py  城市字段、地图扩充与 BOP3 纠正（可重复执行）
 scripts/company_network_20261207.py  机场法人／地点／经营指标及来源增量（可重复执行）
 scripts/group_network_20261207.py  集团公开公司、地点、并表数量与Eisenmann信息增量（可重复执行）
+scripts/tracking_history_outcomes_20261207.py  组织控股时间线、机场招标结果与外部采购资源增量（可重复执行）
 scripts/export_snapshot.py     校验关系并导出站点 JSON
 dist/index.html                了解大福及地图
-dist/tracking.html             追踪项目和资源
+dist/tracking.html             公司控制与收购时间线、机场招标结果和资源
 dist/comparison.html           大福 × Pteris 对比
 dist/intel.json                数据库生成快照
 dist/world-110m-lite.json      Natural Earth 简化底图
