@@ -5,7 +5,7 @@
   const safe = url => { try { const u = new URL(url); return u.protocol === 'https:' ? u.href : '#'; } catch { return '#'; } };
   const svgNS = 'http://www.w3.org/2000/svg';
   let data;
-  const market = { code: '全部', region: '全部', airport: null, scale: 1, center: [480,240] };
+  const market = { code: '全部', region: '全部', airport: null, group: null, scale: 1, center: [480,240] };
   let geography = null;
   let dragStart = null;
   let dragEndedAt = 0;
@@ -112,28 +112,33 @@
     updateMap();
   }
   function selectRegion(region) {
-    market.region=region;market.code='全部';market.airport=null;
+    market.region=region;market.code='全部';market.airport=null;market.group=null;
     if(region==='全部'){market.scale=1;market.center=[480,240];}
     else zoomTo(airports().filter(a=>a.region===region).map(a=>a.point));
     $('map-region').value=region;updateMap();
   }
   function selectMarket(code) {
     const item=data.projects.find(p=>p.country_code===code);if(!item)return;
-    market.region=item.region;market.code=code;market.airport=null;
+    market.region=item.region;market.code=code;market.airport=null;market.group=null;
     zoomTo(airports().filter(a=>a.code===code).map(a=>a.point));
     $('map-region').value=market.region;updateMap();
   }
   function selectAirport(key) {
     const a=airports().find(x=>x.key===key);if(!a)return;
-    market.region=a.region;market.code=a.code;market.airport=key;
+    market.region=a.region;market.code=a.code;market.airport=key;market.group=null;
     market.center=[...a.point];market.scale=Math.max(market.scale,7);clampCenter();
     $('map-region').value=a.region;updateMap();
   }
+  function selectAirportGroup(items) {
+    market.airport=null;market.code='全部';market.group=items.map(x=>x.a.key);
+    market.center=[items.reduce((sum,x)=>sum+x.a.point[0],0)/items.length,items.reduce((sum,x)=>sum+x.a.point[1],0)/items.length];
+    market.scale=Math.min(12,market.scale*1.8);clampCenter();updateMap();
+  }
   function marker(x,y,label,count,kind,onClick) {
     const group=svg('g',{class:`map-cluster ${kind}`,role:'button',tabindex:'0','aria-label':`${label}，${count} 个项目，点击查看`});
-    group.append(svg('circle',{cx:x,cy:y,r:kind==='region'?24:18}));
+    group.append(svg('circle',{cx:x,cy:y,r:kind==='region'?24:kind==='airport-group'?21:18}));
     const countText=svg('text',{x,y:y+5,'text-anchor':'middle',class:'cluster-count'});countText.textContent=count;group.append(countText);
-    const caption=svg('text',{x,y:y+(kind==='region'?45:34),'text-anchor':'middle',class:'cluster-caption'});caption.textContent=label;group.append(caption);
+    const caption=svg('text',{x,y:y+(kind==='region'?45:kind==='airport-group'?39:34),'text-anchor':'middle',class:'cluster-caption'});caption.textContent=label;group.append(caption);
     const title=svg('title');title.textContent=`${label} · ${count} 个项目`;group.append(title);
     group.addEventListener('click',e=>{e.stopPropagation();if(performance.now()-dragEndedAt>350)onClick();});
     group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();onClick();}});
@@ -155,19 +160,33 @@
         const [x,y]=screen(avg);layer.append(marker(x,y,region,data.projects.filter(p=>p.region===region).length,'region',()=>selectRegion(region)));
       });
     } else {
+      const cell=s<4?84:s<7?66:48,buckets=new Map();
       airports().filter(a=>a.region===market.region).forEach(a=>{
-        const [x,y]=screen(a.point);
-        if(x<-40||x>1000||y<-40||y>520)return;
-        const pin=marker(x,y,`${a.city} · ${a.iata||a.name}`,projectsAt(a).length,'airport',()=>selectAirport(a.key));
-        if(market.airport===a.key)pin.classList.add('selected');
-        if(market.code!=='全部'&&a.code!==market.code)pin.style.opacity='.34';
+        const [x,y]=screen(a.point);if(x<-40||x>1000||y<-40||y>520)return;
+        const key=`${Math.floor(x/cell)}:${Math.floor(y/cell)}`;
+        if(!buckets.has(key))buckets.set(key,[]);
+        buckets.get(key).push({a,x,y});
+      });
+      buckets.forEach(items=>{
+        const x=items.reduce((sum,item)=>sum+item.x,0)/items.length;
+        const y=items.reduce((sum,item)=>sum+item.y,0)/items.length;
+        const count=items.reduce((sum,item)=>sum+projectsAt(item.a).length,0);
+        const pin=items.length>1
+          ?marker(x,y,`${items.length} 座机场`,count,'airport-group',()=>selectAirportGroup(items))
+          :marker(x,y,items[0].a.city,count,'airport',()=>selectAirport(items[0].a.key));
+        if(items.length===1){
+          pin.setAttribute('aria-label',`${items[0].a.city} · ${items[0].a.iata||items[0].a.name}，${count} 个项目，点击查看`);
+          if(market.airport===items[0].a.key)pin.classList.add('selected');
+        }
+        if(market.code!=='全部'&&items.every(item=>item.a.code!==market.code))pin.style.opacity='.34';
         layer.append(pin);
       });
     }
     let list=market.code==='全部'?regionProjects:regionProjects.filter(p=>p.country_code===market.code);
     if(market.airport)list=list.filter(p=>airportKey(p)===market.airport);
+    else if(market.group)list=list.filter(p=>market.group.includes(airportKey(p)));
     const airport=airports().find(a=>a.key===market.airport);
-    $('market-name').textContent=airport?(`${airport.city} · ${airport.iata} / ${airport.name}`):market.code!=='全部'?(countries().find(x=>x[0]===market.code)?.[1]||market.code):(market.region==='全部'?'全球项目样本':market.region);
+    $('market-name').textContent=airport?(`${airport.city} · ${airport.iata} / ${airport.name}`):market.group?`${market.group.length} 座机场 · 城市列表可定位`:market.code!=='全部'?(countries().find(x=>x[0]===market.code)?.[1]||market.code):(market.region==='全部'?'全球项目样本':market.region);
     $('market-description').textContent=`${list.length} 个项目 · ${unique(list.map(airportKey)).length} 座机场。拖动地图定位，滚轮或按钮缩放；点城市跳转机场。`;
     const tags=$('market-tags');tags.replaceChildren();
     countries().filter(x=>available.has(x[0])).forEach(([code,name])=>{
@@ -178,7 +197,7 @@
     });
     const cities=$('city-tags');cities.replaceChildren();
     if(market.region!=='全部'){
-      airports().filter(a=>a.region===market.region&&(market.code==='全部'||a.code===market.code))
+      airports().filter(a=>a.region===market.region&&(market.code==='全部'||a.code===market.code)&&(!market.group||market.group.includes(a.key)))
         .sort((a,b)=>a.city.localeCompare(b.city,'zh-CN')||a.iata.localeCompare(b.iata))
         .forEach(a=>{
           const b=document.createElement('button');b.type='button';b.textContent=`${a.city} · ${a.iata} ${projectsAt(a).length}`;
