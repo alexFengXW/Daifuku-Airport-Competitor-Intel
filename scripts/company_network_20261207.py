@@ -9,6 +9,8 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / 'data/daifuku_intel.sqlite3'
 STAMP = datetime.now(ZoneInfo('Asia/Shanghai')).isoformat(timespec='seconds')
+ISO3 = {'US':'USA','CA':'CAN','GB':'GBR','FR':'FRA','NL':'NLD',
+        'NZ':'NZL','AU':'AUS','MY':'MYS','JP':'JPN','CN':'CHN'}
 
 # Company photographs are explicitly described; a product or team photograph is
 # never represented as an office building. Remote originals remain credited.
@@ -89,11 +91,13 @@ def main():
     db.executescript((ROOT/'data/schema.sql').read_text())
     with db:
         for sid,url,title,pub,kind,cat,code,priority,freq in sources:
+            code = ISO3.get(code,code)
             old = db.execute('SELECT id FROM sources WHERE url=?',(url,)).fetchone()
             if old and old[0] != sid:
                 raise SystemExit(f'URL already tracked as {old[0]}: {sid}; remap before proceeding')
             db.execute('INSERT OR IGNORE INTO sources (id,url,title,publisher,kind,category,country_code,priority,frequency_days,first_seen,last_checked,note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
                        (sid,url,title,pub,kind,cat,code,priority,freq,STAMP[:10],STAMP,'机场子公司和地点/经营资料，下一轮核对更新。'))
+            db.execute('UPDATE sources SET country_code=? WHERE id=?',(code,sid))
         for row in companies:
             db.execute('INSERT OR REPLACE INTO companies VALUES (?,?,?,?,?,?,?,?,?,?,?)',(*row[:-1],json.dumps(row[-1],ensure_ascii=False)))
         for row in locations:
