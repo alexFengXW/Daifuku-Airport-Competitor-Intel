@@ -20,6 +20,7 @@
   const partnerMoney = p => p.money_display ? `<div class="partner-amount"><strong>US$${compactMoney(p.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(p.money_display.jpy_m)}m · 2026-12-04 参考汇率约算</small><small>${esc(p.amount_basis)}</small></div>` : '';
 
   function showProject(p) {
+    $('detail-kind').textContent='PROJECT EVIDENCE';
     const body = $('dialog-body');
     body.innerHTML = `<div class="detail-meta">${esc(p.region)} · ${esc(p.country)} · ${esc(p.city)} · ${esc(p.category)} · ${esc(p.stage)}（截至 ${esc(p.stage_asof)}）</div><h2>${esc(p.name)}</h2><p>${esc(p.airport)}${p.iata ? ` / ${esc(p.iata)}` : ''}</p><h3>交付范围</h3><p>${esc(p.scope)}</p><h3>时间与指标</h3><p>${esc(p.milestone)}${p.metric ? ` · ${esc(p.metric)}` : ''}</p>${p.money_display ? `<h3>金额及口径</h3>${money(p)}` : ''}<h3>证据边界</h3><p>${esc(p.caveat || '尚须以业主验收和最新合同公告复核当前阶段。')}</p><h3>原始来源</h3><ul>${p.source_ids.map(id=>{const s=source(id);return s ? `<li><a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a> <small>(${esc(s.publisher)})</small></li>`:'';}).join('')}</ul>`;
     $('detail-dialog').showModal();
@@ -210,6 +211,113 @@
     $('map-zoom').textContent=`${s.toFixed(1)}×`;
     $('map-zoom-out').disabled=s<=1.01;
   }
+  const companyMap={region:'全部',scale:1,center:[480,240],selected:null};
+  let companyGeography=null, companyDrag=null, companyDraggedAt=0;
+  const companyPoint=l=>position([l.longitude,l.latitude]);
+  const companyOf=l=>data.companies.find(c=>c.id===l.company_id);
+  function showCompany(l) {
+    const c=companyOf(l), metrics=data.company_metrics.filter(m=>m.company_id===c.id);
+    const metricsHtml=metrics.length?`<div class="entity-metrics">${metrics.map(m=>{
+      const val=m.money_display,loss=val.usd_m<0,format=n=>Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:Math.abs(n)<1?3:2});
+      return `<div><span>${esc(m.period)} · ${esc(m.metric)}</span><b>${loss?'−':''}US$${format(val.usd_m)}m</b><small>≈ ${loss?'−':''}¥${format(val.jpy_m)}m · ${esc(m.note)}</small></div>`;
+    }).join('')}</div>`:'<p class="entity-empty">未找到该法人可复核的单独营收和利润表。</p>';
+    const locations=data.company_locations.filter(x=>x.company_id===c.id);
+    const photo=c.image_url?`<figure class="entity-photo"><img src="${safe(c.image_url)}" alt="${esc(c.image_caption)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>影像暂无法加载，请打开图片来源查看。</span><figcaption>${esc(c.image_caption)} <a href="${safe(c.image_source_url)}" target="_blank" rel="noopener noreferrer">原图来源 ↗</a></figcaption></figure>`:'';
+    $('detail-kind').textContent='COMPANY DOSSIER';
+    $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 机场业务网络</div><h2>${esc(c.name)}</h2>${c.former_name?`<p>原名：${esc(c.former_name)}</p>`:''}${photo}<h3>当地据点</h3><p><b>${esc(l.city)} · ${esc(l.location_type)}</b>：${esc(l.local_role)}</p><p>${esc(l.address)}</p><h3>这家公司负责什么</h3><p>${esc(c.business)}</p><h3>经营与布局</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>公司级经营数字</h3>${metricsHtml}<p class="entity-disclosure">${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑；日本两家公司原始币种为日元。</p><h3>其他有出处的地点</h3><div class="entity-location-chips">${locations.map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)}</button>`).join('')}</div><h3>原始来源</h3>${links(unique([...c.source_ids,...l.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
+    $('dialog-body').querySelectorAll('[data-location]').forEach(b=>b.addEventListener('click',()=>{const x=locations.find(a=>a.id===b.dataset.location);if(x)showCompany(x);}));
+    companyMap.selected=l.id;renderCompanyMap();if(!$('detail-dialog').open)$('detail-dialog').showModal();
+  }
+  function clampCompanyCenter(){const s=companyMap.scale;companyMap.center=[clamp(companyMap.center[0],480/s,960-480/s),clamp(companyMap.center[1],240/s,480-240/s)];}
+  function companyPointer(e){const root=$('company-world-map'),p=root.createSVGPoint();p.x=e.clientX;p.y=e.clientY;const c=root.getScreenCTM();return c?p.matrixTransform(c.inverse()):{x:480,y:240};}
+  function companyZoom(next,anchor={x:480,y:240}){
+    const old=companyMap.scale,s=clamp(next,1,12);
+    companyMap.center=[companyMap.center[0]+(anchor.x-480)*(1/old-1/s),companyMap.center[1]+(anchor.y-240)*(1/old-1/s)];
+    companyMap.scale=s;clampCompanyCenter();renderCompanyMap();
+  }
+  function selectCompanyRegion(region){
+    companyMap.region=region;companyMap.selected=null;
+    if(region==='全部'){companyMap.scale=1;companyMap.center=[480,240];}
+    else {
+      const pts=data.company_locations.filter(x=>x.region===region).map(companyPoint),xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
+      companyMap.center=[(Math.min(...xs)+Math.max(...xs))/2,(Math.min(...ys)+Math.max(...ys))/2];
+      companyMap.scale=clamp(Math.min(960/(Math.max(...xs)-Math.min(...xs)+170),480/(Math.max(...ys)-Math.min(...ys)+115)),1,7);
+      clampCompanyCenter();
+    }
+    $('company-region').value=region;renderCompanyMap();
+  }
+  function companyMarker(x,y,label,count,kind,action){
+    const g=svg('g',{class:`map-cluster company-pin ${kind}`,role:'button',tabindex:'0','aria-label':`${label}，${count} 处据点，点击查看`});
+    g.append(svg('circle',{cx:x,cy:y,r:kind==='region'?25:kind==='airport-group'?21:17}));
+    const n=svg('text',{x,y:y+5,'text-anchor':'middle',class:'cluster-count'});n.textContent=count;g.append(n);
+    const t=svg('text',{x,y:y+(kind==='region'?45:kind==='airport-group'?39:34),'text-anchor':'middle',class:'cluster-caption'});t.textContent=label;g.append(t);
+    g.addEventListener('click',e=>{e.stopPropagation();if(performance.now()-companyDraggedAt>350)action();});
+    g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action();}});
+    return g;
+  }
+  function renderCompanyMap(){
+    if(!companyGeography)return;
+    const s=companyMap.scale,[cx,cy]=companyMap.center,region=companyMap.region;
+    companyGeography.setAttribute('transform',`translate(480 240) scale(${s}) translate(${-cx} ${-cy})`);
+    const layer=$('company-map-markers');layer.replaceChildren();
+    const screen=l=>{const [x,y]=companyPoint(l);return [480+s*(x-cx),240+s*(y-cy)];};
+    if(region==='全部')unique(data.company_locations.map(l=>l.region)).forEach(r=>{
+      const group=data.company_locations.filter(l=>l.region===r),avg=[group.reduce((sum,l)=>sum+companyPoint(l)[0],0)/group.length,group.reduce((sum,l)=>sum+companyPoint(l)[1],0)/group.length];
+      layer.append(companyMarker(480+s*(avg[0]-cx),240+s*(avg[1]-cy),r,group.length,'region',()=>selectCompanyRegion(r)));
+    });
+    else {
+      const bucket=new Map(),cell=s<4?85:s<7?65:48;
+      data.company_locations.filter(l=>l.region===region).forEach(l=>{
+        const [x,y]=screen(l);if(x<-40||x>1000||y<-40||y>520)return;
+        const key=`${Math.floor(x/cell)}:${Math.floor(y/cell)}`;
+        if(!bucket.has(key))bucket.set(key,[]);bucket.get(key).push({l,x,y});
+      });
+      bucket.forEach(items=>{
+        const x=items.reduce((a,v)=>a+v.x,0)/items.length,y=items.reduce((a,v)=>a+v.y,0)/items.length;
+        const one=items.length===1;
+        const action=one?()=>showCompany(items[0].l):()=>{
+          companyMap.center=[items.reduce((a,v)=>a+companyPoint(v.l)[0],0)/items.length,items.reduce((a,v)=>a+companyPoint(v.l)[1],0)/items.length];
+          companyMap.scale=Math.min(12,s*1.8);clampCompanyCenter();renderCompanyMap();
+          $('company-region-description').textContent=`${items.length} 处相近地点：请从下方列表点选具体公司。`;
+        };
+        const pin=companyMarker(x,y,one?items[0].l.city:`${items.length} 处地点`,items.length,one?'airport':'airport-group',action);
+        if(one&&companyMap.selected===items[0].l.id)pin.classList.add('selected');layer.append(pin);
+      });
+    }
+    const visible=region==='全部'?data.company_locations:data.company_locations.filter(l=>l.region===region);
+    $('company-region-name').textContent=region==='全部'?'全球机场业务据点':region;
+    $('company-region-description').textContent=`${visible.length} 处地点 · ${unique(visible.map(l=>l.company_id)).length} 家相关法人。点城市查看业务照片与经营数据。`;
+    $('company-location-list').replaceChildren(...[...visible].sort((a,b)=>a.country.localeCompare(b.country,'zh-CN')||a.city.localeCompare(b.city,'zh-CN')).map(l=>{
+      const b=document.createElement('button');b.type='button';b.className='company-location'+(companyMap.selected===l.id?' selected':'');
+      b.innerHTML=`<b>${esc(l.city)} <span>${esc(l.location_type)}</span></b><small>${esc(companyOf(l).name)} · ${esc(l.country)}</small>`;
+      b.addEventListener('click',()=>showCompany(l));return b;
+    }));
+    $('company-zoom').textContent=`${s.toFixed(1)}×`;
+    $('company-zoom-out').disabled=s<=1.01;
+  }
+  function drawCompanyMap(geo){
+    const root=$('company-world-map');root.replaceChildren();companyGeography=svg('g');root.append(companyGeography);
+    const present=new Set(data.company_locations.map(l=>l.country_code));
+    const shape=poly=>poly.map(ring=>ring.map((pt,i)=>{const [x,y]=position(pt);return `${i?'L':'M'}${x.toFixed(1)},${y.toFixed(1)}`;}).join('')+'Z').join('');
+    geo.features.forEach(f=>{
+      const code=f.properties.iso_a3,polygons=f.geometry.type==='MultiPolygon'?f.geometry.coordinates:f.geometry.type==='Polygon'?[f.geometry.coordinates]:[];
+      const path=svg('path',{d:polygons.map(shape).join(''),class:'map-country'+(present.has(code)?' present':'')});companyGeography.append(path);
+      if(present.has(code))path.addEventListener('click',()=>{if(performance.now()-companyDraggedAt>350){const l=data.company_locations.find(x=>x.country_code===code);if(l)selectCompanyRegion(l.region);}});
+    });
+    root.append(svg('g',{id:'company-map-markers'}));
+    root.addEventListener('pointerdown',e=>{if(e.button!==0||companyDrag)return;companyDrag={id:e.pointerId,point:companyPointer(e),center:[...companyMap.center],scale:companyMap.scale,moved:false};});
+    root.addEventListener('pointermove',e=>{
+      if(!companyDrag||companyDrag.id!==e.pointerId)return;
+      const p=companyPointer(e),dx=p.x-companyDrag.point.x,dy=p.y-companyDrag.point.y;
+      if(!companyDrag.moved&&Math.hypot(dx,dy)<5)return;
+      if(!companyDrag.moved){companyDrag.moved=true;root.setPointerCapture(e.pointerId);root.classList.add('dragging');}
+      companyMap.center=[companyDrag.center[0]-dx/companyDrag.scale,companyDrag.center[1]-dy/companyDrag.scale];clampCompanyCenter();renderCompanyMap();e.preventDefault();
+    });
+    const end=e=>{if(!companyDrag||companyDrag.id!==e.pointerId)return;if(companyDrag.moved){companyDraggedAt=performance.now();if(root.hasPointerCapture(e.pointerId))root.releasePointerCapture(e.pointerId);}root.classList.remove('dragging');companyDrag=null;};
+    root.addEventListener('pointerup',end);root.addEventListener('pointercancel',end);
+    root.addEventListener('wheel',e=>{e.preventDefault();companyZoom(companyMap.scale*(e.deltaY<0?1.18:1/1.18),companyPointer(e));},{passive:false});
+    renderCompanyMap();
+  }
   async function about() {
     $('hero-count').textContent=data.projects.length;
     $('hero-markets').textContent=countries().length;
@@ -223,7 +331,13 @@
     const partners=$('partner-grid');
     const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
     [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
-    const geo=await fetch('world-110m-lite.json').then(r=>{if(!r.ok)throw Error('地图数据不可用');return r.json();});drawMap(geo);
+    $('company-summary').textContent=`${data.companies.length} 家机场相关法人、${data.company_locations.length} 处地点、${unique(data.company_locations.map(l=>l.country_code)).length} 个国家`;
+    options($('company-region'),unique(data.company_locations.map(l=>l.region)));
+    $('company-region').addEventListener('change',e=>selectCompanyRegion(e.target.value));
+    $('company-reset').addEventListener('click',()=>selectCompanyRegion('全部'));
+    $('company-zoom-in').addEventListener('click',()=>companyZoom(companyMap.scale*1.35));
+    $('company-zoom-out').addEventListener('click',()=>companyZoom(companyMap.scale/1.35));
+    const geo=await fetch('world-110m-lite.json').then(r=>{if(!r.ok)throw Error('地图数据不可用');return r.json();});drawMap(geo);drawCompanyMap(geo);
   }
 
   function due(s) {
@@ -251,7 +365,7 @@
     ['project-region','project-category','project-stage','project-search'].forEach(id=>$(id).addEventListener(id==='project-search'?'input':'change',renderProjects));renderProjects();
     const renderSources=()=>{
       const q=$('source-search').value.trim().toLocaleLowerCase(),status=$('source-filter').value;
-      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.kind,s.country_code,s.note].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='外部'?s.kind==='一手外部资料':status==='待复查'?due(s):!!s.last_checked)));
+      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.kind,s.country_code,s.note].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='外部'?['一手外部资料','法定申报','工商登记'].includes(s.kind):status==='待复查'?due(s):!!s.last_checked)));
       filtered.sort((a,b)=>a.priority-b.priority||a.id.localeCompare(b.id));
       $('source-result').textContent=`显示 ${filtered.length} / ${data.sources.length} 条；“待复查”依据快照日期和 frequency_days 计算。`;
       const root=$('source-list');root.replaceChildren();

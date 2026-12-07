@@ -7,6 +7,7 @@
 | 主题 | 应采集的字段 | 高价值证据 | 目前缺口 |
 | --- | --- | --- | --- |
 | 公司与业务边界 | 集团公司、签约实体、品牌、制造/集成/运维角色、收购或合作关系 | 集团公司名录、产品目录、授标/合同主体 | PBB 整桥是否自产、区域代理 |
+| 法人经营与地点 | 法人登记名、前名、总部/分支/工厂、当地业务、单独营收与损益年度、照片出处 | 法定申报、子公司决算公告、工商登记、集团官方地址 | UK 2025 数字、荷兰/马来西亚更名的正式登记、其他国家子公司独立财务 |
 | BHS 产品 | 值机输送、SBD、入线检测、HBS/CBIS、TTS/BTS/ICS、EBS、到达提取的型号及数量 | BOQ、技术规格书、案例的设备清单 | 各型号价格、极限工况 |
 | 系统性能 | 峰值与常态 bags/h、行李在系统时间、可用率、MTBF/MTTR、错误分拣率、kWh/bag、占地 | 业主验收、运营报告、投标承诺与测量方法 | 跨机场同口径对照 |
 | 软件接口 | BRS、SCADA、WCS/PLC、AODB/FIDS、EDS/CT、RFID/条码、IATA 753 事件点、备援 | 接口清单、架构图、测试报告 | Airflow/Smartflow/Sym3 的部署边界 |
@@ -39,6 +40,8 @@
 | [法院采购争议](https://jpr.azcourts.gov/Portals/1/OpinionFiles/Div1/2026/1%20CA-CV%2025-0886%20-%20DAIFUKU%20v.%20CITY%20OF%20PHOENIX.pdf?ver=COYzA7gqdIzwbj4_KRgzQQ%3D%3D#page=2)及 [RNO 董事会包](https://www.renoairport.com/wp-content/uploads/2026/06/11-12-2026-Board-Agenda_packet.pdf#page=38) | PHX 新标可能失去优势；RNO 大福参与评估但控制升级拟由 Brock 承包 | 最终裁判与授标、控制软件升级是否由竞品取得 |
 
 注意：法院记录或业主预算可验证竞争压力与交付结构，但“公开证据集中于北美”也可能只是公开采购制度更透明，不能直接代表大福真实全球收入权重。
+
+**法人网络的复核入口：** [英国 Companies House](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history) 的 Daifuku Airport UK（旧名 Logan）2024 法定账目可拆出营收、营业亏损及维护业务收入；[日本两家机场子公司公告](https://www.daifuku.com/jp/ir/stock/notice/)有 2025 净利润、净资产，但没有营收，不能计算利润率。[荷兰公司工商索引](https://companyinfo.nl/organisatieprofiel/dienstverlening-voor-de-luchtvaart/daifuku-airport-netherlands-b-v-hoofddorp-24166429-000001701045)显示运营法人不同于官网列名的 Group B.V.；马来西亚官网新旧名称并存，后续以当地登记核对。每个图片在 `companies` 中写明是办公楼、团队还是业务示意，不能将通用照片冒充当地厂区。
 
 每条记录建议保留：`source_url`、`published_at`、`checked_at`、`airport`、`terminal`、`project_name`、`contracting_party`、`scope`、`equipment`、`contract_amount_basis`、`status`、`confidence`、`open_questions`。日期分开记录原文发表、项目发生与本次核查时间。
 

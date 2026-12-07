@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / 'data' / 'daifuku_intel.sqlite3'
 OUT = ROOT / 'dist' / 'intel.json'
-FX = {'asof': '2026-12-04', 'eur_usd': 1.0801, 'eur_jpy': 173.95,
+FX = {'asof': '2026-12-04', 'eur_usd': 1.0801, 'eur_jpy': 173.95, 'eur_gbp': 0.83413,
       'usd_jpy': 173.95 / 1.0801, 'eur_cny': 7.2049,
       'source_url': 'https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1',
       'method': '仅用于网页统一展示的当日参考汇率；历史项目原始币种及金额保留在 SQLite，不表示当年交易汇率。'}
@@ -26,6 +26,11 @@ def converted_project(amount):
     return {'usd_m': round(usd, 4), 'jpy_m': round(usd * FX['usd_jpy'], 2),
             'qualifier': '+' if lower_bound else '', 'original_currency': 'EUR' if unit == '€' else 'USD'}
 
+def converted_company(amount_m, currency):
+    usd = amount_m if currency == 'USD' else amount_m / FX['usd_jpy'] if currency == 'JPY' else amount_m * FX['eur_usd'] / FX['eur_gbp']
+    return {'usd_m': round(usd, 5), 'jpy_m': round(usd * FX['usd_jpy'], 3),
+            'original_m': amount_m, 'original_currency': currency}
+
 def main():
     if not DB.is_file():
         raise SystemExit(f'Missing database: {DB}')
@@ -34,7 +39,8 @@ def main():
     errors = db.execute('PRAGMA integrity_check').fetchone()[0]
     if errors != 'ok':
         raise SystemExit(f'SQLite integrity check failed: {errors}')
-    tables = ('sources', 'projects', 'partners', 'facts', 'signals', 'comparisons')
+    tables = ('sources', 'projects', 'partners', 'facts', 'signals', 'comparisons',
+              'companies', 'company_locations', 'company_metrics')
     rows = {name: [dict(r) for r in db.execute(f'SELECT * FROM {name} ORDER BY id')] for name in tables}
     ids = {s['id'] for s in rows['sources']}
     for name in tables[1:]:
@@ -49,8 +55,15 @@ def main():
         r['money_display'] = converted_project(r['amount'])
     for r in rows['partners']:
         r['money_display'] = converted_project(r['amount'])
+    company_ids = {c['id'] for c in rows['companies']}
+    for name in ('company_locations','company_metrics'):
+        for r in rows[name]:
+            if r['company_id'] not in company_ids:
+                raise SystemExit(f'Unknown company in {name}/{r["id"]}')
+    for r in rows['company_metrics']:
+        r['money_display'] = converted_company(r['amount_m'],r['currency'])
     out = {'asof': datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat(),
-           'method': '已核实公开项目样本，不是完整全球客户名单；财务为集团口径。',
+           'method': '公开项目与机场业务子公司样本，并非集团全部公司/全球客户；财务字段各自标明集团或公司口径。',
            'fx': FX, **rows}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('Exported', OUT, {k:len(v) for k,v in rows.items()})

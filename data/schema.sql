@@ -86,6 +86,48 @@ CREATE TABLE IF NOT EXISTS comparisons (
   source_ids TEXT NOT NULL
 );
 
+-- A company is a legal entity. A location is an office, branch, or plant,
+-- and must not be counted as a separate subsidiary.
+CREATE TABLE IF NOT EXISTS companies (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  former_name TEXT NOT NULL DEFAULT '',
+  parent_note TEXT NOT NULL,
+  business TEXT NOT NULL,
+  operations TEXT NOT NULL,
+  disclosure_note TEXT NOT NULL,
+  image_url TEXT NOT NULL DEFAULT '',
+  image_caption TEXT NOT NULL DEFAULT '',
+  image_source_url TEXT NOT NULL DEFAULT '',
+  source_ids TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS company_locations (
+  id TEXT PRIMARY KEY,
+  company_id TEXT NOT NULL REFERENCES companies(id),
+  location_type TEXT NOT NULL CHECK (location_type IN ('总部','分支办公室','办公室','工厂','装配厂')),
+  city TEXT NOT NULL,
+  country TEXT NOT NULL,
+  country_code TEXT NOT NULL,
+  region TEXT NOT NULL,
+  latitude REAL NOT NULL CHECK (latitude BETWEEN -90 AND 90),
+  longitude REAL NOT NULL CHECK (longitude BETWEEN -180 AND 180),
+  address TEXT NOT NULL,
+  local_role TEXT NOT NULL,
+  source_ids TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS company_metrics (
+  id TEXT PRIMARY KEY,
+  company_id TEXT NOT NULL REFERENCES companies(id),
+  period TEXT NOT NULL,
+  metric TEXT NOT NULL,
+  amount_m REAL NOT NULL,
+  currency TEXT NOT NULL CHECK (currency IN ('GBP','JPY','USD')),
+  note TEXT NOT NULL DEFAULT '',
+  source_ids TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS checks (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   source_id TEXT NOT NULL REFERENCES sources(id),
@@ -100,3 +142,5 @@ CREATE TABLE IF NOT EXISTS checks (
 CREATE INDEX IF NOT EXISTS idx_sources_due ON sources(active, priority, last_checked, frequency_days);
 CREATE INDEX IF NOT EXISTS idx_checks_source_date ON checks(source_id, checked_at DESC);
 CREATE INDEX IF NOT EXISTS idx_projects_region ON projects(region, country_code);
+CREATE INDEX IF NOT EXISTS idx_company_locations_region ON company_locations(region, country_code);
+CREATE INDEX IF NOT EXISTS idx_company_metrics_company ON company_metrics(company_id, period);

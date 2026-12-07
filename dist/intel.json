@@ -1,10 +1,11 @@
 {
   "asof": "2026-12-07",
-  "method": "已核实公开项目样本，不是完整全球客户名单；财务为集团口径。",
+  "method": "公开项目与机场业务子公司样本，并非集团全部公司/全球客户；财务字段各自标明集团或公司口径。",
   "fx": {
     "asof": "2026-12-04",
     "eur_usd": 1.0801,
     "eur_jpy": 173.95,
+    "eur_gbp": 0.83413,
     "usd_jpy": 161.04990278677897,
     "eur_cny": 7.2049,
     "source_url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1",
@@ -760,6 +761,159 @@
       "note": "律师事务所案例证实 Montreal-Trudeau 机场，但没有合同起止日。"
     },
     {
+      "id": "S131",
+      "url": "https://www.daifuku.com/company/groupcompanies/",
+      "title": "大福全球集团网络（全业务）",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "公司网络",
+      "country_code": "",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S132",
+      "url": "https://www.daifuku.com/company/groupcompanies/america-airport/",
+      "title": "Daifuku Airport America 法人与四处地点",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "US",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S133",
+      "url": "https://www.daifuku.com/company/groupcompanies/americas/",
+      "title": "北美集团公司与 Services America 业务",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "US",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S134",
+      "url": "https://www.daifuku.com/company/groupcompanies/europe-airport/",
+      "title": "Daifuku Airport UK 与法国分支",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "GB",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S135",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history/MzQ3MDU1NjI0MGFkaXF6a2N4/document#page=13",
+      "title": "Daifuku Logan 2024 法定财报",
+      "publisher": "UK Companies House",
+      "kind": "法定申报",
+      "category": "子公司财务",
+      "country_code": "GB",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S136",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03116545",
+      "title": "Daifuku Airport UK 法人名称及申报",
+      "publisher": "UK Companies House",
+      "kind": "工商登记",
+      "category": "机场子公司",
+      "country_code": "GB",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S137",
+      "url": "https://www.daifuku.com/company/groupcompanies/europe/",
+      "title": "大福欧洲机场集团公司与地址",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "NL",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S138",
+      "url": "https://www.scarabee.com/about-us/",
+      "title": "Daifuku Airport Netherlands 业务及团队",
+      "publisher": "Daifuku Airport Netherlands",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "NL",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S139",
+      "url": "https://www.daifuku.com/company/groupcompanies/oceania/",
+      "title": "Daifuku Oceania 业务及区域办公室",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "NZ",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
       "id": "S14",
       "url": "https://daifukuatec.com/news/checkpoint-property-screening-system-achieves-tsa-qualified-products-list-in-the-u-s",
       "title": "Scarabee CPSS 与 Smiths CT 合作",
@@ -775,6 +929,176 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
+    },
+    {
+      "id": "S140",
+      "url": "https://www.daifuku.com/cn/company/groupcompanies/asiapacific/",
+      "title": "亚太集团公司及马来西亚、上海机场主体",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "MY",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S141",
+      "url": "https://www.daifuku.com/jp/company/groupcompanies/japan/",
+      "title": "日本两家机场子公司地址与业务",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "JP",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S142",
+      "url": "https://www.daifuku.com/jp/ir/assets/202512_APJP.pdf",
+      "title": "Airport Technologies Japan 2025 决算公告",
+      "publisher": "Daifuku IR",
+      "kind": "法定公告",
+      "category": "子公司财务",
+      "country_code": "JP",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S143",
+      "url": "https://www.daifuku.com/jp/ir/assets/202512_SAGJ.pdf",
+      "title": "Scarabee Aviation Group Japan 2025 决算公告",
+      "publisher": "Daifuku IR",
+      "kind": "法定公告",
+      "category": "子公司财务",
+      "country_code": "JP",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S144",
+      "url": "https://www.daifuku.com/company/news/2019/0808_01/",
+      "title": "收购 Scarabee 与 Intersystems，扩展机场软件",
+      "publisher": "Daifuku",
+      "kind": "新闻稿",
+      "category": "资本链",
+      "country_code": "",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S145",
+      "url": "https://www.daifuku.com/daifuku-square/article/000782/",
+      "title": "大福机场业务与维保现场照片",
+      "publisher": "Daifuku Square",
+      "kind": "官网",
+      "category": "公司影像",
+      "country_code": "",
+      "priority": 3,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S146",
+      "url": "https://www.daifuku.com/ir/assets/profile2026_en.pdf#page=29",
+      "title": "2026 全球关联公司及机场实体清单",
+      "publisher": "Daifuku IR",
+      "kind": "年报",
+      "category": "机场子公司",
+      "country_code": "",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S147",
+      "url": "https://companyinfo.nl/organisatieprofiel/dienstverlening-voor-de-luchtvaart/daifuku-airport-netherlands-b-v-hoofddorp-24166429-000001701045",
+      "title": "荷兰运营法人 Daifuku Airport Netherlands B.V.",
+      "publisher": "Company.info / KVK",
+      "kind": "工商登记",
+      "category": "机场子公司",
+      "country_code": "NL",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S148",
+      "url": "https://www.daifuku.com/company/groupcompanies/malaysia-airport/",
+      "title": "马来西亚旧称 BCS Integration 及工厂",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "MY",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
+    },
+    {
+      "id": "S149",
+      "url": "https://www.daifuku.com/company/groupcompanies/asiapacific/",
+      "title": "上海机场信息技术公司与地址",
+      "publisher": "Daifuku",
+      "kind": "官网",
+      "category": "机场子公司",
+      "country_code": "CN",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07T13:31:46+08:00",
+      "last_change": null,
+      "note": "机场子公司和地点/经营资料，下一轮核对更新。"
     },
     {
       "id": "S15",
@@ -5789,6 +6113,602 @@
         "S84",
         "S48"
       ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "C01",
+      "name": "Daifuku Airport America Corporation",
+      "former_name": "Jervis B. Webb Company",
+      "parent_note": "大福北美控股公司下的机场系统主体。",
+      "business": "机场 BHS 的销售、工程、制造、安装、售后；另有 AGV 业务。",
+      "operations": "Novi 的工程与客户接口配合密歇根州制造和肯塔基州装配。北美大型新建与升级项目可由本地体系交付。",
+      "disclosure_note": "未找到公开单独营收或利润表。",
+      "image_url": "https://www.daifuku.com/showroom/assets/images/aaic/003.jpg",
+      "image_caption": "官方照片：Novi 机场与 AGV 展示中心，不是各地工厂照片。",
+      "image_source_url": "https://www.daifuku.com/showroom/aaic/",
+      "source_ids": [
+        "S132",
+        "S133",
+        "S146"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "Daifuku Services America Corporation",
+      "former_name": "Elite Line Services, Inc.",
+      "parent_note": "大福北美控股公司下的机场设施运维主体，与 C01 分工。",
+      "business": "美国机场 BHS 与登机桥的运营和维护。",
+      "operations": "以驻场运行、维修及合同续签维持存量系统服务收入；具体单项目以业主合同为准。",
+      "disclosure_note": "未找到公开单独营收或利润表。",
+      "image_url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img010.jpg",
+      "image_caption": "官方业务照片：机场行李输送机维护场景，非 Carrollton 办公室外观。",
+      "image_source_url": "https://www.daifuku.com/daifuku-square/article/000782/",
+      "source_ids": [
+        "S133",
+        "S145"
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "Daifuku Airport UK Ltd.",
+      "former_name": "Daifuku Logan Ltd.",
+      "parent_note": "英国法人；法国 Alfortville 是其分支办公室。",
+      "business": "欧洲与非洲机场 BHS 工程、制造、安装和售后。",
+      "operations": "Hull 是欧洲机场业务制造基地。2024 年财报解释了低期初订单、亏损项目与扩厂；并提出为荷兰姊妹公司生产安检通道。",
+      "disclosure_note": "已读取 2024 法定账目；2025 年申报状态须继续复核，不把 2024 说成最新年度。",
+      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/europe-airport/001.jpg",
+      "image_caption": "官方照片：Hull 公司建筑外观。",
+      "image_source_url": "https://www.daifuku.com/company/groupcompanies/europe-airport/",
+      "source_ids": [
+        "S134",
+        "S135",
+        "S136"
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "Daifuku Airport Netherlands Group B.V.",
+      "former_name": "Scarabee Aviation Group B.V.",
+      "parent_note": "大福荷兰机场业务集团主体；当地另有运营法人 Daifuku Airport Netherlands B.V.，不能把两者混为一家公司。",
+      "business": "机场行李软件、自助托运、智能安检通道的产品与服务。",
+      "operations": "Scarabee 在 2019 年进入大福集团，2026 年成为全资子公司并启用大福机场荷兰品牌；Hoofddorp 是团队所在地。",
+      "disclosure_note": "未从公开资料读取可复核的单独营收或利润，工商目录的集团主体与运营法人须分开追踪。",
+      "image_url": "https://www.scarabee.com/wp-content/uploads/2024/05/Scarabee-240422_1_0847-1024x683.jpg",
+      "image_caption": "官方团队照片：荷兰机场业务团队，非办公室外观。",
+      "image_source_url": "https://www.scarabee.com/about-us/",
+      "source_ids": [
+        "S137",
+        "S138",
+        "S147"
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "Daifuku Oceania Limited",
+      "former_name": "BCS Group Ltd.",
+      "parent_note": "新西兰集团主体；旗下澳大利亚、马来西亚关联公司存在独立法人。",
+      "business": "机场 BHS/自助托运、包裹分拣、仓储物流系统的销售、工程、安装与服务。",
+      "operations": "Auckland 总部统筹澳大利亚办公室与马来西亚制造资源。机场业务和非机场物流业务并行，不能把公司整体经营等同 BHS。",
+      "disclosure_note": "未找到公开可复核的该法人单独营收或利润。",
+      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/oceania/001.jpg",
+      "image_caption": "官方照片：Auckland 公司建筑外观。",
+      "image_source_url": "https://www.daifuku.com/company/groupcompanies/oceania/",
+      "source_ids": [
+        "S139",
+        "S146"
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "Daifuku Airport Malaysia Sdn. Bhd.",
+      "former_name": "BCS Integration Solutions Sdn. Bhd.",
+      "parent_note": "Daifuku Oceania 旗下马来西亚机场业务法人；官网新旧名称并存，后续以当地注册档案复核。",
+      "business": "机场 BHS、包裹分拣系统的销售、工程、安装和售后。",
+      "operations": "Kuala Lumpur 是办公室，Nilai 为当地工厂；Daifuku Oceania 也把马来西亚工厂列作其区域生产资源。",
+      "disclosure_note": "未找到公开单独营收或利润；旧官网仍使用 BCS Integration 名称。",
+      "image_url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img013.jpg",
+      "image_caption": "官方产品照片：自助托运设备，非马来西亚办公室或工厂实景。",
+      "image_source_url": "https://www.daifuku.com/daifuku-square/article/000782/",
+      "source_ids": [
+        "S139",
+        "S140",
+        "S148"
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "Daifuku Airport Technologies Japan Co., Ltd.",
+      "former_name": "",
+      "parent_note": "大福日本机场业务子公司。",
+      "business": "机场系统销售与服务；2025 公告说明涉及 BHS 设计、制造、销售、运营和维护。",
+      "operations": "东京设销售与服务据点。其法定公告显示 2025 年小幅净利，但净资产仍为负且有集团内借款。",
+      "disclosure_note": "日本公告仅披露资产负债表及净利，没有可用于计算该公司利润率的营业收入。",
+      "image_url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img007.jpg",
+      "image_caption": "官方业务照片：机场控制室，非东京办公楼。",
+      "image_source_url": "https://www.daifuku.com/daifuku-square/article/000782/",
+      "source_ids": [
+        "S141",
+        "S142",
+        "S145"
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "Scarabee Aviation Group – Japan Co., Ltd.",
+      "former_name": "",
+      "parent_note": "荷兰 Scarabee 体系的日本机场业务主体，具体股权穿透继续核实。",
+      "business": "自助托运与智能安检通道的销售、安装、运行和维护。",
+      "operations": "东京天王洲设点，面向日本市场交付旅客自助与安检设备；2025 年法定公告披露正净利。",
+      "disclosure_note": "公告没有营业收入，因此不能推算其利润率。",
+      "image_url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img013.jpg",
+      "image_caption": "官方产品照片：旅客自助托运设备，非东京办公楼。",
+      "image_source_url": "https://www.daifuku.com/daifuku-square/article/000782/",
+      "source_ids": [
+        "S141",
+        "S143",
+        "S145"
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "Daifuku Airport China Limited / 智略信息技术（上海）有限公司",
+      "former_name": "",
+      "parent_note": "大福集团机场信息系统在上海的实体；与大福中国仓储/汽车主体区别。",
+      "business": "机场信息管理系统的开发、销售、安装与售后。",
+      "operations": "上海公司是机场 IT 业务入口。2019 年大福收购澳大利亚 Intersystems 以加强机场数字解决方案；不能据此推定上海公司承担 BHS 工程总包。",
+      "disclosure_note": "未找到公开单独营收或利润。",
+      "image_url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img007.jpg",
+      "image_caption": "官方业务照片：机场系统控制室，非上海办公楼；仅说明关联业务类型。",
+      "image_source_url": "https://www.daifuku.com/daifuku-square/article/000782/",
+      "source_ids": [
+        "S144",
+        "S149"
+      ]
+    }
+  ],
+  "company_locations": [
+    {
+      "id": "L01",
+      "company_id": "C01",
+      "location_type": "总部",
+      "city": "Novi",
+      "country": "美国",
+      "country_code": "USA",
+      "region": "北美",
+      "latitude": 42.48,
+      "longitude": -83.48,
+      "address": "30100 Cabot Drive, Novi, MI 48377",
+      "local_role": "机场系统工程、销售和客户接口。",
+      "source_ids": [
+        "S132"
+      ]
+    },
+    {
+      "id": "L02",
+      "company_id": "C01",
+      "location_type": "工厂",
+      "city": "Boyne City",
+      "country": "美国",
+      "country_code": "USA",
+      "region": "北美",
+      "latitude": 45.22,
+      "longitude": -85.01,
+      "address": "300 M-75 South, Boyne City, MI 49712",
+      "local_role": "Northern Michigan BHS/AGV 制造。",
+      "source_ids": [
+        "S132"
+      ]
+    },
+    {
+      "id": "L03",
+      "company_id": "C01",
+      "location_type": "装配厂",
+      "city": "Louisville",
+      "country": "美国",
+      "country_code": "USA",
+      "region": "北美",
+      "latitude": 38.2,
+      "longitude": -85.68,
+      "address": "4325 Robards Lane, Louisville, KY 40218",
+      "local_role": "机场系统设备装配。",
+      "source_ids": [
+        "S132"
+      ]
+    },
+    {
+      "id": "L04",
+      "company_id": "C01",
+      "location_type": "分支办公室",
+      "city": "Montréal",
+      "country": "加拿大",
+      "country_code": "CAN",
+      "region": "北美",
+      "latitude": 45.48,
+      "longitude": -73.56,
+      "address": "1396 Rue Saint-Patrick, Suite 100, Montréal, QC H3K 2C8",
+      "local_role": "加拿大业务分支；非法人总部。",
+      "source_ids": [
+        "S132"
+      ]
+    },
+    {
+      "id": "L05",
+      "company_id": "C02",
+      "location_type": "总部",
+      "city": "Carrollton",
+      "country": "美国",
+      "country_code": "USA",
+      "region": "北美",
+      "latitude": 32.97,
+      "longitude": -96.9,
+      "address": "1505 Luna Road, Suite 150, Carrollton, TX 75006",
+      "local_role": "美国机场设施运维组织总部。",
+      "source_ids": [
+        "S133"
+      ]
+    },
+    {
+      "id": "L06",
+      "company_id": "C03",
+      "location_type": "总部",
+      "city": "Hull",
+      "country": "英国",
+      "country_code": "GBR",
+      "region": "欧洲",
+      "latitude": 53.78,
+      "longitude": -0.33,
+      "address": "Sutton Road, Hull HU7 0DR",
+      "local_role": "BHS 工程和制造；欧洲机场业务工厂。",
+      "source_ids": [
+        "S134",
+        "S135"
+      ]
+    },
+    {
+      "id": "L07",
+      "company_id": "C03",
+      "location_type": "分支办公室",
+      "city": "Alfortville",
+      "country": "法国",
+      "country_code": "FRA",
+      "region": "欧洲",
+      "latitude": 48.81,
+      "longitude": 2.42,
+      "address": "5 Rue Charles de Gaulle, 6th floor, 94140 Alfortville",
+      "local_role": "法国销售与工程分支，属于英国法人。",
+      "source_ids": [
+        "S134"
+      ]
+    },
+    {
+      "id": "L08",
+      "company_id": "C04",
+      "location_type": "总部",
+      "city": "Hoofddorp",
+      "country": "荷兰",
+      "country_code": "NLD",
+      "region": "欧洲",
+      "latitude": 52.3,
+      "longitude": 4.69,
+      "address": "Hoeksteen 131, 2132 MX Hoofddorp",
+      "local_role": "机场软件、自助托运和智能安检团队。",
+      "source_ids": [
+        "S137",
+        "S138",
+        "S147"
+      ]
+    },
+    {
+      "id": "L09",
+      "company_id": "C05",
+      "location_type": "总部",
+      "city": "Auckland",
+      "country": "新西兰",
+      "country_code": "NZL",
+      "region": "大洋洲",
+      "latitude": -36.75,
+      "longitude": 174.71,
+      "address": "8 Antares Place, Rosedale, Auckland 0632",
+      "local_role": "大洋洲区域管理、机场与物流系统销售工程。",
+      "source_ids": [
+        "S139"
+      ]
+    },
+    {
+      "id": "L10",
+      "company_id": "C05",
+      "location_type": "办公室",
+      "city": "Brisbane",
+      "country": "澳大利亚",
+      "country_code": "AUS",
+      "region": "大洋洲",
+      "latitude": -27.39,
+      "longitude": 153.12,
+      "address": "9 The Circuit, Brisbane Airport QLD 4008",
+      "local_role": "昆士兰地区客户与工程服务。",
+      "source_ids": [
+        "S139"
+      ]
+    },
+    {
+      "id": "L11",
+      "company_id": "C05",
+      "location_type": "办公室",
+      "city": "Melbourne",
+      "country": "澳大利亚",
+      "country_code": "AUS",
+      "region": "大洋洲",
+      "latitude": -37.67,
+      "longitude": 144.84,
+      "address": "Building 64 North, 4 Service Road, Melbourne Airport VIC 3045",
+      "local_role": "维州机场客户和项目交付接口。",
+      "source_ids": [
+        "S139"
+      ]
+    },
+    {
+      "id": "L12",
+      "company_id": "C05",
+      "location_type": "办公室",
+      "city": "Sydney",
+      "country": "澳大利亚",
+      "country_code": "AUS",
+      "region": "大洋洲",
+      "latitude": -33.93,
+      "longitude": 151.19,
+      "address": "Suite 4, Level 1, Building B, 8 Bourke Street, Mascot NSW 2020",
+      "local_role": "新州机场客户和项目交付接口。",
+      "source_ids": [
+        "S139"
+      ]
+    },
+    {
+      "id": "L13",
+      "company_id": "C06",
+      "location_type": "总部",
+      "city": "Kuala Lumpur",
+      "country": "马来西亚",
+      "country_code": "MYS",
+      "region": "东南亚",
+      "latitude": 3.13,
+      "longitude": 101.69,
+      "address": "Unit 23-15, Level 23, Q Sentral, KL Sentral 50470",
+      "local_role": "机场系统和包裹分拣工程与销售。",
+      "source_ids": [
+        "S140",
+        "S148"
+      ]
+    },
+    {
+      "id": "L14",
+      "company_id": "C06",
+      "location_type": "工厂",
+      "city": "Nilai",
+      "country": "马来西亚",
+      "country_code": "MYS",
+      "region": "东南亚",
+      "latitude": 2.81,
+      "longitude": 101.8,
+      "address": "PT 2471, Jalan Besar, Kawasan Perindustrian Nilai 3, 71800 Nilai",
+      "local_role": "当地制造工厂；具体产品组合须进一步核实。",
+      "source_ids": [
+        "S148"
+      ]
+    },
+    {
+      "id": "L15",
+      "company_id": "C07",
+      "location_type": "总部",
+      "city": "Tokyo · Minato",
+      "country": "日本",
+      "country_code": "JPN",
+      "region": "东亚",
+      "latitude": 35.66,
+      "longitude": 139.76,
+      "address": "1-2-3 Kaigan, Minato-ku, Tokyo 105-0022",
+      "local_role": "机场系统销售与服务。",
+      "source_ids": [
+        "S141",
+        "S142"
+      ]
+    },
+    {
+      "id": "L16",
+      "company_id": "C08",
+      "location_type": "总部",
+      "city": "Tokyo · Shinagawa",
+      "country": "日本",
+      "country_code": "JPN",
+      "region": "东亚",
+      "latitude": 35.62,
+      "longitude": 139.75,
+      "address": "2-2-20 Higashi-Shinagawa, 21F, Tokyo 140-0002",
+      "local_role": "旅客自助与智能安检销售和维护。",
+      "source_ids": [
+        "S141",
+        "S143"
+      ]
+    },
+    {
+      "id": "L17",
+      "company_id": "C09",
+      "location_type": "总部",
+      "city": "Shanghai",
+      "country": "中国",
+      "country_code": "CHN",
+      "region": "东亚",
+      "latitude": 31.23,
+      "longitude": 121.46,
+      "address": "Room 2602, Main Building, 580 West Nanjing Road, Jing’an, Shanghai 200041",
+      "local_role": "机场信息系统开发、销售与售后。",
+      "source_ids": [
+        "S149"
+      ]
+    }
+  ],
+  "company_metrics": [
+    {
+      "id": "M01",
+      "company_id": "C03",
+      "period": "2024",
+      "metric": "营业收入",
+      "amount_m": 23.544,
+      "currency": "GBP",
+      "note": "2024 法定账目；细分合同、维护和备件收入。",
+      "source_ids": [
+        "S135"
+      ],
+      "money_display": {
+        "usd_m": 30.4867,
+        "jpy_m": 4909.881,
+        "original_m": 23.544,
+        "original_currency": "GBP"
+      }
+    },
+    {
+      "id": "M02",
+      "company_id": "C03",
+      "period": "2024",
+      "metric": "营业亏损",
+      "amount_m": -1.267,
+      "currency": "GBP",
+      "note": "含特殊管理费用；营业利润率约 -5.38%。",
+      "source_ids": [
+        "S135"
+      ],
+      "money_display": {
+        "usd_m": -1.64062,
+        "jpy_m": -264.221,
+        "original_m": -1.267,
+        "original_currency": "GBP"
+      }
+    },
+    {
+      "id": "M03",
+      "company_id": "C03",
+      "period": "2024",
+      "metric": "净亏损",
+      "amount_m": -1.537,
+      "currency": "GBP",
+      "note": "2024 财年税后结果。",
+      "source_ids": [
+        "S135"
+      ],
+      "money_display": {
+        "usd_m": -1.99023,
+        "jpy_m": -320.527,
+        "original_m": -1.537,
+        "original_currency": "GBP"
+      }
+    },
+    {
+      "id": "M04",
+      "company_id": "C07",
+      "period": "2025",
+      "metric": "当期净利润",
+      "amount_m": 13.008413,
+      "currency": "JPY",
+      "note": "2025 年末净资产为负；该公告未披露收入。",
+      "source_ids": [
+        "S142"
+      ],
+      "money_display": {
+        "usd_m": 0.08077,
+        "jpy_m": 13.008,
+        "original_m": 13.008413,
+        "original_currency": "JPY"
+      }
+    },
+    {
+      "id": "M05",
+      "company_id": "C07",
+      "period": "2025 年末",
+      "metric": "净资产",
+      "amount_m": -1468.42998,
+      "currency": "JPY",
+      "note": "净资产为负不等于当年亏损。",
+      "source_ids": [
+        "S142"
+      ],
+      "money_display": {
+        "usd_m": -9.11786,
+        "jpy_m": -1468.43,
+        "original_m": -1468.42998,
+        "original_currency": "JPY"
+      }
+    },
+    {
+      "id": "M06",
+      "company_id": "C08",
+      "period": "2025",
+      "metric": "当期净利润",
+      "amount_m": 78.55921,
+      "currency": "JPY",
+      "note": "该公告未披露收入。",
+      "source_ids": [
+        "S143"
+      ],
+      "money_display": {
+        "usd_m": 0.48779,
+        "jpy_m": 78.559,
+        "original_m": 78.55921,
+        "original_currency": "JPY"
+      }
+    },
+    {
+      "id": "M07",
+      "company_id": "C08",
+      "period": "2025 年末",
+      "metric": "净资产",
+      "amount_m": 177.762333,
+      "currency": "JPY",
+      "note": "2025 年 12 月 31 日资产负债表。",
+      "source_ids": [
+        "S143"
+      ],
+      "money_display": {
+        "usd_m": 1.10377,
+        "jpy_m": 177.762,
+        "original_m": 177.762333,
+        "original_currency": "JPY"
+      }
+    },
+    {
+      "id": "M08",
+      "company_id": "C03",
+      "period": "2024",
+      "metric": "维护服务收入",
+      "amount_m": 2.683,
+      "currency": "GBP",
+      "note": "英国公司营业收入的细分项目。",
+      "source_ids": [
+        "S135"
+      ],
+      "money_display": {
+        "usd_m": 3.47417,
+        "jpy_m": 559.515,
+        "original_m": 2.683,
+        "original_currency": "GBP"
+      }
+    },
+    {
+      "id": "M09",
+      "company_id": "C07",
+      "period": "2025 年末",
+      "metric": "集团内借款",
+      "amount_m": 2079.960604,
+      "currency": "JPY",
+      "note": "日本子公司资产负债表中的关联公司借款。",
+      "source_ids": [
+        "S142"
+      ],
+      "money_display": {
+        "usd_m": 12.91501,
+        "jpy_m": 2079.961,
+        "original_m": 2079.960604,
+        "original_currency": "JPY"
+      }
     }
   ]
 }

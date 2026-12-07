@@ -26,9 +26,35 @@
 #world-map{cursor:grab;touch-action:none;user-select:none}
 #world-map.dragging{cursor:grabbing}
 #world-map.dragging .map-cluster,#world-map.dragging .map-country{cursor:grabbing}
+#company-world-map{cursor:grab;touch-action:none;user-select:none}
+#company-world-map.dragging{cursor:grabbing}
+#company-world-map.dragging .map-cluster,#company-world-map.dragging .map-country{cursor:grabbing}
 .map-cluster.airport-group circle{fill:#175f85}
 .city-tags{display:flex;flex-wrap:wrap;gap:6px;max-height:168px;overflow:auto;padding:12px 0;border-bottom:1px solid var(--line)}
 .city-tags:empty{display:none}
 .city-tags button{background:#eaf5f6;border:1px solid #b7d5dd;color:#285b6d;font-size:.72rem;font-weight:700;padding:5px 8px;line-height:1.35;text-align:left}
 .city-tags button:hover,.city-tags button.selected{background:#0a638f;border-color:#0a638f;color:white}
 .city-tags button:focus-visible,#world-map .map-cluster:focus-visible{outline:3px solid #d6e748;outline-offset:2px}
+/* Airport legal entities and their real offices, branches and plants. */
+.company-layout .map-shell{background:#e9f3f6}.company-layout .map-country.present{fill:#5ba8a7}
+.company-pin.region circle{fill:#0a747d}.company-pin.airport circle{fill:#168da2}
+.company-location-list{max-height:510px;overflow:auto;display:grid;gap:0;margin-top:10px;border-top:1px solid var(--line)}
+.company-location{width:100%;border:0;border-bottom:1px solid #e0ecf1;background:white;text-align:left;padding:12px 4px;color:#183a4d}
+.company-location:hover,.company-location.selected{background:#e9f5f5}.company-location b{font-size:.83rem;display:flex;justify-content:space-between;gap:10px}
+.company-location b span{font-size:.7rem;color:#188399}.company-location small{display:block;color:#6c8793;font-size:.7rem;line-height:1.4;margin-top:3px}
+.company-side{min-height:530px}.company-side .side-top{display:flex}.company-side .side-top button{margin-left:auto}
+.strategy-grid article{min-height:318px}.strategy-grid article p{line-height:1.7}
+.strategy-takeaway{border-left:3px solid #dce95a;padding:3px 0 3px 10px;color:#d8ebec;font-size:.79rem;margin:16px 0 0;line-height:1.65}
+.strategy-takeaway small{display:inline;color:#a9c8d5;font-size:.72rem}
+.entity-photo{margin:20px 0 8px;background:#ecf3f5}
+.entity-photo img{display:block;width:100%;max-height:290px;object-fit:cover}
+.entity-photo>span{display:block;padding:30px;color:#637f8e}.entity-photo>span[hidden]{display:none}
+.entity-photo figcaption{padding:8px 12px;font-size:.7rem;color:#627f8d}
+.entity-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.entity-metrics>div{border:1px solid #d8e6ea;background:#f5fafb;padding:11px}
+.entity-metrics span,.entity-metrics small{display:block;color:#637d8a;font-size:.7rem}
+.entity-metrics b{display:block;font-size:1.1rem;color:#0a638b;margin:4px 0}
+.entity-empty{background:#eef5f8;padding:11px}.entity-disclosure{color:#71848e!important;font-size:.8rem!important}
+.entity-fx{color:#758b95!important;font-size:.71rem!important}
+.entity-location-chips{display:flex;flex-wrap:wrap;gap:6px}.entity-location-chips button{border:1px solid #a8cdd7;background:#edf8fa;color:#0e647e;padding:5px 8px;font-size:.72rem}
+@media(max-width:760px){.company-side{min-height:0}.company-location-list{max-height:300px}.entity-metrics{grid-template-columns:1fr}}
