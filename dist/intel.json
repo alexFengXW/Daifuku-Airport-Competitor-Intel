@@ -1,6 +1,15 @@
 {
-  "asof": "2026-12-06",
+  "asof": "2026-12-07",
   "method": "已核实公开项目样本，不是完整全球客户名单；财务为集团口径。",
+  "fx": {
+    "asof": "2026-12-04",
+    "eur_usd": 1.0801,
+    "eur_jpy": 173.95,
+    "usd_jpy": 161.04990278677897,
+    "eur_cny": 7.2049,
+    "source_url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1",
+    "method": "仅用于网页统一展示的当日参考汇率；历史项目原始币种及金额保留在 SQLite，不表示当年交易汇率。"
+  },
   "sources": [
     {
       "id": "S01",
@@ -970,6 +979,346 @@
       "last_checked": "2026-12-06",
       "last_change": null,
       "note": "本轮核对；后续按原公告更新"
+    },
+    {
+      "id": "S58",
+      "url": "https://daifukuatec.com/case-study/newark-liberty-international-airport-new-terminal-a",
+      "title": "Newark Terminal A BHS 案例",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S59",
+      "url": "https://daifukuatec.com/case-study/dallas-love-field-airport-modernization-project",
+      "title": "Dallas Love Field BHS 案例",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S60",
+      "url": "https://daifukuatec.com/case-study/orlando-international-airport-recapitalization-and-replacement-project",
+      "title": "Orlando 行李系统更新案例",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S61",
+      "url": "https://daifukuatec.com/news/daifuku-wins-operations-and-maintenance-contract-for-bhs-at-cleveland-hopkins-airport",
+      "title": "Cleveland BHS 运维历史合同",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S62",
+      "url": "https://daifukuatec.com/case-study/detroit-metro-airport",
+      "title": "Detroit Metro BHS 案例",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S63",
+      "url": "https://daifukuatec.com/case-study/laguardia-airport-new-delta-air-lines-terminal-c",
+      "title": "LaGuardia T-C BHS 案例",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S64",
+      "url": "https://daifukuatec.com/news/daifuku-airport-technologies-awarded-extension-work-contract-for-marseille-provence-airport-terminal-2",
+      "title": "Marseille T2 行李安检扩展合同",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "FRA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S65",
+      "url": "https://daifukuatec.com/news/daifuku-airport-technologies-secures-new-bhs-contract-for-bretagne-airports",
+      "title": "Brest 与 Quimper 行李系统合同",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "FRA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S66",
+      "url": "https://daifukuatec.com/api/asset/2022/10/Daifuku-Airport-Technologies-Digital-Solutions-2022.pdf#page=21",
+      "title": "2022 自助设备手册：中国及日本机场",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "CHN",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S68",
+      "url": "https://daifukuatec.com/blog/whitsundays-coast-airport-upgrade-includes-intersystems-rapidfids-system",
+      "title": "Whitsunday Coast 机场信息系统",
+      "publisher": "Daifuku Airport Solutions",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "AUS",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S69",
+      "url": "https://www.scarabee.com/projects/harvey-milk-terminal-at-sfo/",
+      "title": "SFO Harvey Milk T1 安检通道",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S70",
+      "url": "https://www.scarabee.com/news/portland/",
+      "title": "Portland 机场安检通道",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S71",
+      "url": "https://www.scarabee.com/news/gimpo-international-airport-gmp/",
+      "title": "Gimpo 机场自助托运案例",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "KOR",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S72",
+      "url": "https://www.scarabee.com/news/keeping-passengers-moving-with-smart-security-lanes/",
+      "title": "德国机场安检通道项目",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "DEU",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S73",
+      "url": "https://www.scarabee.com/news/transforming-the-airport-experience-in-bristol/",
+      "title": "Bristol 旅客安检通道运行",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "GBR",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S74",
+      "url": "https://www.scarabee.com/news/amsterdam-airport-schiphol-the-netherlands/",
+      "title": "Schiphol 85 条安检通道",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "NLD",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S75",
+      "url": "https://www.scarabee.com/news/scarabee-is-working-on-the-large-scale-installation-of-27-ssl-lanes-at-london-gatwick-and-edinburgh-airport/",
+      "title": "Gatwick 与 Edinburgh 安检通道",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "GBR",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S76",
+      "url": "https://www.scarabee.com/news/itami-airport-itm/",
+      "title": "Itami ANA 自助托运",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "JPN",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S77",
+      "url": "https://www.scarabee.com/projects/",
+      "title": "Scarabee 机场项目目录",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "一手公开资料",
+      "category": "项目",
+      "country_code": "JPN",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
+    },
+    {
+      "id": "S78",
+      "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1",
+      "title": "欧洲央行 2026-12-04 参考汇率",
+      "publisher": "European Central Bank",
+      "kind": "一手公开资料",
+      "category": "汇率",
+      "country_code": null,
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": null,
+      "note": "2026-12-07 增量核查，项目状态按原文日期"
     }
   ],
   "projects": [
@@ -995,7 +1344,13 @@
       "source_ids": [
         "S20",
         "S51"
-      ]
+      ],
+      "money_display": {
+        "usd_m": 190.0,
+        "jpy_m": 30599.48,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P02",
@@ -1018,7 +1373,13 @@
       "caveat": "案例对项目价值的表述不可当作大福营收。",
       "source_ids": [
         "S21"
-      ]
+      ],
+      "money_display": {
+        "usd_m": 38.0,
+        "jpy_m": 6119.9,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P03",
@@ -1041,7 +1402,13 @@
       "caveat": "吞吐量为供应商案例口径。",
       "source_ids": [
         "S22"
-      ]
+      ],
+      "money_display": {
+        "usd_m": 103.0,
+        "jpy_m": 16588.14,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P04",
@@ -1064,7 +1431,13 @@
       "caveat": "供货与项目投资不可混作合同额。",
       "source_ids": [
         "S44"
-      ]
+      ],
+      "money_display": {
+        "usd_m": 77.0,
+        "jpy_m": 12400.84,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P05",
@@ -1088,7 +1461,8 @@
       "source_ids": [
         "S25",
         "S14"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P06",
@@ -1111,7 +1485,8 @@
       "caveat": "案例的“行李问题减少 90%”是供应商陈述。",
       "source_ids": [
         "S36"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P07",
@@ -1134,7 +1509,8 @@
       "caveat": "94 台为案例时间点统计，不代表实时在用量。",
       "source_ids": [
         "S24"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P08",
@@ -1158,7 +1534,13 @@
       "source_ids": [
         "S46",
         "S56"
-      ]
+      ],
+      "money_display": {
+        "usd_m": 1.0,
+        "jpy_m": 161.05,
+        "qualifier": "+",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P09",
@@ -1181,7 +1563,8 @@
       "caveat": "设备数量为历史案例口径。",
       "source_ids": [
         "S45"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P10",
@@ -1204,7 +1587,8 @@
       "caveat": "顾问网页不能代替业主验收或大福合同公告。",
       "source_ids": [
         "S37"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P11",
@@ -1227,7 +1611,8 @@
       "caveat": "客户访谈刊于大福网站。",
       "source_ids": [
         "S23"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P12",
@@ -1250,7 +1635,8 @@
       "caveat": "本轮未核对最终投运日期。",
       "source_ids": [
         "S54"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P13",
@@ -1274,7 +1660,8 @@
       "source_ids": [
         "S29",
         "S57"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P14",
@@ -1297,7 +1684,8 @@
       "caveat": "处理能力为供应商案例描述。",
       "source_ids": [
         "S38"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P15",
@@ -1320,7 +1708,13 @@
       "caveat": "合同属于 KLIA2 历史项目，非当前商机。",
       "source_ids": [
         "S19"
-      ]
+      ],
+      "money_display": {
+        "usd_m": 50.0,
+        "jpy_m": 8052.5,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P16",
@@ -1343,7 +1737,8 @@
       "caveat": "旅客安检通道与 BHS 安检不同。",
       "source_ids": [
         "S41"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P17",
@@ -1366,7 +1761,8 @@
       "caveat": "本轮未核实实际完成和维保续约。",
       "source_ids": [
         "S42"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P18",
@@ -1389,7 +1785,8 @@
       "caveat": "案例由供应商发布。",
       "source_ids": [
         "S40"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P19",
@@ -1412,7 +1809,13 @@
       "caveat": "运维合同另行披露，项目值不可直接推成利润。",
       "source_ids": [
         "S39"
-      ]
+      ],
+      "money_display": {
+        "usd_m": 43.204,
+        "jpy_m": 6958.0,
+        "qualifier": "",
+        "original_currency": "EUR"
+      }
     },
     {
       "id": "P20",
@@ -1427,15 +1830,17 @@
       "category": "旅客安检",
       "scope": "Scarabee 智慧旅客安检通道，结合 CT 与远程判图。",
       "stage": "已交付",
-      "stage_asof": "2019",
-      "milestone": "案例描述 2018 年运行情况",
-      "metric": "67 条智慧安检通道",
+      "stage_asof": "2024",
+      "milestone": "2015 年起安装；2024 年报道累计 85 条",
+      "metric": "截至 2024 年累计 85 条智慧安检通道",
       "amount": "",
       "amount_basis": "",
       "caveat": "这不是托运行李 BHS 交付。",
       "source_ids": [
-        "S43"
-      ]
+        "S43",
+        "S74"
+      ],
+      "money_display": null
     },
     {
       "id": "P21",
@@ -1458,7 +1863,8 @@
       "caveat": "仅有集团新闻中的客户列名；具体航站楼、套数待查。",
       "source_ids": [
         "S14"
-      ]
+      ],
+      "money_display": null
     },
     {
       "id": "P22",
@@ -1481,7 +1887,778 @@
       "caveat": "仅有集团新闻中的客户列名；具体航站楼、套数待查。",
       "source_ids": [
         "S14"
-      ]
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P23",
+      "name": "EWR · Terminal A",
+      "airport": "Newark Liberty International Airport",
+      "iata": "EWR",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 40.6895,
+      "longitude": -74.1745,
+      "category": "BHS",
+      "scope": "T-A 完整出港、进港 BHS 与托运行李安检。",
+      "stage": "已交付",
+      "stage_asof": "2022-11",
+      "milestone": "2022 年 11 月完成",
+      "metric": "1,300 段输送机；2,000+ 件/小时",
+      "amount": "$63m",
+      "amount_basis": "BHS 项目投资额，非大福合同额",
+      "caveat": "厂商案例，金额不代表供应商收入。",
+      "source_ids": [
+        "S58"
+      ],
+      "money_display": {
+        "usd_m": 63.0,
+        "jpy_m": 10146.14,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P24",
+      "name": "DAL · BHS / CBRA",
+      "airport": "Dallas Love Field Airport",
+      "iata": "DAL",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 32.8471,
+      "longitude": -96.8518,
+      "category": "BHS",
+      "scope": "行李系统和复核区现代化，分期在役施工。",
+      "stage": "已交付",
+      "stage_asof": "2018",
+      "milestone": "2011 年合作，2018 年前交付",
+      "metric": "500+ 段输送机、44 台 MIT",
+      "amount": "$19m",
+      "amount_basis": "案例项目投资额",
+      "caveat": "历史项目，当前维保期限需另查。",
+      "source_ids": [
+        "S59"
+      ],
+      "money_display": {
+        "usd_m": 19.0,
+        "jpy_m": 3059.95,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P25",
+      "name": "MCO · Pods A/B",
+      "airport": "Orlando International Airport",
+      "iata": "MCO",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 28.4312,
+      "longitude": -81.3081,
+      "category": "BHS",
+      "scope": "Pods A/B 行李系统与安检复核更新。",
+      "stage": "已交付",
+      "stage_asof": "2018",
+      "milestone": "2018 年项目完成",
+      "metric": "约 950 段输送机、48 台 MIT",
+      "amount": "$50m",
+      "amount_basis": "BHS 项目投资额，非大福合同额",
+      "caveat": "历史投资额，不能计入当前订单。",
+      "source_ids": [
+        "S60"
+      ],
+      "money_display": {
+        "usd_m": 50.0,
+        "jpy_m": 8052.5,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P26",
+      "name": "CLE · BHS 运维",
+      "airport": "Cleveland Hopkins International Airport",
+      "iata": "CLE",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 41.4117,
+      "longitude": -81.8498,
+      "category": "BHS",
+      "scope": "行李系统运行维护历史合同。",
+      "stage": "已授标",
+      "stage_asof": "2018",
+      "milestone": "2018 年获四年运维合同",
+      "metric": "约 5,500 英尺输送线、31 台 MIT",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "合同期已过，当前续约和承包方待核实。",
+      "source_ids": [
+        "S61"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P27",
+      "name": "DTW · North Terminal",
+      "airport": "Detroit Metropolitan Airport",
+      "iata": "DTW",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 42.2162,
+      "longitude": -83.3554,
+      "category": "BHS",
+      "scope": "北航站楼行李安检复核系统与移动检查台。",
+      "stage": "已交付",
+      "stage_asof": "2020",
+      "milestone": "厂商历史案例",
+      "metric": "22 台 MIT",
+      "amount": "$5m",
+      "amount_basis": "案例项目投资额",
+      "caveat": "项目年度和现役状态仍需业主复核。",
+      "source_ids": [
+        "S62"
+      ],
+      "money_display": {
+        "usd_m": 5.0,
+        "jpy_m": 805.25,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P28",
+      "name": "LGA · Terminal C",
+      "airport": "LaGuardia Airport",
+      "iata": "LGA",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 40.7769,
+      "longitude": -73.874,
+      "category": "BHS",
+      "scope": "Delta T-C 新航站楼出港、进港 BHS、CBIS 和早到行李储存。",
+      "stage": "已交付",
+      "stage_asof": "2022",
+      "milestone": "T-C 航站楼启用并交付 BHS",
+      "metric": "1,266 段输送机、48 个分流器",
+      "amount": "$111m",
+      "amount_basis": "BHS 项目投资额，非大福合同额",
+      "caveat": "与 T-B 是同机场不同航站楼项目。",
+      "source_ids": [
+        "S63"
+      ],
+      "money_display": {
+        "usd_m": 111.0,
+        "jpy_m": 17876.54,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P29",
+      "name": "MRS · Terminal 2",
+      "airport": "Marseille Provence Airport",
+      "iata": "MRS",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 43.4393,
+      "longitude": 5.2214,
+      "category": "BHS",
+      "scope": "T2 行李安检改造与控制系统扩展。",
+      "stage": "已授标",
+      "stage_asof": "2019",
+      "milestone": "2019 年扩展合同",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "授标之后的验收状态待核实。",
+      "source_ids": [
+        "S64"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P30",
+      "name": "BES · Bretagne",
+      "airport": "Brest Bretagne Airport",
+      "iata": "BES",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 48.4479,
+      "longitude": -4.4185,
+      "category": "BHS",
+      "scope": "行李安检升级，集成两台 EDS 与自动标签识别。",
+      "stage": "已授标",
+      "stage_asof": "2020",
+      "milestone": "2020 年联合机场授标",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "最终验收待核实。",
+      "source_ids": [
+        "S65"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P31",
+      "name": "UIP · Bretagne",
+      "airport": "Quimper Bretagne Airport",
+      "iata": "UIP",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 47.9749,
+      "longitude": -4.1678,
+      "category": "BHS",
+      "scope": "托运行李安检与现有 BHS 集成。",
+      "stage": "已授标",
+      "stage_asof": "2020",
+      "milestone": "2020 年联合机场授标",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与 Brest 同合同、不同机场；完成时间待核实。",
+      "source_ids": [
+        "S65"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P32",
+      "name": "CDG · EDS 试点",
+      "airport": "Paris Charles de Gaulle Airport",
+      "iata": "CDG",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 49.0097,
+      "longitude": 2.5479,
+      "category": "BHS",
+      "scope": "Standard 3 EDS 升级试点。",
+      "stage": "已交付",
+      "stage_asof": "2017",
+      "milestone": "厂商在 Orly 案例回顾既有 CDG 试点",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅为项目级历史试点，不代表全机场 BHS 份额。",
+      "source_ids": [
+        "S40"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P33",
+      "name": "BSL · N Series",
+      "airport": "EuroAirport Basel Mulhouse Freiburg",
+      "iata": "BSL",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 47.5896,
+      "longitude": 7.5299,
+      "category": "自助托运",
+      "scope": "自助托运 N Series 设备。",
+      "stage": "已交付",
+      "stage_asof": "2026-03",
+      "milestone": "2026 手册列示已安装",
+      "metric": "16 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "机场位于法国境内，服务跨境市场。",
+      "source_ids": [
+        "S57"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P34",
+      "name": "TAO · 自助托运",
+      "airport": "Qingdao Jiaodong International Airport",
+      "iata": "TAO",
+      "country_code": "CHN",
+      "country": "中国",
+      "region": "东亚",
+      "latitude": 36.3619,
+      "longitude": 120.0882,
+      "category": "自助托运",
+      "scope": "Drop-UX H Series 部署。",
+      "stage": "已交付",
+      "stage_asof": "2022",
+      "milestone": "手册列示已安装",
+      "metric": "52 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "手册记录部署，采购主体及维保合同待查。",
+      "source_ids": [
+        "S66"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P35",
+      "name": "TFU · 自助托运",
+      "airport": "Chengdu Tianfu International Airport",
+      "iata": "TFU",
+      "country_code": "CHN",
+      "country": "中国",
+      "region": "东亚",
+      "latitude": 30.3125,
+      "longitude": 104.4413,
+      "category": "自助托运",
+      "scope": "双模式 Drop-UX P Series 设备。",
+      "stage": "已交付",
+      "stage_asof": "2026-03",
+      "milestone": "2026 手册列示运行",
+      "metric": "88 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "设备数量为供应商手册口径。",
+      "source_ids": [
+        "S57",
+        "S66"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P36",
+      "name": "CAN · 自助托运",
+      "airport": "Guangzhou Baiyun International Airport",
+      "iata": "CAN",
+      "country_code": "CHN",
+      "country": "中国",
+      "region": "东亚",
+      "latitude": 23.3924,
+      "longitude": 113.2988,
+      "category": "自助托运",
+      "scope": "Drop-UX P Series 设备。",
+      "stage": "已交付",
+      "stage_asof": "2022",
+      "milestone": "手册列示已安装",
+      "metric": "26 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "具体航站楼和运维期待核实。",
+      "source_ids": [
+        "S66"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P37",
+      "name": "KMG · 自助托运",
+      "airport": "Kunming Changshui International Airport",
+      "iata": "KMG",
+      "country_code": "CHN",
+      "country": "中国",
+      "region": "东亚",
+      "latitude": 25.1019,
+      "longitude": 102.9292,
+      "category": "自助托运",
+      "scope": "Drop-UX H Series 设备。",
+      "stage": "已交付",
+      "stage_asof": "2022",
+      "milestone": "2020 年授标，后续手册列已安装",
+      "metric": "20 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "手册地域文字存在错误，项目机场以具体授标案例为准。",
+      "source_ids": [
+        "S66"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P38",
+      "name": "OKA · JAL 自助托运",
+      "airport": "Naha Airport",
+      "iata": "OKA",
+      "country_code": "JPN",
+      "country": "日本",
+      "region": "东亚",
+      "latitude": 26.1958,
+      "longitude": 127.6459,
+      "category": "自助托运",
+      "scope": "JAL 旅客自助行李托运。",
+      "stage": "已交付",
+      "stage_asof": "2026-11",
+      "milestone": "JAL 访谈列为已部署机场",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与同机场 ANA 系统分开登记。",
+      "source_ids": [
+        "S29"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P39",
+      "name": "ITM · JAL 自助托运",
+      "airport": "Osaka International Airport",
+      "iata": "ITM",
+      "country_code": "JPN",
+      "country": "日本",
+      "region": "东亚",
+      "latitude": 34.7855,
+      "longitude": 135.4382,
+      "category": "自助托运",
+      "scope": "JAL 旅客自助行李托运。",
+      "stage": "已交付",
+      "stage_asof": "2026-11",
+      "milestone": "JAL 访谈列为已部署机场",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与同机场 ANA 系统分开登记。",
+      "source_ids": [
+        "S29"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P40",
+      "name": "FUK · JAL 自助托运",
+      "airport": "Fukuoka Airport",
+      "iata": "FUK",
+      "country_code": "JPN",
+      "country": "日本",
+      "region": "东亚",
+      "latitude": 33.5859,
+      "longitude": 130.4507,
+      "category": "自助托运",
+      "scope": "JAL 旅客自助行李托运。",
+      "stage": "已交付",
+      "stage_asof": "2026-11",
+      "milestone": "JAL 访谈列为已部署机场",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与同机场 ANA 系统分开登记。",
+      "source_ids": [
+        "S29"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P41",
+      "name": "CTS · JAL 自助托运",
+      "airport": "New Chitose Airport",
+      "iata": "CTS",
+      "country_code": "JPN",
+      "country": "日本",
+      "region": "东亚",
+      "latitude": 42.7752,
+      "longitude": 141.6923,
+      "category": "自助托运",
+      "scope": "JAL 旅客自助行李托运。",
+      "stage": "已交付",
+      "stage_asof": "2026-11",
+      "milestone": "JAL 访谈列为已部署机场",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与同机场 BHS 项目分开登记。",
+      "source_ids": [
+        "S29"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P42",
+      "name": "AMS · S Series",
+      "airport": "Amsterdam Schiphol Airport",
+      "iata": "AMS",
+      "country_code": "NLD",
+      "country": "荷兰",
+      "region": "欧洲",
+      "latitude": 52.3105,
+      "longitude": 4.7683,
+      "category": "自助托运",
+      "scope": "S Series 自助托运设备。",
+      "stage": "已交付",
+      "stage_asof": "2026-03",
+      "milestone": "2026 手册列示已安装",
+      "metric": "63 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与同机场旅客安检通道分开登记。",
+      "source_ids": [
+        "S57"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P43",
+      "name": "PPP · rapidFIDS",
+      "airport": "Whitsunday Coast Airport",
+      "iata": "PPP",
+      "country_code": "AUS",
+      "country": "澳大利亚",
+      "region": "大洋洲",
+      "latitude": -20.495,
+      "longitude": 148.552,
+      "category": "综合",
+      "scope": "Intersystems rapidFIDS 机场航班信息系统。",
+      "stage": "已交付",
+      "stage_asof": "2020-01",
+      "milestone": "2020 年 1 月案例宣布投运",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "机场信息系统，不是 BHS 合同。",
+      "source_ids": [
+        "S68"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P44",
+      "name": "SFO · Harvey Milk T1",
+      "airport": "San Francisco International Airport",
+      "iata": "SFO",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 37.6213,
+      "longitude": -122.379,
+      "category": "旅客安检",
+      "scope": "Scarabee 智慧旅客安检通道。",
+      "stage": "已交付",
+      "stage_asof": "2024",
+      "milestone": "2020 年初批，2024 年扩展",
+      "metric": "8 条初批、5 条后续 CPSS",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "具体通道批次以项目案例为准。",
+      "source_ids": [
+        "S69"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P45",
+      "name": "PDX · 安检通道",
+      "airport": "Portland International Airport",
+      "iata": "PDX",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 45.5898,
+      "longitude": -122.5951,
+      "category": "旅客安检",
+      "scope": "Scarabee 安检通道参与航站楼更新。",
+      "stage": "已交付",
+      "stage_asof": "2024",
+      "milestone": "2024 年航站楼安检更新披露",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "非托运行李 BHS。",
+      "source_ids": [
+        "S70"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P46",
+      "name": "GMP · BagDrop",
+      "airport": "Gimpo International Airport",
+      "iata": "GMP",
+      "country_code": "KOR",
+      "country": "韩国",
+      "region": "东亚",
+      "latitude": 37.5583,
+      "longitude": 126.7906,
+      "category": "自助托运",
+      "scope": "Scarabee 与 Bz Systems 合作自助托运。",
+      "stage": "已交付",
+      "stage_asof": "2019-01",
+      "milestone": "2019 年 1 月投入运营",
+      "metric": "13 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "项目实际部署早于大福取得 Scarabee 股权，属于收购后的能力版图。",
+      "source_ids": [
+        "S71"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P47",
+      "name": "CGN · 安检通道",
+      "airport": "Cologne Bonn Airport",
+      "iata": "CGN",
+      "country_code": "DEU",
+      "country": "德国",
+      "region": "欧洲",
+      "latitude": 50.8659,
+      "longitude": 7.1427,
+      "category": "旅客安检",
+      "scope": "Scarabee 智慧安检通道部署。",
+      "stage": "阶段待核实",
+      "stage_asof": "2026-08",
+      "milestone": "2026 年公司项目报道",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "具体航站楼与竣工数量待核实。",
+      "source_ids": [
+        "S72"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P48",
+      "name": "NUE · 安检通道",
+      "airport": "Nuremberg Airport",
+      "iata": "NUE",
+      "country_code": "DEU",
+      "country": "德国",
+      "region": "欧洲",
+      "latitude": 49.4987,
+      "longitude": 11.0669,
+      "category": "旅客安检",
+      "scope": "Scarabee 智慧安检通道部署。",
+      "stage": "阶段待核实",
+      "stage_asof": "2026-08",
+      "milestone": "2026 年公司项目报道",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "具体航站楼与竣工数量待核实。",
+      "source_ids": [
+        "S72"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P49",
+      "name": "FRA · 安检通道",
+      "airport": "Frankfurt Airport",
+      "iata": "FRA",
+      "country_code": "DEU",
+      "country": "德国",
+      "region": "欧洲",
+      "latitude": 50.0379,
+      "longitude": 8.5622,
+      "category": "旅客安检",
+      "scope": "Scarabee 智慧安检通道参与项目。",
+      "stage": "阶段待核实",
+      "stage_asof": "2026-08",
+      "milestone": "2026 年公司项目报道",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "具体航站楼与竣工数量待核实。",
+      "source_ids": [
+        "S72"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P50",
+      "name": "BRS · 智慧安检",
+      "airport": "Bristol Airport",
+      "iata": "BRS",
+      "country_code": "GBR",
+      "country": "英国",
+      "region": "欧洲",
+      "latitude": 51.3827,
+      "longitude": -2.7191,
+      "category": "旅客安检",
+      "scope": "Scarabee 旅客安检通道投入运营。",
+      "stage": "已交付",
+      "stage_asof": "2024",
+      "milestone": "2024 年项目案例称投运",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与同机场托运行李 BHS 独立。",
+      "source_ids": [
+        "S73"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P51",
+      "name": "LGW · 安检通道",
+      "airport": "London Gatwick Airport",
+      "iata": "LGW",
+      "country_code": "GBR",
+      "country": "英国",
+      "region": "欧洲",
+      "latitude": 51.1537,
+      "longitude": -0.1821,
+      "category": "旅客安检",
+      "scope": "Scarabee 智慧安检通道安装项目。",
+      "stage": "阶段待核实",
+      "stage_asof": "2024",
+      "milestone": "2022 年获系统集成委托，2024 年报道称分批安装",
+      "metric": "Gatwick 与 Edinburgh 合计 27 条",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "27 条是两机场合计，不可全部算到 Gatwick；当前完成量待核实。",
+      "source_ids": [
+        "S75"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P52",
+      "name": "EDI · 安检通道",
+      "airport": "Edinburgh Airport",
+      "iata": "EDI",
+      "country_code": "GBR",
+      "country": "英国",
+      "region": "欧洲",
+      "latitude": 55.95,
+      "longitude": -3.3725,
+      "category": "旅客安检",
+      "scope": "Scarabee 智慧安检通道安装项目。",
+      "stage": "阶段待核实",
+      "stage_asof": "2024",
+      "milestone": "2022 年获系统集成委托，2024 年报道称分批安装",
+      "metric": "Gatwick 与 Edinburgh 合计 27 条",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "27 条是两机场合计，不可全部算到 Edinburgh；当前完成量待核实。",
+      "source_ids": [
+        "S75"
+      ],
+      "money_display": null
+    },
+    {
+      "id": "P53",
+      "name": "ITM · ANA BagDrop",
+      "airport": "Osaka International Airport",
+      "iata": "ITM",
+      "country_code": "JPN",
+      "country": "日本",
+      "region": "东亚",
+      "latitude": 34.7855,
+      "longitude": 135.4382,
+      "category": "自助托运",
+      "scope": "ANA 客户的 Scarabee BagDrop。",
+      "stage": "已交付",
+      "stage_asof": "2020-07",
+      "milestone": "2020 年 7 月投入运行",
+      "metric": "8 台",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "与 JAL 同机场不同客户的设备分开记录。",
+      "source_ids": [
+        "S76"
+      ],
+      "money_display": null
     }
   ],
   "partners": [
@@ -1604,22 +2781,24 @@
       "id": "F05",
       "group_key": "财务",
       "label": "FY2025 Airport 行业收入",
-      "value": "¥76,853 百万",
-      "context": "按行业拆分的收入；不是单独 BHS 收入，也无对应行业利润披露。",
+      "value": "约 US$477.2m",
+      "context": "原始财报 ¥76,853m；按行业拆分收入，不是单独 BHS 收入，也无对应行业利润。2026-12-04 参考汇率折算。",
       "asof": "2025-12-31",
       "source_ids": [
-        "S17"
+        "S17",
+        "S78"
       ]
     },
     {
       "id": "F06",
       "group_key": "财务",
       "label": "2026 年 1–9 月 Airport 行业收入",
-      "value": "¥65,244 百万",
-      "context": "2025 年同期 ¥53,684 百万；按披露值计算同比约 +21.5%。不是 BHS 利润率。",
+      "value": "约 US$405.1m",
+      "context": "原始财报 ¥65,244m；2025 同期约 US$333.3m（原始 ¥53,684m）；同比约 +21.5%。非 BHS 利润率。2026-12-04 参考汇率折算。",
       "asof": "2026-09-30",
       "source_ids": [
-        "S18"
+        "S18",
+        "S78"
       ]
     },
     {
@@ -1727,11 +2906,12 @@
       "status": "已确认",
       "topic": "财报",
       "title": "2026 年三季度 Airport 行业收入增长",
-      "summary": "2026 年 1–9 月 Airport 收入 65,244 百万日元，2025 同期 53,684 百万日元；约 +21.5%。",
+      "summary": "2026 年 1–9 月 Airport 收入约 US$405.1m；2025 同期约 US$333.3m；同一日元报表口径同比约 +21.5%。原始金额和换算汇率见金额附注。",
       "next_action": "按下一期财报更新收入；继续寻找 Airport 独立利润。",
       "source_ids": [
         "S18",
-        "S33"
+        "S33",
+        "S78"
       ]
     },
     {

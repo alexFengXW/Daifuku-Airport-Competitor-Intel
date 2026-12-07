@@ -8,7 +8,7 @@
 
 1. 查询 `sources` 所有 `active=1` 且 `last_checked IS NULL` 或 `last_checked + frequency_days` 已到期的资源，按 `priority`、最久未查、ID 排序。**完整处理本轮所有到期资源**；若平台限制导致无法查完，在结果中明确列出未核数量和 ID，不能宣称完成轮巡。
 2. 逐条访问原始发布方，并交叉核对机场业主、政府采购、财报、集团公告、承包商、技术伙伴的材料。先记录消息的**发生日期**和发布/更新日期，再判断是否为 BHS 或航空设备相关的实质变化。验证码、付费墙、登录或不可访问时记录 `blocked` / `error`，不要编造内容。
-3. 对每条资源在 `checks` 追加时间、outcome、摘要和必要的前后状态；更新 `sources.last_checked`、`last_change`、`access_status`。新资料先去重 URL 再加入 `sources`。发生变化时按证据更新 `projects`、`partners`、`facts`、`signals`、`comparisons`，注明阶段截至日期、金额性质、来源 ID。历史项目不能自动变成当前开放招标。
+3. 对每条资源在 `checks` 追加时间、outcome、摘要和必要的前后状态；更新 `sources.last_checked`、`last_change`、`access_status`。新资料先去重 URL 再加入 `sources`。发生变化时按证据更新 `projects`、`partners`、`facts`、`signals`、`comparisons`，注明阶段截至日期、金额性质、来源 ID。金额在网页以美元主值和日元小字展示，保留原币和原始数值；更新汇率时先核对权威来源并记录日期，不能把项目投资额当合同额。历史项目不能自动变成当前开放招标。
 4. 特别核查大福 Airport 行业收入与集团营业利润率的披露口径，北美 BHS 改造进展，亚洲/欧洲新增合同，Scarabee/Smiths 旅客安检项目，以及 Pteris 在同一机场或同一采购包的参与情况。重点跟进 SEA BOP3 的 BHS 包实际承包方；已知 GC/CM 总包为 Hensel Phelps，不代表大福获得 BHS 分包。
 5. 在同一最新数据库上提交增量修改，运行 `PRAGMA integrity_check`、`python3 scripts/export_snapshot.py`、`python3 -m json.tool dist/intel.json`、`node --check dist/app.js`，核对地图的国家/地区和项目数、所有来源 ID 与 URL。将 SQLite、导出 JSON、必要页面/README 更新到 GitHub `main`，并从同一版本更新私有站点。发布失败时如实报告 GitHub 与站点各自状态，不要说两者已同步。
 6. 回报本轮：核查总数、变更/无变更/受限数、新增资源数、重要项目变化、仍未核项、GitHub commit 与站点版本。每条新事实附原始链接。缺乏证据的字段留空或明确标待核实；不编造覆盖国、市占率、供应商份额或 BHS 利润率。

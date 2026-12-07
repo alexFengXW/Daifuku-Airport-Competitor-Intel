@@ -6,7 +6,7 @@
 2. [追踪大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/tracking.html)：逐机场台账、当前待核线索、有效链接、轮巡优先级和频率。
 3. [大福 × Pteris](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/comparison.html)：同一维度的双方证据与待验证的竞争判断。
 
-**2026-12-06 首轮快照：22 个逐机场项目样本、12 个国家和中国台湾地区、57 条来源链接、6 个追踪事项、6 组竞争对比。** 地图为可追溯样本，而非大福完整客户名单。大福自述 500 多座机场安装量，但没有公开逐国完整列表。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
+**2026-12-07 快照：53 条逐机场项目记录、48 座可定位机场、13 个国家和中国台湾地区、77 条来源链接、6 个追踪事项、6 组竞争对比。** 地图为可追溯样本，而非大福完整客户名单。大福自述 500 多座机场安装量，但没有公开逐国完整列表。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
 
 仓库私有，站点沿用原有私有访问设置。未经用户授权，请不要公开竞争研究、Logo 或访问链接。
 
@@ -15,7 +15,7 @@
 | 维度 | 数据点 | 可用边界 |
 | --- | --- | --- |
 | 财务 | FY2025 集团营业利润率 **15.3%**；2026 年 1–9 月 **15.1%** | 集团合并口径，不能代表 BHS 项目利润率。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=2) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6) |
-| 机场行业收入 | FY2025 **¥76,853 百万**；2026 年 1–9 月 **¥65,244 百万** | 按客户行业拆分收入，不含对应行业利润。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=30) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf#page=22) |
+| 机场行业收入 | FY2025 **约 US$477.2m** <small>原始 ¥76,853m</small>；2026 年 1–9 月 **约 US$405.1m** <small>原始 ¥65,244m</small> | 按客户行业拆分收入，不含对应行业利润。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=30) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf#page=22) |
 | 战略 | 北美继续扩张；亚洲、欧洲建立增长基础；运输系统技术和机场数字化 | 公司 2026 版战略原文，不是已取得订单。[公司概览](https://www.daifuku.com/ir/assets/profile2026_en.pdf#page=5) |
 | 股东 | 日本主信托银行信托账户 13.76%；日本托管银行信托账户 8.65%；瑞穗银行 2.49% | 2026-06-30 的登记股东，托管账户不等于单一最终受益人。[股东表](https://www.daifuku.com/ir/stock/info/) |
 | 项目 | SEA BOP2、MIA、IAH、LGA、KIX、WUH、KLIA2、ATH、ORY 等 | 每个卡片保留航站楼/范围/阶段日期/原文；金额写明合同额还是项目投资。 |
@@ -23,13 +23,13 @@
 
 **近期重点复核：** SEA BOP3 的业主项目继续推进，Port of Seattle 公示的 GC/CM 总包为 Hensel Phelps；大福完成 BOP2，但本轮没有公开材料证明它已获 BOP3 BHS 分包。不能把旧项目自动转成新合同。[业主进度](https://www.portseattle.org/projects/baggage-handling-system-optimization) · [总包合同](https://hosting.portseattle.org/contractsweb/ConDetailsPage.aspx?id=MC-0321114)
 
-Pteris 的 2025 济南 T2/GTC BHS 中标额约人民币 5.57 亿元；其官网披露 PBB 供货。大福官网可证实多品牌 PBB 维保，本轮未证实自产整桥。双方项目量厂商统计口径不同，不能直接作市场份额计算。[济南项目](https://www.cimc-tdholding.com/en/news/info_itemid_180_lcid_21.html) · [Pteris 业务](https://pterisglobal.com/about-us/) · [大福 PBB 维保](https://daifukuatec.com/airport-technologies/operations-maintenance/passenger-boarding-bridges)
+Pteris 的 2025 济南 T2/GTC BHS 中标额按展示汇率约 **US$83.5m** <small>原始披露人民币 5.57 亿元；按 2026-12-04 参考汇率换算约 ¥13,448m</small>；其官网披露 PBB 供货。大福官网可证实多品牌 PBB 维保，本轮未证实自产整桥。双方项目量厂商统计口径不同，不能直接作市场份额计算。[济南项目](https://www.cimc-tdholding.com/en/news/info_itemid_180_lcid_21.html) · [Pteris 业务](https://pterisglobal.com/about-us/) · [大福 PBB 维保](https://daifukuatec.com/airport-technologies/operations-maintenance/passenger-boarding-bridges)
 
 ## 数据结构与更新
 
 `data/daifuku_intel.sqlite3` 是**持续跟踪的规范数据源**。`sources` 表存储 URL、发布方、主题、国家、优先级、`frequency_days`、启用状态、访问状态、最后检查时间；`checks` 追加每次检查的结果和变化前后状态。`projects`、`partners`、`facts`、`signals`、`comparisons` 存储有来源编号的研究结果。结构见 [`data/schema.sql`](data/schema.sql)。
 
-`dist/intel.json` 是从数据库导出的**只读站点快照**，不是第二份手工维护的真相。`dist/world-110m-lite.json` 是 Natural Earth 1:110m 世界边界的简化版本，来自 [datasets/geo-boundaries-world-110m](https://github.com/datasets/geo-boundaries-world-110m)（PDDL），只作底图，地点用近似坐标。旧版 `dist/data.json` 留作首轮证据档案；它不是后续更新的数据库基准。
+`dist/intel.json` 是从数据库导出的**只读站点快照**，不是第二份手工维护的真相。`dist/world-110m-lite.json` 是 Natural Earth 1:110m 世界边界的简化版本，来自 [datasets/geo-boundaries-world-110m](https://github.com/datasets/geo-boundaries-world-110m)（PDDL），只作底图，地点用近似坐标。`intel.json` 里的 `fx` 是 [欧洲央行 2026-12-04 参考汇率](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1)：EUR 1 = USD 1.0801 = JPY 173.95，因此 USD 1 ≈ JPY 161.05。页面金额以美元为主、日元小字为辅，保留项目原始币种与性质在 SQLite；这是统一展示日的约算，不是历史合同当日的实际汇率。旧版 `dist/data.json` 留作首轮证据档案；它不是后续更新的数据库基准。
 
 ```bash
 python3 scripts/export_snapshot.py
@@ -39,6 +39,8 @@ python3 -m http.server 8000 -d dist
 ```
 
 直接用 `file://` 打开页面会阻止 `fetch()` 读取数据，请通过本地静态服务器或线上站点访问。第一次建库可运行 `python3 scripts/seed_initial.py`，但**该脚本检测到已有数据库就拒绝覆盖**。后续只在最新 SQLite 上执行增量变更，并用 `scripts/log_check.py SOURCE_ID outcome "检查摘要"` 追加检查记录；数据改变时还需在同一事务中更新关联项目与信号，然后重新导出。
+
+地图世界视图按区域显示一处聚合点，数字为该区域**项目条数**；点入区域后按机场显示，数字为该机场项目条数。53 条记录对应 48 座机场，不能写成 53 座机场，更不能把厂商自述的 500+ 座机场自动落到地图。
 
 下一次轮巡的到期条件示例：
 
@@ -66,6 +68,7 @@ data/schema.sql                 SQL 结构
 data/daifuku_intel.sqlite3     持续更新的数据库（GitHub main 版本为准）
 scripts/seed_initial.py        仅首次初始化，拒绝覆盖
 scripts/log_check.py           追加资源检查记录
+scripts/expand_airports_20261207.py  本轮增量来源与项目（可重复执行）
 scripts/export_snapshot.py     校验关系并导出站点 JSON
 dist/index.html                了解大福及地图
 dist/tracking.html             追踪项目和资源
