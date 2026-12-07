@@ -120,7 +120,7 @@ db = sqlite3.connect(DB)
 try:
     db.executescript((ROOT/'data'/'schema.sql').read_text(encoding='utf-8'))
     db.executemany('INSERT INTO sources VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',source_rows)
-    db.executemany('INSERT INTO projects VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',projects)
+    db.executemany('INSERT INTO projects(id,name,airport,iata,country_code,country,region,latitude,longitude,category,scope,stage,stage_asof,milestone,metric,amount,amount_basis,caveat,source_ids) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',projects)
     db.executemany('INSERT INTO partners (id,name,role,project,relationship,caveat,source_ids) VALUES (?,?,?,?,?,?,?)',partners)
     db.executemany('INSERT INTO facts VALUES (?,?,?,?,?,?,?)',facts)
     db.executemany('INSERT INTO signals VALUES (?,?,?,?,?,?,?,?,?)',signals)

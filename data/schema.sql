@@ -37,7 +37,8 @@ CREATE TABLE IF NOT EXISTS projects (
   amount TEXT NOT NULL DEFAULT '',
   amount_basis TEXT NOT NULL DEFAULT '',
   caveat TEXT NOT NULL DEFAULT '',
-  source_ids TEXT NOT NULL
+  source_ids TEXT NOT NULL,
+  city TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS partners (

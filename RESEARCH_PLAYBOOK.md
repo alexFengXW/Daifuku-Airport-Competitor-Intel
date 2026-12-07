@@ -34,6 +34,8 @@
 | [CMH 总包分包公开名单](https://cmhterminal.henselphelps.com/wp-content/uploads/2024/05/Awarded-Firms-2025.pdf#page=1)及 [TPA 业主 GMP 附件](https://www.tampaairport.com/sites/default/files/2026-02/2026-12%20Airside%20D%20SupC.pdf#page=98) | 大福名下三笔已授标分包；TPA 六家获标后拟签名单与系统成本结构 | 分包是否执行、变更单、合同相对方、报价是否转签约 |
 | [爱尔兰 eTenders](https://www.etenders.gov.ie/epps/quickSearchAction.do?searchType=cftFTS) / [欧盟 TED](https://ted.europa.eu/) | Shannon 超规格行李系统中标、合同日期与金额 | 逐机场按企业名称和 CPV 34961000 查其他欧洲授标 |
 | [设备厂商 NORD](https://www.nord.com/us/solutions/all-references/intralogistics-airport/logan-teleflex/baggage-handling.jsp)、[安装商 Sun Engineering](https://suneng.com.au/project/brisbane-airport-corporation-brisbane-domestic-airport/)、[ICM / Gilmore 通报](https://airportimprovement.com/article/gilmore-daifuku-and-icm-partner-to-install-concourse-a-baggage-handling-system-at-denver-international-airport/) | 部件/安装/总包角色分别可见，不能一概叫“大福供方” | 厂商交叉确认型号、机场/航站楼、直接合同与供货期 |
+| [SAV 市议会决议](https://agenda.savannahga.gov/publishing/october-22-2020-city-council-regular-meeting/minutes.html)与[供应商报价附件](https://agenda.savannahga.gov/content/files/sav-cbis-upgrade-lti-scope-proposal.pdf#page=9) | US$209,492 的大福/Logan 系统改造获批准；INTELLIMODUS、TECC、MULTITECH 在报价计划中分层列名 | 核实际分包签署，比较已装系统与下一轮 EDS 改造 |
+| [PROAVIA 2018 Daifuku Logan 名录](https://www.proavia.com/sites/default/files/articles-public-files/catalogue_gb_proavia_2018.pdf#page=29)、[南非 ACSA 设备表](https://www.etenders.gov.za/home/Download/?blobName=6681fc0b-e7d0-410e-bd90-777e753d8e69.pdf&downloadedFileName=Rev+1_APPENDIX+1+-+NEC3+TSC+Contract+Document.pdf.pdf#page=71) | 名录列法国、非洲、波兰等参考机场；CPT 业主附件列 Logan 分拣控制 | 逐一补业主合同与验收；避免把城市级参考和设备表推断为当前新获标 |
 | [法院采购争议](https://jpr.azcourts.gov/Portals/1/OpinionFiles/Div1/2026/1%20CA-CV%2025-0886%20-%20DAIFUKU%20v.%20CITY%20OF%20PHOENIX.pdf?ver=COYzA7gqdIzwbj4_KRgzQQ%3D%3D#page=2)及 [RNO 董事会包](https://www.renoairport.com/wp-content/uploads/2026/06/11-12-2026-Board-Agenda_packet.pdf#page=38) | PHX 新标可能失去优势；RNO 大福参与评估但控制升级拟由 Brock 承包 | 最终裁判与授标、控制软件升级是否由竞品取得 |
 
 注意：法院记录或业主预算可验证竞争压力与交付结构，但“公开证据集中于北美”也可能只是公开采购制度更透明，不能直接代表大福真实全球收入权重。
@@ -42,7 +44,7 @@
 
 ## 下一轮深挖顺序
 
-1. **项目反查**：优先取得 TPA 的 Daifuku 最终合同与六家拟签企业执行名单、PHX 新 RFP 最终结果、SEA 驻场合同、RNO Brock 正式授标、GET Rapiscan 集成分包、MSP 2024 全委会决议。并继续核对关西 T1、SEA BOP3、IAH T-A 的业主验收；不能将历史 BOP2 关系迁移到 BOP3。
+1. **项目反查**：优先取得 TPA 的 Daifuku 最终合同与六家拟签企业执行名单、PHX 新 RFP 最终结果、SEA 驻场合同与 BOP3 大福分包金额、RNO Brock 正式授标、GET Rapiscan 集成分包、MSP 2024 全委会决议。并继续核对关西 T1、PIT 合同 #4842 拟变更额最终批准、SAV 的执行分包、IAH T-A 的业主验收；BOP3 获标公告已找到，但仍需业主或总包合同交叉验证。
 2. **产品对表**：选 BTS/TTS、EBS、SBD/Bag-UX、MIT/CBRA、Airflow/Smartflow 五类，做同工况比较：产能、适用行李、占地、接口、冗余、能耗、价格及 SLA。
 3. **重点区域**：先查土耳其、俄罗斯、中亚五国以及中东机场的采购原文和业主案例。集团分支或营销目录不构成项目授标证据；若搜索无结果，写“本轮未找到可核实项目”，不写“没有项目”。
 4. **商业模型**：单列整线交付、软件许可证、系统升级、O&M、PBB/GSE 维保；获取合同期限、备件和响应时间，分析锁定效应。

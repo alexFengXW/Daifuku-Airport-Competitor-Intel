@@ -243,7 +243,7 @@ def main():
                               VALUES (?,?,?,?,?)''',
                            (sid,STAMP,'unchanged',None,'首次阅读原始证据并归档；需按资料发生日复核。'))
         for row in PROJECTS:
-            db.execute('INSERT OR IGNORE INTO projects VALUES ('+','.join('?'*19)+')',row)
+            db.execute('INSERT OR IGNORE INTO projects(id,name,airport,iata,country_code,country,region,latitude,longitude,category,scope,stage,stage_asof,milestone,metric,amount,amount_basis,caveat,source_ids) VALUES ('+','.join('?'*19)+')',row)
         for row in PARTNERS:
             db.execute('''INSERT OR IGNORE INTO partners
                 (id,name,role,project,relationship,caveat,source_ids,amount,amount_basis,evidence_level)

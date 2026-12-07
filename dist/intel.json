@@ -182,6 +182,176 @@
       "note": "上版已收录；本轮尚未逐项复查"
     },
     {
+      "id": "S100",
+      "url": "https://www.icminc.net/icm-and-daifuku-partner-to-upgrade-american-airlines-baggage-handling-system-at-chicago-ohare-airport/",
+      "title": "ORD T3 美航 BHS 改造中的 Daifuku 设备",
+      "publisher": "Industrial Constructors/Managers",
+      "kind": "一手外部资料",
+      "category": "承包商公告",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "ICM 的 US$12m 是 ICM 合同，不是大福合同额。"
+    },
+    {
+      "id": "S101",
+      "url": "https://www.linkedin.com/posts/daifuku_daifuku-airports-baggagehandlingsystem-sea-activity-7348401503440670722-vX_A",
+      "title": "大福公告 SEA BOP3 BHS 授标",
+      "publisher": "Daifuku",
+      "kind": "厂商公开公告",
+      "category": "项目授标",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2025-07 公告称有 BHS 合同；总包另有 Port of Seattle 记录，金额未公开。"
+    },
+    {
+      "id": "S102",
+      "url": "https://www.etenders.gov.za/home/Download/?blobName=6681fc0b-e7d0-410e-bd90-777e753d8e69.pdf&downloadedFileName=Rev+1_APPENDIX+1+-+NEC3+TSC+Contract+Document.pdf.pdf#page=71",
+      "title": "CPT BHS 控制维保 RFP 附件列 Daifuku Logan 分拣控制",
+      "publisher": "Airports Company South Africa",
+      "kind": "一手外部资料",
+      "category": "业主设备清单",
+      "country_code": "ZAF",
+      "priority": 1,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "采购附件列多个厂家，仅确认大福 Logan 设备存在，不代表其赢得此次维保招标。"
+    },
+    {
+      "id": "S103",
+      "url": "https://airportimprovement.com/article/pittsburgh-intl-puts-finishing-touches-on-new-landside-terminal/",
+      "title": "PIT 新航站楼工程列 Daifuku 行李系统",
+      "publisher": "Airport Improvement / ACAA 访谈",
+      "kind": "业主访谈报道",
+      "category": "项目承包商",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "US$1.7bn 是整个航站楼计划；不是大福合同。"
+    },
+    {
+      "id": "S104",
+      "url": "https://www.futuretravelexperience.com/2025/05/fte-world-innovation-summit-brings-global-leaders-together-to-explore-new-technologies-and-tour-pittsburghs-landmark-new-terminal/",
+      "title": "PIT 业主与大福项目经理联合介绍 BHS",
+      "publisher": "Future Travel Experience",
+      "kind": "一手外部资料",
+      "category": "活动实录",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "可佐证大福参与 PIT 行李系统。"
+    },
+    {
+      "id": "S105",
+      "url": "https://airportimprovement.com/article/raleigh-durham-intl-transforms-big-blue-box-new-terminal/",
+      "title": "RDU T1 翻新项目 BHS 承包商为 Daifuku Logan",
+      "publisher": "Airport Improvement / Balfour Beatty 访谈",
+      "kind": "业主访谈报道",
+      "category": "项目承包商",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "US$68m 为整个航站楼翻新，不是大福合同额。"
+    },
+    {
+      "id": "S106",
+      "url": "https://airportimprovement.com/article/milwaukees-mitchell-intl-rebuilds-baggage-claim-building-bones/",
+      "title": "MKE 行李安检系统安装商 Jervis B. Webb",
+      "publisher": "Airport Improvement / Milwaukee County",
+      "kind": "业主访谈报道",
+      "category": "项目承包商",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2015 年前后系统与航站楼翻新分开；不要归集总投资。"
+    },
+    {
+      "id": "S107",
+      "url": "https://www.airport-suppliers.com/supplier-press-release/logan-teleflex-total-worldwide-baggage-handling-capability-4/",
+      "title": "RAK 出港行李系统安装",
+      "publisher": "Logan Teleflex / Airport Suppliers",
+      "kind": "厂商公开公告",
+      "category": "历史项目",
+      "country_code": "ARE",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "原文搜索索引可核；实时打开时站点可能跳转。"
+    },
+    {
+      "id": "S108",
+      "url": "https://fr.readkong.com/page/visite-du-nouveau-terminal-1-de-l-aeroport-mohammed-v-au-9275994",
+      "title": "CMN T1 业主资料列 Daifuku Logan 为行李系统供应商",
+      "publisher": "ONDA 机场介绍资料镜像",
+      "kind": "业主资料镜像",
+      "category": "业主供应商名单",
+      "country_code": "MAR",
+      "priority": 1,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "镜像转载 ONDA 资料；需要追溯 ONDA 原始文件。"
+    },
+    {
+      "id": "S109",
+      "url": "https://www.airport-suppliers.com/supplier-press-release/total-worldwide-baggage-handling-capability-1/",
+      "title": "ADD Bole 出港 BHS EBS 与中转改造",
+      "publisher": "Daifuku Logan / Airport Suppliers",
+      "kind": "厂商公开公告",
+      "category": "历史授标",
+      "country_code": "ETH",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2014 报道的预期投用日不能自动视为验收。"
+    },
+    {
       "id": "S11",
       "url": "https://daifukuatec.com/airport-technologies/check-point-screening",
       "title": "旅客安检通道",
@@ -197,6 +367,176 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
+    },
+    {
+      "id": "S110",
+      "url": "https://www.airport-suppliers.com/supplier-press-release/logan-teleflex-total-worldwide-baggage-handling-capability-5",
+      "title": "WAW Chopin 出港/进港行李系统授标",
+      "publisher": "Daifuku Logan / Airport Suppliers",
+      "kind": "厂商公开公告",
+      "category": "历史授标",
+      "country_code": "POL",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "€7.5m 为历史订单，站点以展示日汇率折算美元/日元；不是当前合同。"
+    },
+    {
+      "id": "S111",
+      "url": "https://www.pb.pl/static/att/emitent/2014-11/SKONSOLIDOWANE_SPRAWOZDANIE_FINANSOWE_QMK_2014Q3_20141106_005218_0864937980.pdf#page=69",
+      "title": "KRK 国际航站楼行李输送及安检分包",
+      "publisher": "Qumak SA 2014 财报",
+      "kind": "一手外部资料",
+      "category": "承包商财报",
+      "country_code": "POL",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2014-09 合同由 Qumak 与 Logan Teleflex France 签署；未见独立验收日。"
+    },
+    {
+      "id": "S112",
+      "url": "https://www.passengerterminaltoday.com/news/self-service/self-service-bag-drop-systems-go-live-at-london-stansted.html",
+      "title": "STN 与 Phase 5 的八套自助托运已投运",
+      "publisher": "Passenger Terminal Today / Phase 5 Technology",
+      "kind": "合作伙伴项目披露",
+      "category": "已投运",
+      "country_code": "GBR",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2015 年历史设备，不代表现在仍由大福维保。"
+    },
+    {
+      "id": "S113",
+      "url": "https://conneelybuilders.com/terminal-1-6-bay-baggage-handling-sorter/",
+      "title": "DUB T1 六站位行李分拣工程",
+      "publisher": "Conneely Building & Civil Engineering",
+      "kind": "一手外部资料",
+      "category": "大福直接分包",
+      "country_code": "IRL",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "承包商列客户 Daifuku Airport UK；与 T1 到达转盘工程区分。"
+    },
+    {
+      "id": "S114",
+      "url": "https://www.elliottgroup.com/projects/terminal-1-baggage-reclaim-upgrade-building-works/",
+      "title": "DUB T1 行李提取八套 Daifuku 转盘",
+      "publisher": "Elliott Group / DAA 项目",
+      "kind": "一手外部资料",
+      "category": "设备 / 土建承包",
+      "country_code": "IRL",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "€21.8m 为 Elliott 工程项目价值，不能当作大福转盘合同额。"
+    },
+    {
+      "id": "S115",
+      "url": "https://www.linkedin.com/posts/daifuku_airports-baggagehandlingsystem-bwi-activity-7345861017660178433-rqQE",
+      "title": "BWI Concourse E BHS 扩容授标公告",
+      "publisher": "Daifuku",
+      "kind": "厂商公开公告",
+      "category": "项目授标",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 60,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "与 Whiting-Turner 合作；待找业主最终合同文件。"
+    },
+    {
+      "id": "S116",
+      "url": "https://sis.systems/case-study/birmingham-international-airport/",
+      "title": "BHX 机械电气安装服务供应商案例",
+      "publisher": "SIS Systems",
+      "kind": "一手外部资料",
+      "category": "大福安装分包",
+      "country_code": "GBR",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "确认 SIS 为 Daifuku Logan 服务的项目伙伴，未披露采购金额。"
+    },
+    {
+      "id": "S117",
+      "url": "https://www.sew-eurodrive.co.nz/industries/references/american_airlines_gepaeckabfertigungsanlage_1/american_airlines_gepaeckabfertigungsanlage.html",
+      "title": "LAX 美国航空 BHS：Daifuku Webb 为 OEM",
+      "publisher": "SEW-EURODRIVE",
+      "kind": "一手外部资料",
+      "category": "部件供应商",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "供应商案例明确美国航空、Daifuku Webb、LAX；项目时间未注明。"
+    },
+    {
+      "id": "S118",
+      "url": "https://v5.ptpilot.com/LiteratureRequest/documents/LAX_Movigear.pdf#page=2",
+      "title": "LAX T4/TBIT 连接设施 BHS 由 Daifuku Webb 集成",
+      "publisher": "Airport Improvement PDF",
+      "kind": "行业项目报道",
+      "category": "项目集成商",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2016 连接设施项目；与美国航空另一供应商案例是否同合同需核对，暂只登记一条 LAX 记录。"
+    },
+    {
+      "id": "S119",
+      "url": "https://flypittsburgh.com/wp-content/uploads/2025/05/May-2025-Board-Agenda.pdf#page=3",
+      "title": "PIT Daifuku BHS 合同 #4842 的拟变更总额",
+      "publisher": "Allegheny County Airport Authority",
+      "kind": "一手外部资料",
+      "category": "业主董事会议程",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2025-05 议程请求批准从 US$104.04m 提至 US$104.75m；仍需会议纪要验证最终批准。"
     },
     {
       "id": "S12",
@@ -216,6 +556,176 @@
       "note": "上版已收录；本轮尚未逐项复查"
     },
     {
+      "id": "S120",
+      "url": "https://news.cision.com/bridge-pr---media-services-ltd/r/logan-teleflex-wins-euro-12-6-million-casablanca-airport-baggage-handling-system-contract%2Cc560390",
+      "title": "CMN T1 Logan Teleflex 历史 BHS 合同",
+      "publisher": "Logan Teleflex / Bridge PR",
+      "kind": "厂商公开公告",
+      "category": "历史授标",
+      "country_code": "MAR",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2011-04 公告 €12.6m；收购后发布，现役状态另查。"
+    },
+    {
+      "id": "S121",
+      "url": "https://news.cision.com/bridge-pr---media-services-ltd/r/logan-teleflex-lands-euro-4-25-millionred-sea-baggage-handling-contract%2Cc9146500",
+      "title": "HRG 到达及出港 BHS 合同",
+      "publisher": "Logan Teleflex / Bridge PR",
+      "kind": "厂商公开公告",
+      "category": "历史授标",
+      "country_code": "EGY",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2011-07 公告 €4.25m，经 Al-Marasem International 授标；验收待核。"
+    },
+    {
+      "id": "S122",
+      "url": "https://news.cision.com/bridge-pr---media-services-ltd/r/vladivostok-awards-logan-teleflex-100--hbs-contract-for-new-international-air-terminal%2Cc9149286",
+      "title": "VVO 新航站楼 HBS 与出入港 BHS",
+      "publisher": "Logan Teleflex / Bridge PR",
+      "kind": "厂商公开公告",
+      "category": "历史授标",
+      "country_code": "RUS",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "搜索索引有详细原文；实时打开有时失败，需定期验证。"
+    },
+    {
+      "id": "S123",
+      "url": "https://news.cision.com/bridge-pr---media-services-ltd/r/logan-teleflex-teams-up-with-knapp-moving-for-scandinavian-project%2Cc9316325",
+      "title": "AHA 新出港 HBS 与 Knapp Moving 合作",
+      "publisher": "Logan Teleflex / Bridge PR",
+      "kind": "厂商公开公告",
+      "category": "历史合作",
+      "country_code": "SWE",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2012 合作建设，未见业主最终验收日。"
+    },
+    {
+      "id": "S124",
+      "url": "https://news.cision.com/bridge-pr---media-services-ltd/r/kunming-airport-opens-to-18-million-passengers-a-year-without-a-hitch%2Cc9289534",
+      "title": "KMG 新航站楼 Logan KSEC BHS 投用",
+      "publisher": "Logan Teleflex / Bridge PR",
+      "kind": "厂商公开公告",
+      "category": "历史交付",
+      "country_code": "CHN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "€30m 为历史系统合同额，非当前订单；与自助托运另案。"
+    },
+    {
+      "id": "S125",
+      "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=124885#page=1",
+      "title": "ANC 现役 Logan Teleflex 软件与维护 RFI",
+      "publisher": "Alaska DOT&PF",
+      "kind": "一手外部资料",
+      "category": "州政府采购 RFI",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2020 RFI 证明既有专有系统，RFI 本身不构成新的合同授标。"
+    },
+    {
+      "id": "S126",
+      "url": "https://www.aviationpros.com/airport-business/airport-infrastructure-operations/airports-municipalities/press-release/11677571/loganlm-logan-teleflex-awarded-a-multi-million-dollar-baggage-handling-system-contract-at-ted-stevens-anchorage-international-airport",
+      "title": "ANC Concourse C / North 2014 BHS 改造授标",
+      "publisher": "Logan Teleflex / Aviation Pros",
+      "kind": "厂商公开公告",
+      "category": "历史授标",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2014 多阶段改造预计 2016 完成；无准确合同金额。"
+    },
+    {
+      "id": "S127",
+      "url": "https://agenda.savannahga.gov/publishing/october-22-2020-city-council-regular-meeting/minutes.html",
+      "title": "SAV 市议会批准 Daifuku / Logan Teleflex BHS 改造 US$209,492",
+      "publisher": "City of Savannah",
+      "kind": "一手外部资料",
+      "category": "市议会通过",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "2020-10-22 决议一致通过；项目完工日期待核。"
+    },
+    {
+      "id": "S128",
+      "url": "https://agenda.savannahga.gov/content/files/sav-cbis-upgrade-lti-scope-proposal.pdf#page=9",
+      "title": "SAV Daifuku / Logan Teleflex 报价附件列三家项目分包",
+      "publisher": "Logan Teleflex / City of Savannah 档案",
+      "kind": "一手外部资料",
+      "category": "业主存档报价",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "INTELLIMODUS、TECC、MULTITECH 列为报价计划，最终实际采购还需核实。"
+    },
+    {
+      "id": "S129",
+      "url": "https://www.airport-technology.com/projects/julius-nyerere-international-airport/",
+      "title": "NBO 2010 供应商项目关联记录",
+      "publisher": "Airport Technology",
+      "kind": "行业项目报道",
+      "category": "收购前 Logan 参考",
+      "country_code": "KEN",
+      "priority": 3,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "相关项目段落明确 Jomo Kenyatta 与 Logan 2010-10 签约；属于收购前资产。"
+    },
+    {
       "id": "S13",
       "url": "https://daifukuatec.com/airport-technologies/operations-maintenance",
       "title": "机场设备运维服务",
@@ -231,6 +741,23 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
+    },
+    {
+      "id": "S130",
+      "url": "https://stikeman.com/fr-CA/equipe/a/eric-azran/mandats-representatifs",
+      "title": "YUL 机场行李自动输送系统 Logan 法律代理案例",
+      "publisher": "Stikeman Elliott",
+      "kind": "一手外部资料",
+      "category": "法律服务案例",
+      "country_code": "CAN",
+      "priority": 3,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "律师事务所案例证实 Montreal-Trudeau 机场，但没有合同起止日。"
     },
     {
       "id": "S14",
@@ -1659,6 +2186,23 @@
       "last_checked": "2026-12-07",
       "last_change": null,
       "note": "Rapiscan 为设备投标方；大福为不同供应商的集成需求，未证实大福签约。"
+    },
+    {
+      "id": "S99",
+      "url": "https://www.proavia.com/sites/default/files/articles-public-files/catalogue_gb_proavia_2018.pdf#page=29",
+      "title": "Daifuku Logan 2018 主参考机场清单",
+      "publisher": "PROAVIA / Daifuku Logan",
+      "kind": "行业协会供应商自述",
+      "category": "历史机场名录",
+      "country_code": null,
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "last_change": "2026-12-07",
+      "note": "名录由企业提交，仅列参考城市/机场；未逐项列合同、年份、航站楼或验收。"
     }
   ],
   "projects": [
@@ -1685,6 +2229,7 @@
         "S20",
         "S51"
       ],
+      "city": "西雅图",
       "money_display": {
         "usd_m": 190.0,
         "jpy_m": 30599.48,
@@ -1714,6 +2259,7 @@
       "source_ids": [
         "S21"
       ],
+      "city": "休斯敦",
       "money_display": {
         "usd_m": 38.0,
         "jpy_m": 6119.9,
@@ -1743,6 +2289,7 @@
       "source_ids": [
         "S22"
       ],
+      "city": "迈阿密",
       "money_display": {
         "usd_m": 103.0,
         "jpy_m": 16588.14,
@@ -1772,6 +2319,7 @@
       "source_ids": [
         "S44"
       ],
+      "city": "纽约",
       "money_display": {
         "usd_m": 77.0,
         "jpy_m": 12400.84,
@@ -1802,6 +2350,7 @@
         "S25",
         "S14"
       ],
+      "city": "丹佛",
       "money_display": null
     },
     {
@@ -1826,6 +2375,7 @@
       "source_ids": [
         "S36"
       ],
+      "city": "多伦多",
       "money_display": null
     },
     {
@@ -1850,6 +2400,7 @@
       "source_ids": [
         "S24"
       ],
+      "city": "墨尔本",
       "money_display": null
     },
     {
@@ -1875,6 +2426,7 @@
         "S46",
         "S56"
       ],
+      "city": "黄金海岸",
       "money_display": {
         "usd_m": 1.0,
         "jpy_m": 161.05,
@@ -1904,6 +2456,7 @@
       "source_ids": [
         "S45"
       ],
+      "city": "布里斯班",
       "money_display": null
     },
     {
@@ -1928,7 +2481,65 @@
       "source_ids": [
         "S37"
       ],
+      "city": "奥克兰",
       "money_display": null
+    },
+    {
+      "id": "P100",
+      "name": "ANC · 托运行李安检与控制",
+      "airport": "Ted Stevens Anchorage International Airport",
+      "iata": "ANC",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 61.1743,
+      "longitude": -149.9983,
+      "category": "BHS",
+      "scope": "2014 Logan Teleflex 获 Concourse C 和 North Terminal 安检及 BHS 改造；2020 州政府 RFI 仍列其专有软件。",
+      "stage": "已授标",
+      "stage_asof": "2014-09",
+      "milestone": "2014 授标，2020 RFI 确认在役软件",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "2020 年 RFI 不等于新的采购授标；2014 项目的最终验收待核。",
+      "source_ids": [
+        "S125",
+        "S126"
+      ],
+      "city": "安克雷奇",
+      "money_display": null
+    },
+    {
+      "id": "P101",
+      "name": "SAV · CBIS 安检机升级及行李控制",
+      "airport": "Savannah/Hilton Head International Airport",
+      "iata": "SAV",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 32.1276,
+      "longitude": -81.2021,
+      "category": "BHS",
+      "scope": "Savannah 市议会 2020-10 批准 Daifuku / Logan Teleflex 的 BHS 改造合同；附件列替换两台 EDS 的控制接口与分包计划。",
+      "stage": "已授标",
+      "stage_asof": "2020-10",
+      "milestone": "2020-10-22 市议会一致通过",
+      "metric": "",
+      "amount": "$0.209492m",
+      "amount_basis": "Savannah 市议会 2020-10 批准的 Daifuku / Logan Teleflex BHS 改造合同金额",
+      "caveat": "US$209,492 是市议会批准金额，未见验收日；附件供应商为拟合作，不作为已签分包。",
+      "source_ids": [
+        "S127",
+        "S128"
+      ],
+      "city": "萨凡纳",
+      "money_display": {
+        "usd_m": 0.2095,
+        "jpy_m": 33.74,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P11",
@@ -1952,6 +2563,7 @@
       "source_ids": [
         "S23"
       ],
+      "city": "大阪 / 关西",
       "money_display": null
     },
     {
@@ -1976,6 +2588,7 @@
       "source_ids": [
         "S54"
       ],
+      "city": "札幌 / 千岁",
       "money_display": null
     },
     {
@@ -2001,6 +2614,7 @@
         "S29",
         "S57"
       ],
+      "city": "东京",
       "money_display": null
     },
     {
@@ -2025,6 +2639,7 @@
       "source_ids": [
         "S38"
       ],
+      "city": "武汉",
       "money_display": null
     },
     {
@@ -2049,6 +2664,7 @@
       "source_ids": [
         "S19"
       ],
+      "city": "吉隆坡",
       "money_display": {
         "usd_m": 50.0,
         "jpy_m": 8052.5,
@@ -2078,6 +2694,7 @@
       "source_ids": [
         "S41"
       ],
+      "city": "布里斯托尔",
       "money_display": null
     },
     {
@@ -2102,6 +2719,7 @@
       "source_ids": [
         "S42"
       ],
+      "city": "勒威克",
       "money_display": null
     },
     {
@@ -2126,6 +2744,7 @@
       "source_ids": [
         "S40"
       ],
+      "city": "巴黎",
       "money_display": null
     },
     {
@@ -2150,6 +2769,7 @@
       "source_ids": [
         "S39"
       ],
+      "city": "雅典",
       "money_display": {
         "usd_m": 43.204,
         "jpy_m": 6958.0,
@@ -2180,6 +2800,7 @@
         "S43",
         "S74"
       ],
+      "city": "阿姆斯特丹",
       "money_display": null
     },
     {
@@ -2204,6 +2825,7 @@
       "source_ids": [
         "S14"
       ],
+      "city": "慕尼黑",
       "money_display": null
     },
     {
@@ -2228,6 +2850,7 @@
       "source_ids": [
         "S14"
       ],
+      "city": "台北",
       "money_display": null
     },
     {
@@ -2252,6 +2875,7 @@
       "source_ids": [
         "S58"
       ],
+      "city": "纽瓦克",
       "money_display": {
         "usd_m": 63.0,
         "jpy_m": 10146.14,
@@ -2281,6 +2905,7 @@
       "source_ids": [
         "S59"
       ],
+      "city": "达拉斯",
       "money_display": {
         "usd_m": 19.0,
         "jpy_m": 3059.95,
@@ -2310,6 +2935,7 @@
       "source_ids": [
         "S60"
       ],
+      "city": "奥兰多",
       "money_display": {
         "usd_m": 50.0,
         "jpy_m": 8052.5,
@@ -2339,6 +2965,7 @@
       "source_ids": [
         "S61"
       ],
+      "city": "克利夫兰",
       "money_display": null
     },
     {
@@ -2363,6 +2990,7 @@
       "source_ids": [
         "S62"
       ],
+      "city": "底特律",
       "money_display": {
         "usd_m": 5.0,
         "jpy_m": 805.25,
@@ -2392,6 +3020,7 @@
       "source_ids": [
         "S63"
       ],
+      "city": "纽约",
       "money_display": {
         "usd_m": 111.0,
         "jpy_m": 17876.54,
@@ -2421,6 +3050,7 @@
       "source_ids": [
         "S64"
       ],
+      "city": "马赛",
       "money_display": null
     },
     {
@@ -2445,6 +3075,7 @@
       "source_ids": [
         "S65"
       ],
+      "city": "布雷斯特",
       "money_display": null
     },
     {
@@ -2469,6 +3100,7 @@
       "source_ids": [
         "S65"
       ],
+      "city": "坎佩尔",
       "money_display": null
     },
     {
@@ -2493,6 +3125,7 @@
       "source_ids": [
         "S40"
       ],
+      "city": "巴黎",
       "money_display": null
     },
     {
@@ -2517,6 +3150,7 @@
       "source_ids": [
         "S57"
       ],
+      "city": "巴塞尔 / 米卢斯",
       "money_display": null
     },
     {
@@ -2541,6 +3175,7 @@
       "source_ids": [
         "S66"
       ],
+      "city": "青岛",
       "money_display": null
     },
     {
@@ -2566,6 +3201,7 @@
         "S57",
         "S66"
       ],
+      "city": "成都",
       "money_display": null
     },
     {
@@ -2590,6 +3226,7 @@
       "source_ids": [
         "S66"
       ],
+      "city": "广州",
       "money_display": null
     },
     {
@@ -2614,6 +3251,7 @@
       "source_ids": [
         "S66"
       ],
+      "city": "昆明",
       "money_display": null
     },
     {
@@ -2638,6 +3276,7 @@
       "source_ids": [
         "S29"
       ],
+      "city": "那霸",
       "money_display": null
     },
     {
@@ -2662,6 +3301,7 @@
       "source_ids": [
         "S29"
       ],
+      "city": "大阪",
       "money_display": null
     },
     {
@@ -2686,6 +3326,7 @@
       "source_ids": [
         "S29"
       ],
+      "city": "福冈",
       "money_display": null
     },
     {
@@ -2710,6 +3351,7 @@
       "source_ids": [
         "S29"
       ],
+      "city": "札幌 / 千岁",
       "money_display": null
     },
     {
@@ -2734,6 +3376,7 @@
       "source_ids": [
         "S57"
       ],
+      "city": "阿姆斯特丹",
       "money_display": null
     },
     {
@@ -2758,6 +3401,7 @@
       "source_ids": [
         "S68"
       ],
+      "city": "普罗瑟派恩",
       "money_display": null
     },
     {
@@ -2782,6 +3426,7 @@
       "source_ids": [
         "S69"
       ],
+      "city": "旧金山",
       "money_display": null
     },
     {
@@ -2806,6 +3451,7 @@
       "source_ids": [
         "S70"
       ],
+      "city": "波特兰",
       "money_display": null
     },
     {
@@ -2830,6 +3476,7 @@
       "source_ids": [
         "S71"
       ],
+      "city": "首尔 / 金浦",
       "money_display": null
     },
     {
@@ -2854,6 +3501,7 @@
       "source_ids": [
         "S72"
       ],
+      "city": "科隆 / 波恩",
       "money_display": null
     },
     {
@@ -2878,6 +3526,7 @@
       "source_ids": [
         "S72"
       ],
+      "city": "纽伦堡",
       "money_display": null
     },
     {
@@ -2902,6 +3551,7 @@
       "source_ids": [
         "S72"
       ],
+      "city": "法兰克福",
       "money_display": null
     },
     {
@@ -2926,6 +3576,7 @@
       "source_ids": [
         "S73"
       ],
+      "city": "布里斯托尔",
       "money_display": null
     },
     {
@@ -2950,6 +3601,7 @@
       "source_ids": [
         "S75"
       ],
+      "city": "伦敦 / 盖特威克",
       "money_display": null
     },
     {
@@ -2974,6 +3626,7 @@
       "source_ids": [
         "S75"
       ],
+      "city": "爱丁堡",
       "money_display": null
     },
     {
@@ -2998,6 +3651,7 @@
       "source_ids": [
         "S76"
       ],
+      "city": "大阪",
       "money_display": null
     },
     {
@@ -3023,6 +3677,7 @@
         "S80",
         "S81"
       ],
+      "city": "坦帕",
       "money_display": {
         "usd_m": 239.1523,
         "jpy_m": 38515.46,
@@ -3052,6 +3707,7 @@
       "source_ids": [
         "S79"
       ],
+      "city": "哥伦布",
       "money_display": null
     },
     {
@@ -3076,6 +3732,7 @@
       "source_ids": [
         "S82"
       ],
+      "city": "丹佛",
       "money_display": null
     },
     {
@@ -3100,6 +3757,7 @@
       "source_ids": [
         "S85"
       ],
+      "city": "埃尔帕索",
       "money_display": {
         "usd_m": 7.0072,
         "jpy_m": 1128.5,
@@ -3130,6 +3788,7 @@
         "S83",
         "S84"
       ],
+      "city": "菲尼克斯",
       "money_display": {
         "usd_m": 5.5,
         "jpy_m": 885.77,
@@ -3160,6 +3819,7 @@
         "S86",
         "S87"
       ],
+      "city": "西雅图",
       "money_display": {
         "usd_m": 3.4,
         "jpy_m": 547.57,
@@ -3189,6 +3849,7 @@
       "source_ids": [
         "S88"
       ],
+      "city": "华盛顿",
       "money_display": null
     },
     {
@@ -3214,6 +3875,7 @@
         "S89",
         "S90"
       ],
+      "city": "底特律",
       "money_display": {
         "usd_m": 9.5777,
         "jpy_m": 1542.49,
@@ -3243,6 +3905,7 @@
       "source_ids": [
         "S91"
       ],
+      "city": "香农",
       "money_display": {
         "usd_m": 0.5399,
         "jpy_m": 86.95,
@@ -3272,6 +3935,7 @@
       "source_ids": [
         "S92"
       ],
+      "city": "萨克拉门托",
       "money_display": null
     },
     {
@@ -3297,6 +3961,7 @@
         "S93",
         "S94"
       ],
+      "city": "明尼阿波利斯 / 圣保罗",
       "money_display": null
     },
     {
@@ -3321,7 +3986,899 @@
       "source_ids": [
         "S96"
       ],
+      "city": "布里斯班",
       "money_display": null
+    },
+    {
+      "id": "P66",
+      "name": "SEA · BOP3 BHS",
+      "airport": "Seattle-Tacoma International Airport",
+      "iata": "SEA",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 47.4502,
+      "longitude": -122.3088,
+      "category": "BHS",
+      "scope": "大福 2025 年公告获 BOP3 BHS 合同，与 Hensel Phelps 和 Port of Seattle 合作；南侧安检和分拣系统替换。",
+      "stage": "已授标",
+      "stage_asof": "2025-07",
+      "milestone": "公司公告预计 2029 年中完成",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "业主公示 GC/CM 总包，但单独大福 BHS 分包金额和合同文本仍待追；尚非已交付。",
+      "source_ids": [
+        "S101",
+        "S52"
+      ],
+      "city": "西雅图",
+      "money_display": null
+    },
+    {
+      "id": "P67",
+      "name": "ORD · T3 美航行李系统扩容",
+      "airport": "Chicago O’Hare International Airport",
+      "iata": "ORD",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 41.9742,
+      "longitude": -87.9073,
+      "category": "BHS",
+      "scope": "ICM 安装大福供应的设备：四座提取转盘、14,361 英尺输送机及配套走道；后续增加分拣单元。",
+      "stage": "实施中",
+      "stage_asof": "2025-03",
+      "milestone": "ICM 2025-03 宣布安装",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "US$12m 为 ICM 安装合同，不能归为大福收入；完工验收未核。",
+      "source_ids": [
+        "S100"
+      ],
+      "city": "芝加哥",
+      "money_display": null
+    },
+    {
+      "id": "P68",
+      "name": "PIT · 新航站楼 BHS",
+      "airport": "Pittsburgh International Airport",
+      "iata": "PIT",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 40.4915,
+      "longitude": -80.2329,
+      "category": "BHS",
+      "scope": "航站楼现代化工程将行李系统列为 Daifuku；业主与其项目经理公开介绍系统。",
+      "stage": "已交付",
+      "stage_asof": "2025-11",
+      "milestone": "新航站楼 2025-11 启用",
+      "metric": "",
+      "amount": "$104.7497277m",
+      "amount_basis": "ACAA 2025-05 委员会议程所列 Daifuku BHS 合同 #4842 拟变更后总额；尚待最终批准纪要复核",
+      "caveat": "业主议程是请求批准的变更额，不是全航站楼 US$1.7bn，也不等于财报已确认收入。",
+      "source_ids": [
+        "S103",
+        "S104",
+        "S119"
+      ],
+      "city": "匹兹堡",
+      "money_display": {
+        "usd_m": 104.7497,
+        "jpy_m": 16869.93,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P69",
+      "name": "RDU · T1 翻新 BHS",
+      "airport": "Raleigh-Durham International Airport",
+      "iata": "RDU",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 35.8776,
+      "longitude": -78.7875,
+      "category": "BHS",
+      "scope": "T1 旧航站楼翻新项目的行李系统承包商列 Daifuku Logan。",
+      "stage": "已交付",
+      "stage_asof": "2014",
+      "milestone": "机场项目完工报道",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "US$68m 为整项航站楼翻新，非大福合同。",
+      "source_ids": [
+        "S105"
+      ],
+      "city": "罗利 / 达勒姆",
+      "money_display": null
+    },
+    {
+      "id": "P70",
+      "name": "MKE · 行李系统安装",
+      "airport": "Milwaukee Mitchell International Airport",
+      "iata": "MKE",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 42.9472,
+      "longitude": -87.8966,
+      "category": "BHS",
+      "scope": "机场行李提取楼翻新报道列 Jervis B. Webb 为行李系统安装商。",
+      "stage": "已交付",
+      "stage_asof": "2015",
+      "milestone": "约 2015 年行李系统完成",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "大福 2007 年收购 Webb；此为历史系统安装，当前 O&M 未核实。",
+      "source_ids": [
+        "S106"
+      ],
+      "city": "密尔沃基",
+      "money_display": null
+    },
+    {
+      "id": "P71",
+      "name": "CPT · BHS 分拣控制设备",
+      "airport": "Cape Town International Airport",
+      "iata": "CPT",
+      "country_code": "ZAF",
+      "country": "南非",
+      "region": "非洲",
+      "latitude": -33.9696,
+      "longitude": 18.5972,
+      "category": "BHS",
+      "scope": "ACSA 2024 BHS 控制维保招标的设备表列 Daifuku Logan 与其他本地供应商的分拣控制。",
+      "stage": "阶段待核实",
+      "stage_asof": "2024",
+      "milestone": "业主 RFP 附录列现役设备",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "采购招标对象是控制系统维修商，不能由设备表推定大福是该维保标中标者。",
+      "source_ids": [
+        "S102"
+      ],
+      "city": "开普敦",
+      "money_display": null
+    },
+    {
+      "id": "P72",
+      "name": "RAK · 出港行李系统",
+      "airport": "Ras Al Khaimah International Airport",
+      "iata": "RAK",
+      "country_code": "ARE",
+      "country": "阿联酋",
+      "region": "西亚",
+      "latitude": 25.6135,
+      "longitude": 55.9388,
+      "category": "BHS",
+      "scope": "Logan Teleflex 供十套两阶段值机输送、两台内联 X 光机接口，Bardawil Aviation 协助安装。",
+      "stage": "已交付",
+      "stage_asof": "2013-11",
+      "milestone": "2013 年公告称新出港系统已安装",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "历史设备，后续扩建和现役维保范围待核。",
+      "source_ids": [
+        "S107"
+      ],
+      "city": "哈伊马角",
+      "money_display": null
+    },
+    {
+      "id": "P73",
+      "name": "STN · Ryanair 自助托运",
+      "airport": "London Stansted Airport",
+      "iata": "STN",
+      "country_code": "GBR",
+      "country": "英国",
+      "region": "欧洲",
+      "latitude": 51.8848,
+      "longitude": 0.235,
+      "category": "自助托运",
+      "scope": "Phase 5 Technology 联合 Daifuku Logan 部署八套 SONIC 自助托运。",
+      "stage": "已交付",
+      "stage_asof": "2015-05",
+      "milestone": "2015-05 上线",
+      "metric": "8 套",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅确认 2015 年八套设备投运，现役数量待核。",
+      "source_ids": [
+        "S112"
+      ],
+      "city": "伦敦 / 斯坦斯特德",
+      "money_display": null
+    },
+    {
+      "id": "P74",
+      "name": "DUB · T1 六站位 BHS 分拣",
+      "airport": "Dublin Airport",
+      "iata": "DUB",
+      "country_code": "IRL",
+      "country": "爱尔兰",
+      "region": "欧洲",
+      "latitude": 53.4213,
+      "longitude": -6.2701,
+      "category": "BHS",
+      "scope": "Conneely 作为大福 Airport UK 的分包，承担行李系统钢结构、滑槽及 MEP 前置工程。",
+      "stage": "阶段待核实",
+      "stage_asof": "2026",
+      "milestone": "承包商项目案例列现场工程",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "网页未明示完整 BHS 合同及竣工日，按承包商工程范围登记。",
+      "source_ids": [
+        "S113"
+      ],
+      "city": "都柏林",
+      "money_display": null
+    },
+    {
+      "id": "P75",
+      "name": "DUB · T1 提取转盘更新",
+      "airport": "Dublin Airport",
+      "iata": "DUB",
+      "country_code": "IRL",
+      "country": "爱尔兰",
+      "region": "欧洲",
+      "latitude": 53.4213,
+      "longitude": -6.2701,
+      "category": "BHS",
+      "scope": "Elliott 主工程计划拆九座旧转盘、安装八套 Daifuku 倾斜式转盘。",
+      "stage": "实施中",
+      "stage_asof": "2026-12",
+      "milestone": "2026-03 开始，计划 2029-01 结束",
+      "metric": "8 套 Daifuku 转盘",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "€21.8m 是 Elliott 工程价值，不是大福设备合同金额。",
+      "source_ids": [
+        "S114"
+      ],
+      "city": "都柏林",
+      "money_display": null
+    },
+    {
+      "id": "P76",
+      "name": "BWI · Concourse E BHS 扩容",
+      "airport": "Baltimore/Washington International Airport",
+      "iata": "BWI",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 39.1754,
+      "longitude": -76.6684,
+      "category": "BHS",
+      "scope": "Daifuku 公告获 BHS 扩容合同，增加新支线/分流、CBIS 旁路，并更新上层服务器软件。",
+      "stage": "实施中",
+      "stage_asof": "2025-11",
+      "milestone": "2025-11 计划现场开工；预计 2027 年中完工",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "大福公告授标，后续工期和机场业主合同仍需交叉验证。",
+      "source_ids": [
+        "S115"
+      ],
+      "city": "巴尔的摩",
+      "money_display": null
+    },
+    {
+      "id": "P77",
+      "name": "BHX · BHS 机械电气安装",
+      "airport": "Birmingham Airport",
+      "iata": "BHX",
+      "country_code": "GBR",
+      "country": "英国",
+      "region": "欧洲",
+      "latitude": 52.4539,
+      "longitude": -1.748,
+      "category": "BHS",
+      "scope": "SIS 公开称为 Daifuku Logan 提供机场行李系统机械、电气与物流安装服务。",
+      "stage": "已交付",
+      "stage_asof": "2023",
+      "milestone": "SIS 案例称已完成",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "具体航站楼和系统包金额未披露。",
+      "source_ids": [
+        "S116"
+      ],
+      "city": "伯明翰",
+      "money_display": null
+    },
+    {
+      "id": "P78",
+      "name": "LAX · 美国航空 BHS / T4 连接设施",
+      "airport": "Los Angeles International Airport",
+      "iata": "LAX",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 33.9416,
+      "longitude": -118.4085,
+      "category": "BHS",
+      "scope": "SEW 的项目案例列 Daifuku Webb 为美航 BHS OEM；行业工程资料列其为 T4/TBIT 连接设施系统集成商。",
+      "stage": "已交付",
+      "stage_asof": "2016",
+      "milestone": "T4/TBIT 连接设施 2016 年开放",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "两份资料未证明为同一采购包；本记录合并机场足迹，不叠加为两个合同。",
+      "source_ids": [
+        "S117",
+        "S118"
+      ],
+      "city": "洛杉矶",
+      "money_display": null
+    },
+    {
+      "id": "P79",
+      "name": "NTE · Logan 历史 BHS 参考",
+      "airport": "Nantes Atlantique Airport",
+      "iata": "NTE",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 47.1532,
+      "longitude": -1.6107,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列南特。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "南特",
+      "money_display": null
+    },
+    {
+      "id": "P80",
+      "name": "MPL · Logan 历史 BHS 参考",
+      "airport": "Montpellier Méditerranée Airport",
+      "iata": "MPL",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 43.5762,
+      "longitude": 3.963,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列蒙彼利埃。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "蒙彼利埃",
+      "money_display": null
+    },
+    {
+      "id": "P81",
+      "name": "TLS · Logan 历史 BHS 参考",
+      "airport": "Toulouse-Blagnac Airport",
+      "iata": "TLS",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 43.6291,
+      "longitude": 1.3638,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列图卢兹。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "图卢兹",
+      "money_display": null
+    },
+    {
+      "id": "P82",
+      "name": "NCE · Logan 历史 BHS 参考",
+      "airport": "Nice Côte d’Azur Airport",
+      "iata": "NCE",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 43.6584,
+      "longitude": 7.2159,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列尼斯。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "尼斯",
+      "money_display": null
+    },
+    {
+      "id": "P83",
+      "name": "BOD · Logan 历史 BHS 参考",
+      "airport": "Bordeaux–Mérignac Airport",
+      "iata": "BOD",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 44.8283,
+      "longitude": -0.7156,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列波尔多。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "波尔多",
+      "money_display": null
+    },
+    {
+      "id": "P84",
+      "name": "BVA · Logan 历史 BHS 参考",
+      "airport": "Beauvais–Tillé Airport",
+      "iata": "BVA",
+      "country_code": "FRA",
+      "country": "法国",
+      "region": "欧洲",
+      "latitude": 49.4544,
+      "longitude": 2.1128,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列博韦。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "博韦",
+      "money_display": null
+    },
+    {
+      "id": "P85",
+      "name": "SSH · Logan 历史 BHS 参考",
+      "airport": "Sharm el-Sheikh International Airport",
+      "iata": "SSH",
+      "country_code": "EGY",
+      "country": "埃及",
+      "region": "非洲",
+      "latitude": 27.9773,
+      "longitude": 34.395,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列沙姆沙伊赫。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "沙姆沙伊赫",
+      "money_display": null
+    },
+    {
+      "id": "P86",
+      "name": "NBO · Logan 历史 BHS 参考",
+      "airport": "Jomo Kenyatta International Airport",
+      "iata": "NBO",
+      "country_code": "KEN",
+      "country": "肯尼亚",
+      "region": "非洲",
+      "latitude": -1.3192,
+      "longitude": 36.9278,
+      "category": "BHS",
+      "scope": "SITA Aero 2010 年向 Logan Teleflex 授予 Jomo Kenyatta 16 个值机位和内联安检 BHS；属于大福 2011 收购前的历史业务资产。",
+      "stage": "已授标",
+      "stage_asof": "2010-10",
+      "milestone": "2010 年签约，2018 年后仍列历史参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "收购前 Logan 合同，不能记为大福当年新获标；最终验收仍需业主资料。",
+      "source_ids": [
+        "S99",
+        "S129"
+      ],
+      "city": "内罗毕",
+      "money_display": null
+    },
+    {
+      "id": "P87",
+      "name": "ADD · EBS 与中转行李升级",
+      "airport": "Addis Ababa Bole International Airport",
+      "iata": "ADD",
+      "country_code": "ETH",
+      "country": "埃塞俄比亚",
+      "region": "非洲",
+      "latitude": 8.9779,
+      "longitude": 38.7993,
+      "category": "BHS",
+      "scope": "Ethiopian Airlines Enterprise 2014 年选择 Daifuku Logan 扩建出港系统、早到行李存储及中转系统。",
+      "stage": "已授标",
+      "stage_asof": "2014-02",
+      "milestone": "公告预计 2014-04 投运",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "厂商公告未提供业主最终验收；前期系统或更早安装不能重算为此合同。",
+      "source_ids": [
+        "S109",
+        "S99"
+      ],
+      "city": "亚的斯亚贝巴",
+      "money_display": null
+    },
+    {
+      "id": "P88",
+      "name": "WAW · T-A 出入港 BHS",
+      "airport": "Warsaw Chopin Airport",
+      "iata": "WAW",
+      "country_code": "POL",
+      "country": "波兰",
+      "region": "欧洲",
+      "latitude": 52.1657,
+      "longitude": 20.9671,
+      "category": "BHS",
+      "scope": "Logan Teleflex France 于 2013 年宣布获出港/进港 BHS 系统升级合同。",
+      "stage": "已授标",
+      "stage_asof": "2013-12",
+      "milestone": "公告称预计 2015 年完成",
+      "metric": "",
+      "amount": "€7.5m",
+      "amount_basis": "Daifuku Logan 2013 年公告的历史订单额；展示以 2026-12-04 汇率约算",
+      "caveat": "历史获标，不以预期工期自动认定交付；合同金额未入账显示。",
+      "source_ids": [
+        "S110",
+        "S99"
+      ],
+      "city": "华沙",
+      "money_display": {
+        "usd_m": 8.1007,
+        "jpy_m": 1304.62,
+        "qualifier": "",
+        "original_currency": "EUR"
+      }
+    },
+    {
+      "id": "P89",
+      "name": "KRK · 国际航站楼 BHS",
+      "airport": "Kraków John Paul II International Airport",
+      "iata": "KRK",
+      "country_code": "POL",
+      "country": "波兰",
+      "region": "欧洲",
+      "latitude": 50.0777,
+      "longitude": 19.7848,
+      "category": "BHS",
+      "scope": "Qumak 财报披露 2014-09 与 Logan Teleflex France 签署行李输送与安检设计、供货、安装分包。",
+      "stage": "已授标",
+      "stage_asof": "2014-09",
+      "milestone": "合同要求 2015-01-30 前完成",
+      "metric": "",
+      "amount": "€4.815m",
+      "amount_basis": "Qumak 2014 年财报披露的 Logan Teleflex France 已签分包净价；展示以 2026-12-04 汇率约算",
+      "caveat": "Qumak 文件证明分包签署，但未独立验证验收和当前维保。",
+      "source_ids": [
+        "S111",
+        "S99"
+      ],
+      "city": "克拉科夫",
+      "money_display": {
+        "usd_m": 5.2007,
+        "jpy_m": 837.57,
+        "qualifier": "",
+        "original_currency": "EUR"
+      }
+    },
+    {
+      "id": "P90",
+      "name": "CRL · Logan 历史 BHS 参考",
+      "airport": "Brussels South Charleroi Airport",
+      "iata": "CRL",
+      "country_code": "BEL",
+      "country": "比利时",
+      "region": "欧洲",
+      "latitude": 50.4592,
+      "longitude": 4.4538,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列沙勒罗瓦。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "沙勒罗瓦",
+      "money_display": null
+    },
+    {
+      "id": "P91",
+      "name": "GVA · Logan 历史 BHS 参考",
+      "airport": "Geneva Airport",
+      "iata": "GVA",
+      "country_code": "CHE",
+      "country": "瑞士",
+      "region": "欧洲",
+      "latitude": 46.2381,
+      "longitude": 6.109,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列日内瓦。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "日内瓦",
+      "money_display": null
+    },
+    {
+      "id": "P92",
+      "name": "CMN · T1 行李系统",
+      "airport": "Mohammed V International Airport",
+      "iata": "CMN",
+      "country_code": "MAR",
+      "country": "摩洛哥",
+      "region": "非洲",
+      "latitude": 33.3675,
+      "longitude": -7.5899,
+      "category": "BHS",
+      "scope": "摩洛哥机场资料列 Daifuku Logan Ltd 为 T1 行李处理系统供应商。",
+      "stage": "已交付",
+      "stage_asof": "2019",
+      "milestone": "机场 T1 开放资料列供方",
+      "metric": "",
+      "amount": "€12.6m",
+      "amount_basis": "Logan Teleflex 2011 年历史 BHS 合同公告；展示以 2026-12-04 汇率约算",
+      "caveat": "业主文件为转载镜像，待取得 ONDA 原件；未把全航站楼投资当成大福合同。",
+      "source_ids": [
+        "S108",
+        "S120",
+        "S99"
+      ],
+      "city": "卡萨布兰卡",
+      "money_display": {
+        "usd_m": 13.6093,
+        "jpy_m": 2191.77,
+        "qualifier": "",
+        "original_currency": "EUR"
+      }
+    },
+    {
+      "id": "P93",
+      "name": "LHR · Logan 历史 BHS 参考",
+      "airport": "London Heathrow Airport",
+      "iata": "LHR",
+      "country_code": "GBR",
+      "country": "英国",
+      "region": "欧洲",
+      "latitude": 51.47,
+      "longitude": -0.4543,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列 Heathrow。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "未见具体航站楼或合同包；不能把机场全部 BHS 算成大福。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "伦敦 / 希思罗",
+      "money_display": null
+    },
+    {
+      "id": "P94",
+      "name": "ATL · Logan 历史 BHS 参考",
+      "airport": "Hartsfield–Jackson Atlanta International Airport",
+      "iata": "ATL",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 33.6407,
+      "longitude": -84.4277,
+      "category": "BHS",
+      "scope": "PROAVIA 2018 主参考名单列 Atlanta。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "名录只写城市；以 ATL 为近似机场定位，待项目合同复核。",
+      "source_ids": [
+        "S99"
+      ],
+      "city": "亚特兰大",
+      "money_display": null
+    },
+    {
+      "id": "P95",
+      "name": "YUL · Logan 历史 BHS 参考",
+      "airport": "Montréal–Trudeau International Airport",
+      "iata": "YUL",
+      "country_code": "CAN",
+      "country": "加拿大",
+      "region": "北美",
+      "latitude": 45.4706,
+      "longitude": -73.7408,
+      "category": "BHS",
+      "scope": "PROAVIA 历史名录列 Montreal；Logan 律师事务所案例具体确认 Montréal-Trudeau 自动化行李系统项目。",
+      "stage": "阶段待核实",
+      "stage_asof": "2018",
+      "milestone": "历史名单参考",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "法律代理案例未披露合同起止时间和当前维保；历史名录不等于目前在建。",
+      "source_ids": [
+        "S99",
+        "S130"
+      ],
+      "city": "蒙特利尔",
+      "money_display": null
+    },
+    {
+      "id": "P96",
+      "name": "HRG · 新航站楼出入港 BHS",
+      "airport": "Hurghada International Airport",
+      "iata": "HRG",
+      "country_code": "EGY",
+      "country": "埃及",
+      "region": "非洲",
+      "latitude": 27.1783,
+      "longitude": 33.7994,
+      "category": "BHS",
+      "scope": "Logan Teleflex France 经 Al-Marasem International 获出入港 BHS 合同，包含到达倾斜转盘及 72 个值机位。",
+      "stage": "已授标",
+      "stage_asof": "2011-07",
+      "milestone": "预计 2013 年投入运营",
+      "metric": "",
+      "amount": "€4.25m",
+      "amount_basis": "Logan Teleflex 2011 年经总包获历史合同额；展示以 2026-12-04 汇率约算",
+      "caveat": "€4.25m 为 2011 历史合同报价；预计投运日不等于已验收。",
+      "source_ids": [
+        "S121"
+      ],
+      "city": "赫尔格达",
+      "money_display": {
+        "usd_m": 4.5904,
+        "jpy_m": 739.29,
+        "qualifier": "",
+        "original_currency": "EUR"
+      }
+    },
+    {
+      "id": "P97",
+      "name": "VVO · 新航站楼 HBS / BHS",
+      "airport": "Vladivostok International Airport",
+      "iata": "VVO",
+      "country_code": "RUS",
+      "country": "俄罗斯",
+      "region": "东亚",
+      "latitude": 43.3988,
+      "longitude": 132.148,
+      "category": "BHS",
+      "scope": "Logan Teleflex 与本地 Gate Technologies 合作，为新航站楼设计出港安检和出入港行李处理。",
+      "stage": "已授标",
+      "stage_asof": "2011-08",
+      "milestone": "公告预计 2012 年完工",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "厂商公告的获选，未独立核实最终工程验收和当前在役状态。",
+      "source_ids": [
+        "S122"
+      ],
+      "city": "符拉迪沃斯托克",
+      "money_display": null
+    },
+    {
+      "id": "P98",
+      "name": "AHA · 出港 HBS",
+      "airport": "Ängelholm–Helsingborg Airport",
+      "iata": "AHA",
+      "country_code": "SWE",
+      "country": "瑞典",
+      "region": "欧洲",
+      "latitude": 56.2961,
+      "longitude": 12.8471,
+      "category": "BHS",
+      "scope": "Logan Teleflex 与 Knapp Moving 合作设计、安装 100% 托运行李安检系统。",
+      "stage": "已授标",
+      "stage_asof": "2012-10",
+      "milestone": "2012 年宣布合作",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "厂商合作公告，未见业主授标额或验收日。",
+      "source_ids": [
+        "S123"
+      ],
+      "city": "恩厄尔霍尔姆",
+      "money_display": null
+    },
+    {
+      "id": "P99",
+      "name": "KMG · 新航站楼 BHS",
+      "airport": "Kunming Changshui International Airport",
+      "iata": "KMG",
+      "country_code": "CHN",
+      "country": "中国",
+      "region": "东亚",
+      "latitude": 25.1019,
+      "longitude": 102.9292,
+      "category": "BHS",
+      "scope": "Logan KSEC 安装新机场 BHS，含两套倾斜托盘分拣机、行李输送及到达转盘；2012 年航站楼开放。",
+      "stage": "已交付",
+      "stage_asof": "2012-06",
+      "milestone": "2012-06-28 新机场启用",
+      "metric": "",
+      "amount": "€30m",
+      "amount_basis": "Logan KSEC 2012 年新机场 BHS 历史项目额；展示以 2026-12-04 汇率约算",
+      "caveat": "€30m 是历史系统项目额，非当前订单；与同机场自助托运为不同采购范围。",
+      "source_ids": [
+        "S124"
+      ],
+      "city": "昆明",
+      "money_display": {
+        "usd_m": 32.403,
+        "jpy_m": 5218.5,
+        "qualifier": "",
+        "original_currency": "EUR"
+      }
     }
   ],
   "partners": [
@@ -3691,6 +5248,126 @@
       "amount_basis": "",
       "evidence_level": "总包关系 · 签约待核",
       "money_display": null
+    },
+    {
+      "id": "R22",
+      "name": "Conneely Building & Civil Engineering",
+      "role": "直接施工分包 · 钢结构及 MEP",
+      "project": "DUB T1 六站位分拣",
+      "relationship": "承包商称受 Daifuku Airport UK 委托做临建、钢结构、滑槽及 MEP。",
+      "caveat": "仅已披露此项目；不代表全球长期供方。",
+      "source_ids": [
+        "S113"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "已交付 · 承包商案例",
+      "money_display": null
+    },
+    {
+      "id": "R23",
+      "name": "SIS Systems",
+      "role": "安装服务分包 · 机械、电气、物流",
+      "project": "BHX BHS",
+      "relationship": "供应商案例称支持 Daifuku Logan 安装并已完成。",
+      "caveat": "没有公开主合同价和全球供货规模。",
+      "source_ids": [
+        "S116"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "已交付 · 承包商案例",
+      "money_display": null
+    },
+    {
+      "id": "R24",
+      "name": "SEW-EURODRIVE",
+      "role": "部件供方 · MOVIGEAR 驱动与电机",
+      "project": "LAX American Airlines T4",
+      "relationship": "设备商称 LAX T4 使用约 450 台其驱动及电机，大福 Webb 为 OEM。",
+      "caveat": "仅此 LAX 项目可核，不能推断大福其他机场的选型。",
+      "source_ids": [
+        "S117"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "已供货 · 厂商案例",
+      "money_display": null
+    },
+    {
+      "id": "R25",
+      "name": "Knapp Moving",
+      "role": "联合承包商 · 机场输送",
+      "project": "AHA 出港 HBS",
+      "relationship": "Logan 与 Knapp Moving 联合设计安装瑞典 AHA HBS。",
+      "caveat": "合作项目，不等同 Daifuku 的直接采购供应商。",
+      "source_ids": [
+        "S123"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "项目合作 · 非供方",
+      "money_display": null
+    },
+    {
+      "id": "R26",
+      "name": "Bardawil Aviation",
+      "role": "本地安装伙伴",
+      "project": "RAK 出港 BHS",
+      "relationship": "Logan 公告称与 UAE Bardawil Aviation 协作安装；设备由 Logan 供应。",
+      "caveat": "RAK 历史单项目关系；续约未知。",
+      "source_ids": [
+        "S107"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "已交付 · 安装伙伴",
+      "money_display": null
+    },
+    {
+      "id": "R27",
+      "name": "INTELLIMODUS (ControlTouch Systems)",
+      "role": "控制系统合作方",
+      "project": "SAV CBIS 改造",
+      "relationship": "2020 Logan 报价附件称将再次合作，并明确在 SAV 旧系统中曾合作。",
+      "caveat": "当前改造项目的实际签署与支付需进一步核验。",
+      "source_ids": [
+        "S128"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "报价计划 · 旧系统合作可证",
+      "money_display": null
+    },
+    {
+      "id": "R28",
+      "name": "TECC",
+      "role": "电气安装拟分包",
+      "project": "SAV CBIS 改造",
+      "relationship": "Logan 报价附件列 TECC 为拟再次承担电气安装与面板改造方。",
+      "caveat": "需核实中标后分包协议。",
+      "source_ids": [
+        "S128"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "报价计划 · 未核签约",
+      "money_display": null
+    },
+    {
+      "id": "R29",
+      "name": "MULTITECH Group",
+      "role": "机械安装拟分包",
+      "project": "SAV CBIS 改造",
+      "relationship": "Logan 报价附件列其为此次拟合作方，并称曾安装 SAV 旧 BHS。",
+      "caveat": "此次分包签署需另证；旧系统合作来自承包商自述。",
+      "source_ids": [
+        "S128"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "报价计划 · 旧系统合作可证",
+      "money_display": null
     }
   ],
   "facts": [
@@ -3833,18 +5510,16 @@
   "signals": [
     {
       "id": "T01",
-      "event_date": "2026-12-06",
+      "event_date": "2025-07",
       "priority": "高",
-      "status": "跟进中",
-      "topic": "业主项目",
-      "title": "SEA BOP3：勿将总包误作大福 BHS 授标",
-      "summary": "Port of Seattle 页面显示 BOP3 2025–2029；总包合同由 Hensel Phelps 持有。大福完成 BOP2，但本轮未找到 BOP3 的大福 BHS 分包公告。",
-      "next_action": "跟踪港口采购、总包分包、Daifuku 公告，取得 BHS 包合同主体与阶段，再更新竞争状态。",
+      "status": "已确认",
+      "topic": "北美新获标",
+      "title": "SEA BOP3：大福公告获 BHS 合同，业主分包金额待追",
+      "summary": "大福于 2025-07 明确宣布获得 SEA BOP3 BHS 合同，称为其历史最大 BHS 合同；Port of Seattle 公示 Hensel Phelps 为 GC/CM。合同文本及大福分包价仍待业主/总包资料核实。",
+      "next_action": "跟踪 Port of Seattle、Hensel Phelps 分包协议、金额与 2029 年中目标工期。",
       "source_ids": [
-        "S20",
-        "S51",
-        "S52",
-        "S53"
+        "S101",
+        "S52"
       ]
     },
     {
@@ -3993,6 +5668,19 @@
       "next_action": "跟踪验收与机场下一轮托运行李安检项目。",
       "source_ids": [
         "S91"
+      ]
+    },
+    {
+      "id": "T13",
+      "event_date": "2026-12-07",
+      "priority": "中",
+      "status": "跟进中",
+      "topic": "非洲存量设备",
+      "title": "CPT：现役设备表列 Daifuku Logan 分拣控制",
+      "summary": "南非 ACSA 机场 BHS 控制维修招标资料把 Daifuku Logan 列为分拣控制品牌之一；可据此追维保竞标，但不能推定大福赢标。",
+      "next_action": "跟踪 ACSA 此次控制维修招标结果与 Daifuku Logan 原设备供应/维护协议。",
+      "source_ids": [
+        "S102"
       ]
     }
   ],

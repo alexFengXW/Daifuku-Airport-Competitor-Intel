@@ -22,3 +22,12 @@
 .partner-amount strong{display:block;color:#0b638d;font-size:1.16rem;line-height:1.25}
 .partner-amount small{display:block;color:#667f8d;font-size:.7rem;margin-top:3px}
 .partner-card>.source-links{margin-top:12px}
+/* The map pans after a region is selected or the world view is zoomed. */
+#world-map{cursor:grab;touch-action:none;user-select:none}
+#world-map.dragging{cursor:grabbing}
+#world-map.dragging .map-cluster,#world-map.dragging .map-country{cursor:grabbing}
+.city-tags{display:flex;flex-wrap:wrap;gap:6px;max-height:168px;overflow:auto;padding:12px 0;border-bottom:1px solid var(--line)}
+.city-tags:empty{display:none}
+.city-tags button{background:#eaf5f6;border:1px solid #b7d5dd;color:#285b6d;font-size:.72rem;font-weight:700;padding:5px 8px;line-height:1.35;text-align:left}
+.city-tags button:hover,.city-tags button.selected{background:#0a638f;border-color:#0a638f;color:white}
+.city-tags button:focus-visible,#world-map .map-cluster:focus-visible{outline:3px solid #d6e748;outline-offset:2px}

@@ -80,7 +80,7 @@ try:
    db.execute('INSERT INTO checks(source_id,checked_at,outcome,summary) VALUES(?,?,?,?)',
     (sid,'2026-12-07T11:00:00+08:00','unchanged','核对公开原始资料并登记；后续需复查项目阶段'))
  for row in projects:
-  db.execute('INSERT OR IGNORE INTO projects VALUES('+','.join('?'*19)+')',row)
+  db.execute('INSERT OR IGNORE INTO projects(id,name,airport,iata,country_code,country,region,latitude,longitude,category,scope,stage,stage_asof,milestone,metric,amount,amount_basis,caveat,source_ids) VALUES('+','.join('?'*19)+')',row)
  for pid in ('P38','P39','P40','P41'):
   db.execute('UPDATE projects SET source_ids=? WHERE id=?',(json.dumps(['S29']),pid))
  db.execute("UPDATE projects SET metric='截至 2024 年累计 85 条智慧安检通道',stage_asof='2024',milestone='2015 年起安装；2024 年报道累计 85 条',source_ids=? WHERE id='P20'",(json.dumps(['S43','S74']),))
