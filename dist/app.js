@@ -226,11 +226,18 @@
     else if(market.group)list=list.filter(p=>market.group.includes(airportKey(p)));
     const airport=airports().find(a=>a.key===market.airport);
     $('market-name').textContent=airport?(`${airport.city} · ${airport.iata} / ${airport.name}`):market.group?`${market.group.length} 座机场 · 城市列表可定位`:market.code!=='全部'?(countries().find(x=>x[0]===market.code)?.[1]||market.code):(market.region==='全部'?'全球项目样本':market.region);
-    $('market-description').textContent=`${list.length} 个项目 · ${unique(list.map(airportKey)).length} 座机场。拖动地图定位，滚轮或按钮缩放；点城市跳转机场。`;
+    const airportCount=unique(list.map(airportKey)).length;
+    const repeated=unique(list.map(airportKey))
+      .map(key=>({airport:airports().find(a=>a.key===key),count:list.filter(p=>airportKey(p)===key).length}))
+      .filter(item=>item.count>1);
+    const sample=repeated.slice(0,3).map(item=>`${item.airport.city} ${item.airport.iata} 有 ${item.count} 条项目`).join('；');
+    const repeats=repeated.length?`同一机场的多个项目共用一个坐标点${repeated.length>3?`，例如${sample}`:`：${sample}`}。点位数字是项目条数。`:'每座机场显示一个点位，点位数字是项目条数。';
+    $('market-description').textContent=`${list.length} 条项目记录 · ${airportCount} 个机场点位。${repeats}拖动地图定位，滚轮或按钮缩放；点城市跳转机场。`;
     const tags=$('market-tags');tags.replaceChildren();
     countries().filter(x=>available.has(x[0])).forEach(([code,name])=>{
       const b=document.createElement('button');b.type='button';
-      b.textContent=`${name} ${regionProjects.filter(p=>p.country_code===code).length}`;
+      const countryProjects=regionProjects.filter(p=>p.country_code===code);
+      b.textContent=`${name} ${unique(countryProjects.map(airportKey)).length} 机场 / ${countryProjects.length} 项目`;
       b.classList.toggle('selected',code===market.code);b.setAttribute('aria-pressed',String(code===market.code));
       b.addEventListener('click',()=>selectMarket(code));tags.append(b);
     });
@@ -239,7 +246,7 @@
       airports().filter(a=>a.region===market.region&&(market.code==='全部'||a.code===market.code)&&(!market.group||market.group.includes(a.key)))
         .sort((a,b)=>a.city.localeCompare(b.city,'zh-CN')||a.iata.localeCompare(b.iata))
         .forEach(a=>{
-          const b=document.createElement('button');b.type='button';b.textContent=`${a.city} · ${a.iata} ${projectsAt(a).length}`;
+          const b=document.createElement('button');b.type='button';b.textContent=`${a.city} · ${a.iata} ${projectsAt(a).length} 条项目`;
           b.title=a.name;b.classList.toggle('selected',market.airport===a.key);
           b.setAttribute('aria-pressed',String(market.airport===a.key));
           b.addEventListener('click',()=>selectAirport(a.key));cities.append(b);
@@ -294,6 +301,9 @@
     g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action();}});
     return g;
   }
+  function companyLocationKind(l){
+    return l.location_type==='总部'?'entity-hq':l.location_type==='工厂'||l.location_type==='装配厂'?'entity-plant':'entity-office';
+  }
   function renderCompanyMap(){
     if(!companyGeography)return;
     const s=companyMap.scale,[cx,cy]=companyMap.center,region=companyMap.region;
@@ -320,18 +330,22 @@
           const radius=items.length>1?Math.max(26,Math.min(72,items.length*12)):0;
           const px=clamp(x+radius*Math.cos(angle),24,936),py=clamp(y+radius*Math.sin(angle),23,445);
           if(items.length>1)layer.append(svg('path',{d:`M${x},${y} L${px},${py}`,class:'company-pin-leader'}));
-          const pin=companyMarker(px,py,`${item.l.city} · ${item.l.id}`,1,'airport',()=>showCompany(item.l));
-          pin.setAttribute('aria-label',`${item.l.city} ${companyOf(item.l).name} ${item.l.id}，打开独立地点资料卡`);
+          const pin=companyMarker(px,py,`${item.l.city} · ${item.l.id}`,1,companyLocationKind(item.l),()=>showCompany(item.l));
+          pin.setAttribute('aria-label',`${item.l.city}，${item.l.location_type}，${companyOf(item.l).name} ${item.l.id}，打开独立地点资料卡`);
           if(companyMap.selected===item.l.id)pin.classList.add('selected');layer.append(pin);
         });
       });
     }
     const visible=region==='全部'?data.company_locations:data.company_locations.filter(l=>l.region===region);
+    for(const [kind,id] of [['entity-hq','company-legend-hq'],['entity-office','company-legend-office'],['entity-plant','company-legend-plant']]){
+      const count=visible.filter(l=>companyLocationKind(l)===kind).length;
+      $(id).textContent=count;
+    }
     $('company-region-name').textContent=region==='全部'?'全球集团公司据点':region;
     $('company-region-description').textContent=`${visible.length} 处可定位地点 · ${unique(visible.map(l=>l.company_id)).length} 家公司档案。相近地点展开为独立点位，每张卡只陈述该地点已核实的职责。`;
     $('company-location-list').replaceChildren(...[...visible].sort((a,b)=>a.country.localeCompare(b.country,'zh-CN')||a.city.localeCompare(b.city,'zh-CN')).map(l=>{
       const b=document.createElement('button');b.type='button';b.className='company-location'+(companyMap.selected===l.id?' selected':'');
-      b.innerHTML=`<b>${esc(l.city)} <span>${esc(l.location_type)} · ${esc(l.id)}</span></b><small>${esc(companyOf(l).name)} · ${esc(l.country)}</small>`;
+      b.innerHTML=`<b>${esc(l.city)} <span class="location-type ${companyLocationKind(l)}">${esc(l.location_type)} · ${esc(l.id)}</span></b><small>${esc(companyOf(l).name)} · ${esc(l.country)}</small>`;
       b.addEventListener('click',()=>showCompany(l));return b;
     }));
     $('company-zoom').textContent=`${s.toFixed(1)}×`;

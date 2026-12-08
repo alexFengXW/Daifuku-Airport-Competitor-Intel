@@ -16,15 +16,16 @@ FX = {'asof': '2026-12-04', 'eur_usd': 1.0801, 'eur_jpy': 173.95, 'eur_gbp': 0.8
       'method': '仅用于网页统一展示的当日参考汇率；历史项目原始币种及金额保留在 SQLite，不表示当年交易汇率。'}
 
 def converted_project(amount):
-    match = re.fullmatch(r'([$€])([\d,]+(?:\.\d+)?)m(\+)?', amount)
+    match = re.fullmatch(r'([$€£])([\d,]+(?:\.\d+)?)m(\+)?', amount)
     if not match:
         if amount:
             raise SystemExit(f'Unknown project money format: {amount}')
         return None
     unit, number, lower_bound = match.groups()
-    usd = float(number.replace(',', '')) * (FX['eur_usd'] if unit == '€' else 1)
+    rate = {'$': 1, '€': FX['eur_usd'], '£': FX['eur_usd'] / FX['eur_gbp']}[unit]
+    usd = float(number.replace(',', '')) * rate
     return {'usd_m': round(usd, 4), 'jpy_m': round(usd * FX['usd_jpy'], 2),
-            'qualifier': '+' if lower_bound else '', 'original_currency': 'EUR' if unit == '€' else 'USD'}
+            'qualifier': '+' if lower_bound else '', 'original_currency': {'$':'USD','€':'EUR','£':'GBP'}[unit]}
 
 def converted_company(amount_m, currency):
     if currency == 'USD':
