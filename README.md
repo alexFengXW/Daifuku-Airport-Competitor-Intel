@@ -6,9 +6,9 @@
 2. [追踪大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/tracking.html)：机场业务控制与收购时间线、近两年新中标项目业绩、机场招标结果、资源链接与轮巡状态。
 3. [大福 × Pteris](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/comparison.html)：同一维度的双方证据与待验证的竞争判断。
 
-**2026-12-08 快照：120 条机场项目记录、102 座可定位机场、28 个项目国家和地区、199 条启用的机场相关来源、12 个影响机场业务的组织/控股节点、26 条机场采购事件（其中 2025–2026 年 22 条）、8 条近两年新获标采购包。机场公司地图展示 10 家涉及机场业务的公司、18 个独立地点，覆盖 10 个国家和地区；总部（10）、办公室／分支（5）、工厂／装配厂（3）分色。** 同机场独立采购包共享地理坐标，澳大利亚仍为 6 条项目／5 座机场。大福自述覆盖 500 多座机场，但没有公开逐机场全量名录。[官网 BHS](https://daifukuatec.com/airport-technologies/baggage-handling-systems)
+**2026-12-08 快照：120 条机场项目记录、102 座可定位机场、28 个项目国家和地区、212 条启用来源、20 个集团组织与控制权节点、26 条机场采购事件（其中 2025–2026 年 22 条）、8 条近两年新获标机场采购包。公司地图整理了 53 家集团公司档案、123 处办公室／工厂地点，涉及 25 个地图国家；其中总部 52 处、办公室／分支 60 处、工厂／装配厂 11 处。** 项目地图只含机场业务，同机场不同采购包各自保留项目资料。大福 Q3 披露集团共有 71 家并表子公司，公开资料并未提供完整逐家公司清单；53 家档案是已具名研究记录，不应与并表名单视为一一对应。地图地点不是全球所有办公室的官方总数。
 
-**范围：始终只研究机场业务。** BHS、自助托运、旅客安检设备／系统、机场运营软件、PBB/GSE 维保及机场内相关采购可以作为项目。获标当期即纳入独立项目业绩，同时单列“业主正式授标”“厂商公告获标”“获标团队公告”、项目阶段、合同金额性质及验收状态；推荐授标、旧约延期、场地许可和非机场产业不算新中标。集团财务仅作为带口径的母公司背景，不能代表机场垂直利润。
+**研究范围分两层：** 公司分公司／办公室／工厂地图涵盖大福全集团各业务板块的已具名实体；项目地图、招标线索和获标业绩只收机场业务（BHS、自助托运、旅客安检、机场软件、机场 O&M、PBB/GSE 维保及机场内采购）。获标当期纳入独立项目业绩，并标注业主授标、厂商公告或获标团队公告、项目阶段和验收状态。推荐授标、旧约延期和场地许可不算新中标。集团收购/更名时间线可涵盖全产业，以解释公司名录并标明机场关联。集团财务仍须保留集团口径，不能代表机场垂直利润。
 
 仓库私有，站点沿用原有私有访问设置。未经用户授权，请不要公开竞争研究、Logo 或访问链接。
 
@@ -19,7 +19,7 @@
 | 财务 | FY2025 集团营业利润率 **15.3%**；2026 年 1–9 月 **15.1%** | 集团合并口径，不能代表 BHS 项目利润率。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=2) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6) |
 | 英国机场法人 | 2024 年营收约 **US$30.49m** <small>约 ¥4,910m</small>；营业亏损约 **US$1.64m** <small>约 ¥264m</small>，营业利润率约 **−5.38%**；维护服务收入约 **US$3.47m** <small>约 ¥560m</small> | [Daifuku Logan 2024 法定财报](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history/MzQ3MDU1NjI0MGFkaXF6a2N4/document#page=13)。英国单一法人，非全球 BHS 业务。 |
 | 日本机场法人 | Airport Technologies Japan 2025 净利约 **US$0.081m** <small>原始 ¥13.008m</small>，净资产约 **−US$9.12m** <small>原始 −¥1,468.43m</small>；Scarabee Japan 2025 净利约 **US$0.488m** <small>原始 ¥78.559m</small> | [前者公告](https://www.daifuku.com/jp/ir/assets/202512_APJP.pdf) · [后者公告](https://www.daifuku.com/jp/ir/assets/202512_SAGJ.pdf)仅披露资产负债与净利，**没有营收，不能计算利润率**。 |
-| 机场公司地图 | [10 家公司档案、18 处地点、10 个地图国家](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/#company-network)；可点击每一个独立地点，查看地点职责及所属公司的经营数字；无当地照片则不借用其他据点照片 | FY2026 Q3 披露的 71 家并表子公司包含非机场产业，不能当机场法人总量；机场地图只显示有直接机场业务关联的样本。全球机场办公室总数未披露，公司和地点口径分开。[FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf) · [2026 公司简介](https://www.daifuku.com/ir/assets/profile2026_en.pdf) |
+| 集团公司地图 | [53 家公司档案、123 处地点、25 个地图国家](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/#company-network)；每个地点有独立资料卡，显示当地职责、所属公司主要业务、公司经营情况及出处 | 集团 Q3 披露 71 家并表子公司；公开具名公司资料尚未覆盖完整并表清单。网站按有名录、地址或当地职责出处的实体绘图，不推算未具名公司或全球办公室总数。[FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf) · [2026 公司简介](https://www.daifuku.com/ir/assets/profile2026_en.pdf) |
 | 机场行业收入 | FY2025 **约 US$477.2m** <small>原始 ¥76,853m</small>；2026 年 1–9 月 **约 US$405.1m** <small>原始 ¥65,244m</small> | 按客户行业拆分收入，不含对应行业利润。[FY2025](https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=30) · [FY2026 Q3](https://www.daifuku.com/ir/assets/FY2026Q3e.pdf#page=22) |
 | BHS 单项目定价样本 | TPA 报价列分包成本 **US$117.0m** <small>约 ¥18,848.9m</small>、自实施成本 **US$91.8m** <small>约 ¥14,786.7m</small>，对应加费 10% 和 16% | [机场业主档案](https://www.tampaairport.com/sites/default/files/2026-02/2026-12%20Airside%20D%20SupC.pdf#page=102)注明是非合同报价附件；加费不是 BHS 垂直利润率，也不是已实现收入。 |
 | 战略 | 北美大型 BHS 工程、存量运维、Hull 机场设备生产、荷兰旅客设备／软件、马来西亚机场系统交付 | [战略卡片](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/#strategy)逐项写“做什么／证据／竞争含义”。由外部项目和法定财报反推，非管理层预算；英国 2024 亏损说明扩张仍有执行压力。[UK 财报](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history/MzQ3MDU1NjI0MGFkaXF6a2N4/document#page=4) |
@@ -37,13 +37,13 @@ Pteris 的 2025 济南 T2/GTC BHS 中标额按展示汇率约 **US$83.5m** <smal
 
 ## 数据结构与更新
 
-`data/daifuku_intel.sqlite3` 是**持续跟踪的规范数据源**。`sources` 表存储 URL、发布方、主题、国家、优先级、`frequency_days`、启用状态、访问状态、最后检查时间；非机场专项来源保留在本地审计库但已停用，不进入站点轮巡；`checks` 追加每次检查的结果和变化前后状态。`corporate_events` 存储公司控制权与收购时间线（站点只导出机场相关节点）；`tender_outcomes` 存储机场正式授标、厂商获标公告、竞品推荐/争议、续约及正式取消状态；`projects`、`partners`、`facts`、`signals`、`comparisons` 存储其他项目研究；`companies` 保存法人、业务、机场业务摘要、披露边界和照片出处，`company_locations` 保存办公地点／工厂及所属法人，`company_metrics` 保存原币、年度和来源，导出时统一换算美元和日元。结构见 [`data/schema.sql`](data/schema.sql)。
+`data/daifuku_intel.sqlite3` 是**持续跟踪的规范数据源**。`sources` 表存储机场项目线索与集团公司名录所需的 URL、发布方、主题、国家、优先级、`frequency_days`、启用状态、访问状态和最后检查时间；`checks` 追加每次检查结果与变化前后状态。`corporate_events` 记录各产业公司控制权与收购时间线；`tender_outcomes` 存储机场正式授标、厂商获标公告、竞品推荐/争议、续约及正式取消状态；`projects`、`partners`、`facts`、`signals`、`comparisons` 存储其他项目研究；`companies` 保存全集团法人、主要业务、机场业务关联、披露边界和照片出处，`company_locations` 保存办公地点／工厂及所属法人，`company_metrics` 保存原币、年度和来源，导出时统一换算美元和日元。结构见 [`data/schema.sql`](data/schema.sql)。
 
 **链接问题反馈：** 每张来源卡和数据卡旁有“报告问题”；在已登记来源的链接上右键也可选择“链接失效”或“内容无关”。线上站点通过 `POST /api/link-reports` 将来源 ID、原链接、原因与页面位置写入 D1；`GET /api/link-reports/summary` 显示分类统计，`GET /api/link-reports/pending` 供后续轮巡读取。提交不会立即删除证据；核实后先找同一事实的有效原始出处，找到则更新来源引用，找不到则从页面撤下无证据的链接及只依赖它的线索，并保留 SQL 审计日志。`scripts/reconcile_link_reports.py` 可导入待核查 JSON、执行本地解决；解决后再同步云端 `PATCH /api/link-reports/{id}` 和发布 SQLite 快照。线上 D1 与 GitHub SQLite 是两处存储，下一次跟踪任务必须先同步报告，不能仅看静态导出。站点继续保持原有私有访问策略。
 
 历史项目包括天津滨海、迈诺特、里加、波城、里诺、彭萨科拉、檀香山、希洛和盖特威克；夏威夷两条只有驻场许可，阶段已更正为待核实，不能算 BHS 新中标。复核可重跑 `python scripts/add_historical_airport_projects_20261208.py`；该脚本在 ID 已存在时跳过，不能覆盖更晚调查结论。
 
-`dist/intel.json` 是从数据库筛选机场相关公司、节点与启用来源导出的**只读站点快照**，不是第二份手工维护的真相。`dist/world-110m-lite.json` 是 Natural Earth 1:110m 世界边界的简化版本，来自 [datasets/geo-boundaries-world-110m](https://github.com/datasets/geo-boundaries-world-110m)（PDDL），只作底图，地点用近似坐标。`intel.json` 里的 `fx` 是 [欧洲央行 2026-12-04 参考汇率](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1)：EUR 1 = USD 1.0801 = JPY 173.95 = GBP 0.83413，因此 USD 1 ≈ JPY 161.05。页面金额以美元为主、日元小字为辅，保留原始币种与性质在 SQLite；这是统一展示日的约算，不是历史合同当日的实际汇率。旧版 `dist/data.json` 留作首轮证据档案；它不是后续更新的数据库基准。
+`dist/intel.json` 是从数据库导出全集团已具名公司档案与控制权节点、并筛选机场项目线索后的**只读站点快照**，不是第二份手工维护的真相。`dist/world-110m-lite.json` 是 Natural Earth 1:110m 世界边界的简化版本，来自 [datasets/geo-boundaries-world-110m](https://github.com/datasets/geo-boundaries-world-110m)（PDDL），只作底图，地点用近似坐标。`intel.json` 里的 `fx` 是 [欧洲央行 2026-12-04 参考汇率](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1)：EUR 1 = USD 1.0801 = JPY 173.95 = GBP 0.83413，因此 USD 1 ≈ JPY 161.05。页面金额以美元为主、日元小字为辅，保留原始币种与性质在 SQLite；这是统一展示日的约算，不是历史合同当日的实际汇率。旧版 `dist/data.json` 留作首轮证据档案；它不是后续更新的数据库基准。
 
 ```bash
 python3 scripts/export_snapshot.py
@@ -88,7 +88,7 @@ scripts/mark_recent_airport_awards_20261208.py 机场近期授标、机场范围
 scripts/external_evidence_20261207.py  外部采购、供应商与战略线索增量（可重复执行）
 scripts/map_city_and_projects_20261207.py  城市字段、地图扩充与 BOP3 纠正（可重复执行）
 scripts/company_network_20261207.py  机场法人／地点／经营指标及来源增量（可重复执行）
-scripts/group_network_20261207.py  旧集团历史脚本（保留审计，不在机场范围的定时任务运行）
+scripts/group_network_20261207.py  全集团公司名录、地点及收购补充脚本
 scripts/tracking_history_outcomes_20261207.py  组织控股时间线、机场招标结果与外部采购资源增量（可重复执行）
 scripts/export_snapshot.py     校验关系并导出站点 JSON
 dist/index.html                了解大福及地图

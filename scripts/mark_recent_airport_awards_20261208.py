@@ -143,8 +143,9 @@ def main():
                 (id,event_date,event_type,title,summary,ownership_change,airport_relevance,source_ids,amount_m,currency,amount_basis)
                 VALUES (?,?,?,?,?,?,?,?,NULL,NULL,'')''',
                        (eid, date, event_type, title, summary, ownership, relevance, json.dumps(refs)))
-        # Retain older group-only URLs as audit history without monitoring them.
-        db.execute("UPDATE sources SET active=0 WHERE id IN ('S153','S154','S155','S156','S157','S158','S159','S160','S161','S162','S168','S170','S190')")
+        # Company-map sources span all Daifuku business lines; airport project
+        # sources remain the only project/tender leads shown on the tracking page.
+        db.execute("UPDATE sources SET active=1 WHERE id IN ('S153','S154','S155','S156','S157','S158','S159','S160','S161','S162','S168','S170','S190')")
 
         assert db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'
         assert db.execute("SELECT COUNT(*) FROM projects WHERE award_status<>''").fetchone()[0] == 8
