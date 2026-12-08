@@ -60,7 +60,8 @@
   function showProject(p) {
     $('detail-kind').textContent='PROJECT EVIDENCE';
     const body = $('dialog-body');
-    body.innerHTML = `<div class="detail-meta">${esc(p.region)} · ${esc(p.country)} · ${esc(p.city)} · ${esc(p.category)} · ${esc(p.stage)}（截至 ${esc(p.stage_asof)}）</div><h2>${esc(p.name)}</h2><p>${esc(p.airport)}${p.iata ? ` / ${esc(p.iata)}` : ''}</p><h3>交付范围</h3><p>${esc(p.scope)}</p><h3>时间与指标</h3><p>${esc(p.milestone)}${p.metric ? ` · ${esc(p.metric)}` : ''}</p>${p.money_display ? `<h3>金额及口径</h3>${money(p)}` : ''}<h3>证据边界</h3><p>${esc(p.caveat || '尚须以业主验收和最新合同公告复核当前阶段。')}</p><h3>原始来源</h3>${links(p.source_ids)}`;
+    const award=p.award_status?`<div class="award-detail"><b>机场项目获标记录 · ${esc(p.award_status)}</b><span>公告／授标时间：${esc(p.award_date)} · 当前项目阶段：${esc(p.stage)}</span><p>${esc(p.award_note)}</p><small>获标与交付是两件事；是否已验收以独立的交付证据为准。</small></div>`:'';
+    body.innerHTML = `<div class="detail-meta">${esc(p.region)} · ${esc(p.country)} · ${esc(p.city)} · ${esc(p.category)} · ${esc(p.stage)}（截至 ${esc(p.stage_asof)}）</div><h2>${esc(p.name)}</h2><p>${esc(p.airport)}${p.iata ? ` / ${esc(p.iata)}` : ''}</p>${award}<h3>机场合同范围</h3><p>${esc(p.scope)}</p><h3>时间与指标</h3><p>${esc(p.milestone)}${p.metric ? ` · ${esc(p.metric)}` : ''}</p>${p.money_display ? `<h3>金额及口径</h3>${money(p)}` : ''}<h3>证据边界</h3><p>${esc(p.caveat || '尚须以业主验收和最新合同公告复核当前阶段。')}</p><h3>原始来源</h3>${links(p.source_ids)}`;
     $('detail-dialog').showModal();
   }
   function dialogSetup() {
@@ -72,10 +73,10 @@
   function projectButton(p, compact=false) {
     const b=document.createElement('button');b.type='button';
     if (compact) {
-      b.innerHTML=`<b>${esc(p.city)} · ${esc(p.name)}</b><span>${esc(p.category)} · ${esc(p.stage)} · ${esc(p.stage_asof)}</span>`;
+      b.innerHTML=`<b>${esc(p.city)} · ${esc(p.name)}</b><span>${esc(p.category)} · ${esc(p.stage)}${p.award_status?` · ${esc(p.award_status)}`:''} · ${esc(p.stage_asof)}</span>`;
     } else {
       b.className='project-card';
-      b.innerHTML=`<span class="project-meta">${esc(p.region)} / ${esc(p.country)} / ${esc(p.city)} / ${esc(p.iata)}</span><h3>${esc(p.name)}</h3><p>${esc(p.scope)}</p><div class="project-foot"><span>${esc(p.category)} · ${esc(p.stage_asof)}</span><b>${esc(p.stage)}</b></div>`;
+      b.innerHTML=`<span class="project-meta">${esc(p.region)} / ${esc(p.country)} / ${esc(p.city)} / ${esc(p.iata)}</span><h3>${esc(p.name)}</h3><p>${esc(p.scope)}</p><div class="project-foot"><span>${esc(p.category)} · ${esc(p.stage_asof)}</span><b>${esc(p.award_status||p.stage)}</b></div>`;
     }
     b.addEventListener('click',()=>showProject(p));return b;
   }
@@ -270,7 +271,7 @@
     // A company photo or consolidated balance sheet is not evidence about each branch.
     const photo=l.photo_url?`<figure class="entity-photo"><img src="${safe(l.photo_url)}" alt="${esc(l.photo_caption||l.city)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${esc(l.photo_caption||l.city)} · <a href="${safe(l.photo_source_url)}" target="_blank" rel="noopener noreferrer">地点影像出处 ↗</a></figcaption></figure>`:'<p class="entity-empty">该地点暂无可核实的建筑照片。</p>';
     $('detail-kind').textContent=`LOCAL DOSSIER · ${l.id}`;
-    $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 地点编号 ${esc(l.id)}</div><h2>${esc(l.city)} · ${esc(c.name)}</h2>${c.former_name?`<p>公司曾用名：${esc(c.former_name)}</p>`:''}${photo}<h3>此地点的业务与职责</h3><p>${esc(l.local_role)}</p><p><b>公开地址：</b>${esc(l.address||'未披露具体地址')}</p><p class="entity-disclosure">地点坐标是城市近似位置；仅将有此地点出处的信息写在本段。</p><h3>所属公司的业务</h3><p>${esc(c.business)}</p><h3>所属公司经营情况（并非此办公室业绩）</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>所属公司可查数字（非地点口径）</h3>${metricsHtml}<p class="entity-disclosure">此地点未披露单独营收或利润。${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑，日本公司为日元，Eisenmann 为欧元。</p><h3>同一法人其他地点（分别查看）</h3><div class="entity-location-chips">${locations.filter(x=>x.id!==l.id).map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)} · ${esc(x.id)}</button>`).join('')||'暂无其他地点'}</div><h3>该地点出处</h3>${links(l.source_ids)}<h3>公司信息出处</h3>${links(unique([...c.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
+    $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 地点编号 ${esc(l.id)}</div><h2>${esc(l.city)} · ${esc(c.name)}</h2>${c.former_name?`<p>公司曾用名：${esc(c.former_name)}</p>`:''}${photo}<h3>此地点的业务与职责</h3><p>${esc(l.local_role)}</p><p><b>公开地址：</b>${esc(l.address||'未披露具体地址')}</p><p class="entity-disclosure">地点坐标是城市近似位置；仅将有此地点出处的信息写在本段。</p><h3>所属公司的机场业务</h3><p>${esc(c.airport_business)}</p><h3>所属公司经营情况（并非此办公室业绩）</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>所属公司可查数字（非地点口径）</h3>${metricsHtml}<p class="entity-disclosure">此地点未披露单独营收或利润。${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑，日本公司为日元。</p><h3>同一法人其他地点（分别查看）</h3><div class="entity-location-chips">${locations.filter(x=>x.id!==l.id).map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)} · ${esc(x.id)}</button>`).join('')||'暂无其他地点'}</div><h3>该地点出处</h3>${links(l.source_ids)}<h3>公司信息出处</h3>${links(unique([...c.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
     $('dialog-body').querySelectorAll('[data-location]').forEach(b=>b.addEventListener('click',()=>{const x=locations.find(a=>a.id===b.dataset.location);if(x)showCompany(x);}));
     companyMap.selected=l.id;renderCompanyMap();if(!$('detail-dialog').open)$('detail-dialog').showModal();
   }
@@ -387,7 +388,7 @@
     const partners=$('partner-grid');
     const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
     [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
-    $('company-summary').textContent=`${data.companies.length} 家公司档案、${data.company_locations.length} 处地点，分布在 ${unique(data.company_locations.map(l=>l.country_code)).length} 个国家`;
+    $('company-summary').textContent=`${data.companies.length} 家涉及机场业务的公司档案、${data.company_locations.length} 处地点，分布在 ${unique(data.company_locations.map(l=>l.country_code)).length} 个国家和地区`;
     options($('company-region'),unique(data.company_locations.map(l=>l.region)));
     $('company-region').addEventListener('change',e=>selectCompanyRegion(e.target.value));
     $('company-reset').addEventListener('click',()=>selectCompanyRegion('全部'));
@@ -402,6 +403,13 @@
     return Number.isFinite(last)&&now-last>=s.frequency_days*86400000;
   }
   function tracking() {
+    const awards=[...data.projects].filter(p=>p.award_status&&/^(2025|2026)/.test(p.award_date)).sort((a,b)=>b.award_date.localeCompare(a.award_date)||a.id.localeCompare(b.id));
+    $('awarded-project-count').textContent=`${awards.length} 条独立机场采购包 · ${unique(awards.map(p=>p.iata)).length} 座机场`;
+    $('awarded-project-list').replaceChildren(...awards.map(p=>{
+      const card=document.createElement('article');card.className='award-card';
+      card.innerHTML=`<div class="award-card-top"><span>${esc(p.country)} · ${esc(p.city)} · ${esc(p.iata)}</span><time>${esc(p.award_date)}</time></div><span class="award-status">${esc(p.award_status)}</span><h3>${esc(p.name)}</h3><p>${esc(p.scope)}</p><p class="award-boundary">项目阶段：${esc(p.stage)}。${esc(p.award_note)}</p>${p.money_display?`<div class="award-money">${money(p)}</div>`:''}${links(p.source_ids)}`;
+      const button=document.createElement('button');button.type='button';button.className='award-detail-button';button.textContent='打开项目独立资料卡';button.addEventListener('click',()=>showProject(p));card.append(button);return card;
+    }));
     const recentOutcomes=data.tender_outcomes.filter(x=>/^(2025|2026)/.test(x.event_date));
     $('track-outcome-count').textContent=recentOutcomes.length;
     $('track-airport-count').textContent=unique(recentOutcomes.map(x=>x.iata)).length;
@@ -410,7 +418,7 @@
 
     const timeline=$('corporate-timeline');
     const events=[...data.corporate_events].sort((a,b)=>a.event_date.localeCompare(b.event_date)||a.id.localeCompare(b.id));
-    $('corporate-summary').textContent=`${events.length} 个关键节点 · 从创立、机场业务并购到 2026 年最新并表披露；这不是所有法人变更的完整登记册。`;
+    $('corporate-summary').textContent=`${events.length} 个机场业务相关节点 · 从创立背景、机场公司收购到全资化和品牌更名；非机场产业未纳入。`;
     timeline.replaceChildren(...events.map(e=>{
       const card=document.createElement('article');card.className='timeline-event';
       const moneyBlock=e.money_display?`<div class="evidence-money"><strong>US$${compactMoney(e.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(e.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(e.amount_basis)}</small></div>`:'';

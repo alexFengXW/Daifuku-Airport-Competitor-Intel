@@ -15,6 +15,11 @@ FX = {'asof': '2026-12-04', 'eur_usd': 1.0801, 'eur_jpy': 173.95, 'eur_gbp': 0.8
       'source_url': 'https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1',
       'method': '仅用于网页统一展示的当日参考汇率；历史项目原始币种及金额保留在 SQLite，不表示当年交易汇率。'}
 
+# The canonical DB retains audit history; only airport-related entities and events
+# are part of this competitor-facing site and its downloadable snapshot.
+AIRPORT_COMPANIES = {f'C{n:02d}' for n in range(1, 10)} | {'C21'}
+AIRPORT_EVENTS = {'C01', 'C03', 'C04', 'C05', 'C06', 'C08', 'C09', 'C11', 'C13', 'C18', 'C19', 'C20'}
+
 def converted_project(amount):
     match = re.fullmatch(r'([$€£])([\d,]+(?:\.\d+)?)m(\+)?', amount)
     if not match:
@@ -58,6 +63,11 @@ def main():
               'companies', 'company_locations', 'company_metrics', 'corporate_events',
               'tender_outcomes')
     rows = {name: [dict(r) for r in db.execute(f'SELECT * FROM {name}' + (" WHERE active=1" if name=='sources' else '') + ' ORDER BY id')] for name in tables}
+    rows['companies'] = [r for r in rows['companies'] if r['id'] in AIRPORT_COMPANIES]
+    rows['company_locations'] = [r for r in rows['company_locations'] if r['company_id'] in AIRPORT_COMPANIES]
+    rows['company_metrics'] = [r for r in rows['company_metrics'] if r['company_id'] in AIRPORT_COMPANIES]
+    rows['corporate_events'] = [r for r in rows['corporate_events'] if r['id'] in AIRPORT_EVENTS]
+    rows['facts'] = [r for r in rows['facts'] if r['id'] not in {'F10','F13','F14','F15','F16','F17','F18'}]
     ids = {s['id'] for s in rows['sources']}
     for name in tables[1:]:
         for r in rows[name]:
@@ -68,6 +78,8 @@ def main():
     for r in rows['sources']:
         r['active'] = bool(r['active'])
     for r in rows['projects']:
+        if bool(r['award_date']) != bool(r['award_status']):
+            raise SystemExit(f'Incomplete award annotation in projects/{r["id"]}')
         r['money_display'] = converted_project(r['amount'])
     for r in rows['partners']:
         r['money_display'] = converted_project(r['amount'])
@@ -82,7 +94,7 @@ def main():
         for r in rows[name]:
             r['money_display'] = converted_evidence_amount(r['amount_m'],r['currency'])
     out = {'asof': datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat(),
-           'method': '公开项目与机场业务子公司样本，并非集团全部公司/全球客户；财务字段各自标明集团或公司口径。',
+           'method': '仅展示机场项目、机场业务公司及对机场业务有影响的收购；集团财务仅为对照口径。中标与交付分开标识。',
            'fx': FX, **rows}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('Exported', OUT, {k:len(v) for k,v in rows.items()})

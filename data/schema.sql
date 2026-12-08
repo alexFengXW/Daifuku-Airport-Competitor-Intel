@@ -38,7 +38,10 @@ CREATE TABLE IF NOT EXISTS projects (
   amount_basis TEXT NOT NULL DEFAULT '',
   caveat TEXT NOT NULL DEFAULT '',
   source_ids TEXT NOT NULL,
-  city TEXT NOT NULL DEFAULT ''
+  city TEXT NOT NULL DEFAULT '',
+  award_date TEXT NOT NULL DEFAULT '',
+  award_status TEXT NOT NULL DEFAULT '',
+  award_note TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS partners (
@@ -99,7 +102,8 @@ CREATE TABLE IF NOT EXISTS companies (
   image_url TEXT NOT NULL DEFAULT '',
   image_caption TEXT NOT NULL DEFAULT '',
   image_source_url TEXT NOT NULL DEFAULT '',
-  source_ids TEXT NOT NULL
+  source_ids TEXT NOT NULL,
+  airport_business TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS company_locations (

@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-08",
-  "method": "公开项目与机场业务子公司样本，并非集团全部公司/全球客户；财务字段各自标明集团或公司口径。",
+  "method": "仅展示机场项目、机场业务公司及对机场业务有影响的收购；集团财务仅为对照口径。中标与交付分开标识。",
   "fx": {
     "asof": "2026-12-04",
     "eur_usd": 1.0801,
@@ -1169,125 +1169,6 @@
       "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
     },
     {
-      "id": "S153",
-      "url": "https://www.eisenmann.com/en/newsblog/news/article/eisenmann-becomes-part-of-daifuku-co-ltd-japan",
-      "title": "收购Eisenmann GmbH完成及并入大福集团",
-      "publisher": "Eisenmann",
-      "kind": "官网公告",
-      "category": "并购及资本链",
-      "country_code": "DE",
-      "priority": 1,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:24:07+08:00",
-      "last_change": "2026-12-07T14:24:07+08:00",
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S154",
-      "url": "https://www.eisenmann.com/en/company/about-us",
-      "title": "Eisenmann业务范围与公司信息",
-      "publisher": "Eisenmann",
-      "kind": "官网",
-      "category": "集团公司",
-      "country_code": "DE",
-      "priority": 1,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:16:58+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S155",
-      "url": "https://www.gvw.com/en/news/press-releases/detail/gvw-graf-von-westphalen-beraet-daifuku-co-ltd-beim-erwerb-der-eisenmann-gmbh",
-      "title": "Eisenmann并购法律顾问披露的业务与子公司国家",
-      "publisher": "GvW",
-      "kind": "外部法律顾问公告",
-      "category": "并购及资本链",
-      "country_code": "DE",
-      "priority": 2,
-      "frequency_days": 180,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:16:58+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S156",
-      "url": "https://www.sza.de/en/pressreleases/sza-nimbus-sale-eisenmann-daifuku-japan",
-      "title": "Eisenmann 2024年收入及出售公告",
-      "publisher": "SZA",
-      "kind": "外部交易顾问公告",
-      "category": "子公司经营",
-      "country_code": "DE",
-      "priority": 2,
-      "frequency_days": 180,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:16:58+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S157",
-      "url": "https://www.eisenmann.com/en/newsblog/news/article/eisenmann-establishes-new-subsidiary-in-poland",
-      "title": "Eisenmann在波兰设立新子公司",
-      "publisher": "Eisenmann",
-      "kind": "官网新闻",
-      "category": "集团公司",
-      "country_code": "PL",
-      "priority": 2,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:16:58+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S158",
-      "url": "https://www.eisenmann.com/en/contact-eisenmann-inc",
-      "title": "Eisenmann Inc.美国业务与地址",
-      "publisher": "Eisenmann",
-      "kind": "官网当地公司页",
-      "category": "集团公司",
-      "country_code": "US",
-      "priority": 2,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:24:07+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S159",
-      "url": "https://www.eisenmann.com/en/contact-eisenmann-mexico",
-      "title": "Eisenmann墨西哥业务与地址",
-      "publisher": "Eisenmann",
-      "kind": "官网当地公司页",
-      "category": "集团公司",
-      "country_code": "MX",
-      "priority": 2,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:24:07+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
       "id": "S16",
       "url": "https://www.daifuku.com/ir/assets/25_full_e.pdf#page=52",
       "title": "Daifuku Report 2025 · Airport 战略",
@@ -1303,57 +1184,6 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
-    },
-    {
-      "id": "S160",
-      "url": "https://www.eisenmann.com/en/contact-eisenmann-italy",
-      "title": "Eisenmann Italy业务与地址",
-      "publisher": "Eisenmann",
-      "kind": "官网当地公司页",
-      "category": "集团公司",
-      "country_code": "IT",
-      "priority": 2,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:24:07+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S161",
-      "url": "https://www.eisenmann.com/en/contact-eisenmann-tr",
-      "title": "Eisenmann Türkiye业务与地址",
-      "publisher": "Eisenmann",
-      "kind": "官网当地公司页",
-      "category": "集团公司",
-      "country_code": "TR",
-      "priority": 2,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:24:07+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
-    },
-    {
-      "id": "S162",
-      "url": "https://www.eisenmann.com/en/contact_en/eisenmann-saudi-industrial-sa",
-      "title": "Eisenmann Saudi Industrial业务与地址",
-      "publisher": "Eisenmann",
-      "kind": "官网当地公司页",
-      "category": "集团公司",
-      "country_code": "SA",
-      "priority": 2,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07T14:24:07+08:00",
-      "last_change": null,
-      "note": "集团公司、最新并表数量、Eisenmann交易与各分部经营；后续持续核对。"
     },
     {
       "id": "S164",
@@ -1424,23 +1254,6 @@
       "note": "披露2011设立Daifuku Webb Holding、2015更名、2024再更名及北美子公司范围。"
     },
     {
-      "id": "S168",
-      "url": "https://www.daifuku.com/ir/assets/SR22e.pdf#page=157",
-      "title": "Contec 全资化及退市披露",
-      "publisher": "Daifuku IR",
-      "kind": "法定申报",
-      "category": "控股变化",
-      "country_code": "JP",
-      "priority": 1,
-      "frequency_days": 180,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "last_change": "2026-12-07",
-      "note": "核查2022年通过要约收购将Contec变成全资子公司，分清既有子公司股权整合与新设公司。"
-    },
-    {
       "id": "S169",
       "url": "https://www.daifuku.com/cn/company/news/2023/0929/",
       "title": "Iwasaki Seisakusho 吸收合并公告",
@@ -1473,23 +1286,6 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
-    },
-    {
-      "id": "S170",
-      "url": "https://www.daifuku.com/ir/assets/20260417_01e.pdf",
-      "title": "Eisenmann 收购董事会决议及交易说明",
-      "publisher": "Daifuku IR",
-      "kind": "公司官方资料",
-      "category": "收购与控股",
-      "country_code": "DE",
-      "priority": 1,
-      "frequency_days": 90,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "last_change": "2026-12-07",
-      "note": "2026-04-17董事会决议收购Eisenmann GmbH及Eisenmann Real Estate GmbH并成为子公司；核查交易目的、完成条件及约120亿日元预估收购成本。"
     },
     {
       "id": "S173",
@@ -1813,23 +1609,6 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
-    },
-    {
-      "id": "S190",
-      "url": "https://www.daifuku.com/company/news/2026/0529_01/",
-      "title": "Daifuku 2026-05增长投资计划与Eisenmann收购预估",
-      "publisher": "Daifuku",
-      "kind": "公司官方资料",
-      "category": "资本配置与收购",
-      "country_code": "JP",
-      "priority": 1,
-      "frequency_days": 180,
-      "active": true,
-      "access_status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "last_change": "2026-12-07",
-      "note": "公司新闻将Eisenmann预计收购成本列为约¥12bn；与4月收购决议中尚未确定最终价格的披露对照，金额只作预估。"
     },
     {
       "id": "S191",
@@ -2238,6 +2017,74 @@
       "last_checked": "2026-12-08",
       "last_change": "2026-12-08",
       "note": "2017 年集团公司公告称已获得并开始 BHS/PBB 运维。"
+    },
+    {
+      "id": "S213",
+      "url": "https://sam.gov/opp/9e5a703e48d54574ae8707785c5f83ce/view",
+      "title": "TSA 向 Daifuku 授予 DEN 安检周转箱单一来源采购的公示",
+      "publisher": "SAM.gov / U.S. Transportation Security Administration",
+      "kind": "政府采购平台",
+      "category": "机场新获标",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "公告编号 JA-2026-05-1424；说明采购单 70T05026P5903N023 于 2026-09-29 授予 Daifuku；动态页需另核附件。"
+    },
+    {
+      "id": "S214",
+      "url": "https://govtribe.com/award/federal-contract-award/purchase-order-70t05026p5903n023",
+      "title": "TSA 采购单 70T05026P5903N023 金额与 DEN 机场用途",
+      "publisher": "GovTribe / federal contract data",
+      "kind": "政府采购数据转录",
+      "category": "机场新获标",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "二次转录采购数据记载 US$81,623.23 与 DEN 安检周转箱用途；须与官方 FPDS/SAM 核对实际支付。"
+    },
+    {
+      "id": "S215",
+      "url": "https://www.scarabee.com/news/daifuku-co-ltd-acquires-full-ownership-of-scarabee-aviation-group/",
+      "title": "大福收购 Scarabee 剩余 15% 股份成为全资子公司",
+      "publisher": "Daifuku Airport Netherlands / Scarabee",
+      "kind": "机场公司公告",
+      "category": "机场业务控股变化",
+      "country_code": "NLD",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "2025-04 公告明确剩余 15% 股权收购，与 2026 年品牌更名不同时间节点。"
+    },
+    {
+      "id": "S216",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history",
+      "title": "英国公司 2025-12-03 从 Daifuku Logan 更名为 Daifuku Airport UK",
+      "publisher": "UK Companies House",
+      "kind": "工商登记",
+      "category": "机场法人更名",
+      "country_code": "GBR",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "工商档案列示更名证书日期 2025-12-03；法人主体连续，无证据显示新设公司。"
     },
     {
       "id": "S22",
@@ -3574,6 +3421,9 @@
         "S51"
       ],
       "city": "西雅图",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 190.0,
         "jpy_m": 30599.48,
@@ -3604,6 +3454,9 @@
         "S21"
       ],
       "city": "休斯敦",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 38.0,
         "jpy_m": 6119.9,
@@ -3634,6 +3487,9 @@
         "S22"
       ],
       "city": "迈阿密",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 103.0,
         "jpy_m": 16588.14,
@@ -3664,6 +3520,9 @@
         "S44"
       ],
       "city": "纽约",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 77.0,
         "jpy_m": 12400.84,
@@ -3695,6 +3554,9 @@
         "S14"
       ],
       "city": "丹佛",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3720,6 +3582,9 @@
         "S36"
       ],
       "city": "多伦多",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3745,6 +3610,9 @@
         "S24"
       ],
       "city": "墨尔本",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3771,6 +3639,9 @@
         "S56"
       ],
       "city": "黄金海岸",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 1.0,
         "jpy_m": 161.05,
@@ -3801,6 +3672,9 @@
         "S45"
       ],
       "city": "布里斯班",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3826,6 +3700,9 @@
         "S37"
       ],
       "city": "奥克兰",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3852,6 +3729,9 @@
         "S126"
       ],
       "city": "安克雷奇",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3878,6 +3758,9 @@
         "S128"
       ],
       "city": "萨凡纳",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 0.2095,
         "jpy_m": 33.74,
@@ -3908,6 +3791,9 @@
         "S191"
       ],
       "city": "维多利亚",
+      "award_date": "2026-05—09",
+      "award_status": "业主正式授标",
+      "award_note": "国家招标委员会汇总公布授标，单项签约与工期待核。",
       "money_display": null
     },
     {
@@ -3933,6 +3819,9 @@
         "S193"
       ],
       "city": "达拉斯",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3958,6 +3847,9 @@
         "S196"
       ],
       "city": "圣路易斯",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -3983,6 +3875,9 @@
         "S197"
       ],
       "city": "休斯顿",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4008,6 +3903,9 @@
         "S98"
       ],
       "city": "杰拉尔顿",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4033,6 +3931,9 @@
         "S195"
       ],
       "city": "阿姆斯特丹",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4058,6 +3959,9 @@
         "S192"
       ],
       "city": "旧金山",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4083,6 +3987,9 @@
         "S200"
       ],
       "city": "天津",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 3.3667,
         "jpy_m": 542.21,
@@ -4113,6 +4020,9 @@
         "S23"
       ],
       "city": "大阪 / 关西",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4139,6 +4049,9 @@
         "S202"
       ],
       "city": "迈诺特",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 2.0,
         "jpy_m": 322.1,
@@ -4169,6 +4082,9 @@
         "S203"
       ],
       "city": "里加",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 0.0499,
         "jpy_m": 8.03,
@@ -4199,6 +4115,9 @@
         "S204"
       ],
       "city": "波城",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 0.5396,
         "jpy_m": 86.91,
@@ -4229,6 +4148,9 @@
         "S205"
       ],
       "city": "波城",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 1.0978,
         "jpy_m": 176.8,
@@ -4259,6 +4181,9 @@
         "S206"
       ],
       "city": "里诺",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 8.2316,
         "jpy_m": 1325.7,
@@ -4290,6 +4215,9 @@
         "S212"
       ],
       "city": "彭萨科拉",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 0.5834,
         "jpy_m": 93.96,
@@ -4309,7 +4237,7 @@
       "longitude": -157.9224,
       "category": "BHS",
       "scope": "夏威夷州批准 Daifuku Services America 在机场设办公室、仓库与控制室，供机场 Inline BHS 运营维护。",
-      "stage": "已授标",
+      "stage": "阶段待核实",
       "stage_asof": "2025-07",
       "milestone": "2025-07-10 州交通厅正式会议批准驻场空间许可。",
       "metric": "Inline BHS 运维现场。",
@@ -4320,6 +4248,9 @@
         "S208"
       ],
       "city": "檀香山",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4334,7 +4265,7 @@
       "longitude": -155.0483,
       "category": "综合",
       "scope": "夏威夷州批准 Daifuku Services America 在机场使用航站楼空间，服务登机桥和行李处理系统维护。",
-      "stage": "已授标",
+      "stage": "阶段待核实",
       "stage_asof": "2025-07",
       "milestone": "2025-07-24 州交通厅会议批准可撤销设施许可。",
       "metric": "BHS 与 PBB 维护设施。",
@@ -4345,6 +4276,9 @@
         "S209"
       ],
       "city": "希洛",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4371,6 +4305,38 @@
         "S211"
       ],
       "city": "伦敦 / 盖特威克",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
+      "money_display": null
+    },
+    {
+      "id": "P119",
+      "name": "YYG · 扩建工程新 BHS",
+      "airport": "Charlottetown Alexander B. Campbell Airport",
+      "iata": "YYG",
+      "country_code": "CAN",
+      "country": "加拿大",
+      "region": "北美",
+      "latitude": 46.29,
+      "longitude": -63.1211,
+      "category": "BHS",
+      "scope": "大福公告获得扩建工程 BHS 包：EDS、输送带、行李配盘转盘和 Ignition SCADA；EllisDon 为工程总包。",
+      "stage": "实施中",
+      "stage_asof": "2026-12-08",
+      "milestone": "2025-07 大福公告获标；机场称 2026 年春新行李系统已安装。",
+      "metric": "扩建工程整体仍在推进。",
+      "amount": "",
+      "amount_basis": "",
+      "caveat": "机场独立确认装有新 BHS，但其进度页未指名 Daifuku；尚无大福单独合同金额或验收文件，机场扩建总投资不能算作大福订单。",
+      "source_ids": [
+        "S187",
+        "S188"
+      ],
+      "city": "夏洛特敦",
+      "award_date": "2025-07",
+      "award_status": "厂商公告获标",
+      "award_note": "机场方确认新系统已安装，但未指名供应方；大福单独合同待核。",
       "money_display": null
     },
     {
@@ -4396,7 +4362,44 @@
         "S54"
       ],
       "city": "札幌 / 千岁",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
+    },
+    {
+      "id": "P120",
+      "name": "DEN · TSA 安检通道周转箱采购",
+      "airport": "Denver International Airport",
+      "iata": "DEN",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 39.8561,
+      "longitude": -104.6737,
+      "category": "旅客安检",
+      "scope": "TSA 单一来源采购与 DEN 的 Daifuku 自动安检通道相容的 X 光安检周转箱，不是 Concourse A 的 BHS 工程包。",
+      "stage": "已授标",
+      "stage_asof": "2026-12-08",
+      "milestone": "2026-09-29 单一来源采购单授予大福；2026-10-05 公示采购理由。",
+      "metric": "采购单 70T05026P5903N023；付款与交货待核。",
+      "amount": "$0.08162323m",
+      "amount_basis": "第三方联邦采购数据所列采购单面值 US$81,623.23；非大福已确认收入。",
+      "caveat": "SAM.gov 官方公示确认获标和采购单号；具体金额来自采购数据转录。需核对官方合同数据和交付。",
+      "source_ids": [
+        "S213",
+        "S214"
+      ],
+      "city": "丹佛",
+      "award_date": "2026-09-29",
+      "award_status": "政府单一来源采购已授予",
+      "award_note": "TSA 公示采购单，安检周转箱是独立机场采购包。",
+      "money_display": {
+        "usd_m": 0.0816,
+        "jpy_m": 13.15,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     },
     {
       "id": "P13",
@@ -4422,6 +4425,9 @@
         "S57"
       ],
       "city": "东京",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4447,6 +4453,9 @@
         "S38"
       ],
       "city": "武汉",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4472,6 +4481,9 @@
         "S19"
       ],
       "city": "吉隆坡",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 50.0,
         "jpy_m": 8052.5,
@@ -4502,6 +4514,9 @@
         "S41"
       ],
       "city": "布里斯托尔",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4527,6 +4542,9 @@
         "S42"
       ],
       "city": "勒威克",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4552,6 +4570,9 @@
         "S40"
       ],
       "city": "巴黎",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4577,6 +4598,9 @@
         "S39"
       ],
       "city": "雅典",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 43.204,
         "jpy_m": 6958.0,
@@ -4608,6 +4632,9 @@
         "S74"
       ],
       "city": "阿姆斯特丹",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4633,6 +4660,9 @@
         "S14"
       ],
       "city": "慕尼黑",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4658,6 +4688,9 @@
         "S14"
       ],
       "city": "台北",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4683,6 +4716,9 @@
         "S58"
       ],
       "city": "纽瓦克",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 63.0,
         "jpy_m": 10146.14,
@@ -4713,6 +4749,9 @@
         "S59"
       ],
       "city": "达拉斯",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 19.0,
         "jpy_m": 3059.95,
@@ -4743,6 +4782,9 @@
         "S60"
       ],
       "city": "奥兰多",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 50.0,
         "jpy_m": 8052.5,
@@ -4773,6 +4815,9 @@
         "S61"
       ],
       "city": "克利夫兰",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4798,6 +4843,9 @@
         "S62"
       ],
       "city": "底特律",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 5.0,
         "jpy_m": 805.25,
@@ -4828,6 +4876,9 @@
         "S63"
       ],
       "city": "纽约",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 111.0,
         "jpy_m": 17876.54,
@@ -4858,6 +4909,9 @@
         "S64"
       ],
       "city": "马赛",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4883,6 +4937,9 @@
         "S65"
       ],
       "city": "布雷斯特",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4908,6 +4965,9 @@
         "S65"
       ],
       "city": "坎佩尔",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4933,6 +4993,9 @@
         "S40"
       ],
       "city": "巴黎",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4958,6 +5021,9 @@
         "S57"
       ],
       "city": "巴塞尔 / 米卢斯",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -4983,6 +5049,9 @@
         "S66"
       ],
       "city": "青岛",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5009,6 +5078,9 @@
         "S66"
       ],
       "city": "成都",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5034,6 +5106,9 @@
         "S66"
       ],
       "city": "广州",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5059,6 +5134,9 @@
         "S66"
       ],
       "city": "昆明",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5084,6 +5162,9 @@
         "S29"
       ],
       "city": "那霸",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5109,6 +5190,9 @@
         "S29"
       ],
       "city": "大阪",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5134,6 +5218,9 @@
         "S29"
       ],
       "city": "福冈",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5159,6 +5246,9 @@
         "S29"
       ],
       "city": "札幌 / 千岁",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5184,6 +5274,9 @@
         "S57"
       ],
       "city": "阿姆斯特丹",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5209,6 +5302,9 @@
         "S68"
       ],
       "city": "普罗瑟派恩",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5234,6 +5330,9 @@
         "S69"
       ],
       "city": "旧金山",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5259,6 +5358,9 @@
         "S70"
       ],
       "city": "波特兰",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5284,6 +5386,9 @@
         "S71"
       ],
       "city": "首尔 / 金浦",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5309,6 +5414,9 @@
         "S72"
       ],
       "city": "科隆 / 波恩",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5334,6 +5442,9 @@
         "S72"
       ],
       "city": "纽伦堡",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5359,6 +5470,9 @@
         "S72"
       ],
       "city": "法兰克福",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5384,6 +5498,9 @@
         "S73"
       ],
       "city": "布里斯托尔",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5409,6 +5526,9 @@
         "S75"
       ],
       "city": "伦敦 / 盖特威克",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5434,6 +5554,9 @@
         "S75"
       ],
       "city": "爱丁堡",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5459,6 +5582,9 @@
         "S76"
       ],
       "city": "大阪",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5485,6 +5611,9 @@
         "S81"
       ],
       "city": "坦帕",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 239.1523,
         "jpy_m": 38515.46,
@@ -5515,6 +5644,9 @@
         "S79"
       ],
       "city": "哥伦布",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5540,6 +5672,9 @@
         "S82"
       ],
       "city": "丹佛",
+      "award_date": "2026-03-03",
+      "award_status": "承包团队公告获标",
+      "award_note": "Daifuku 为 OEM/集成商，Gilmore 是总包；分包合同待核。",
       "money_display": null
     },
     {
@@ -5565,6 +5700,9 @@
         "S85"
       ],
       "city": "埃尔帕索",
+      "award_date": "2025-02-25",
+      "award_status": "业主正式授标",
+      "award_note": "市议会批准五年 CBIS/PBB 运维；尚不能等同五年实际收入。",
       "money_display": {
         "usd_m": 7.0072,
         "jpy_m": 1128.5,
@@ -5596,6 +5734,9 @@
         "S84"
       ],
       "city": "菲尼克斯",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 5.5,
         "jpy_m": 885.77,
@@ -5627,6 +5768,9 @@
         "S87"
       ],
       "city": "西雅图",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 3.4,
         "jpy_m": 547.57,
@@ -5657,6 +5801,9 @@
         "S88"
       ],
       "city": "华盛顿",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5683,6 +5830,9 @@
         "S90"
       ],
       "city": "底特律",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 9.5777,
         "jpy_m": 1542.49,
@@ -5713,6 +5863,9 @@
         "S91"
       ],
       "city": "香农",
+      "award_date": "2025-04-23",
+      "award_status": "业主正式授标并签约",
+      "award_note": "Shannon eTenders 载明签约；未取得竣工验收。",
       "money_display": {
         "usd_m": 0.5399,
         "jpy_m": 86.95,
@@ -5743,6 +5896,9 @@
         "S92"
       ],
       "city": "萨克拉门托",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5769,6 +5925,9 @@
         "S94"
       ],
       "city": "明尼阿波利斯 / 圣保罗",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5794,6 +5953,9 @@
         "S96"
       ],
       "city": "布里斯班",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5820,6 +5982,9 @@
         "S52"
       ],
       "city": "西雅图",
+      "award_date": "2025-07",
+      "award_status": "厂商公告获标",
+      "award_note": "大福称获 BOP3 BHS 包，业主仅公开总包；大福分包合同待核。",
       "money_display": null
     },
     {
@@ -5845,6 +6010,9 @@
         "S100"
       ],
       "city": "芝加哥",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5872,6 +6040,9 @@
         "S119"
       ],
       "city": "匹兹堡",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 104.7497,
         "jpy_m": 16869.93,
@@ -5902,6 +6073,9 @@
         "S105"
       ],
       "city": "罗利 / 达勒姆",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5927,6 +6101,9 @@
         "S106"
       ],
       "city": "密尔沃基",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5952,6 +6129,9 @@
         "S102"
       ],
       "city": "开普敦",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -5977,6 +6157,9 @@
         "S107"
       ],
       "city": "哈伊马角",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6002,6 +6185,9 @@
         "S112"
       ],
       "city": "伦敦 / 斯坦斯特德",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6027,6 +6213,9 @@
         "S113"
       ],
       "city": "都柏林",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6052,6 +6241,9 @@
         "S114"
       ],
       "city": "都柏林",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6077,6 +6269,9 @@
         "S115"
       ],
       "city": "巴尔的摩",
+      "award_date": "2025-07",
+      "award_status": "厂商公告获标",
+      "award_note": "大福称获 Concourse E BHS 包；总包金额不可归为大福。",
       "money_display": null
     },
     {
@@ -6102,6 +6297,9 @@
         "S116"
       ],
       "city": "伯明翰",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6128,6 +6326,9 @@
         "S118"
       ],
       "city": "洛杉矶",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6153,6 +6354,9 @@
         "S99"
       ],
       "city": "南特",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6178,6 +6382,9 @@
         "S99"
       ],
       "city": "蒙彼利埃",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6203,6 +6410,9 @@
         "S99"
       ],
       "city": "图卢兹",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6228,6 +6438,9 @@
         "S99"
       ],
       "city": "尼斯",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6253,6 +6466,9 @@
         "S99"
       ],
       "city": "波尔多",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6278,6 +6494,9 @@
         "S99"
       ],
       "city": "博韦",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6303,6 +6522,9 @@
         "S99"
       ],
       "city": "沙姆沙伊赫",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6329,6 +6551,9 @@
         "S129"
       ],
       "city": "内罗毕",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6355,6 +6580,9 @@
         "S99"
       ],
       "city": "亚的斯亚贝巴",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6381,6 +6609,9 @@
         "S99"
       ],
       "city": "华沙",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 8.1007,
         "jpy_m": 1304.62,
@@ -6412,6 +6643,9 @@
         "S99"
       ],
       "city": "克拉科夫",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 5.2007,
         "jpy_m": 837.57,
@@ -6442,6 +6676,9 @@
         "S99"
       ],
       "city": "沙勒罗瓦",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6467,6 +6704,9 @@
         "S99"
       ],
       "city": "日内瓦",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6494,6 +6734,9 @@
         "S99"
       ],
       "city": "卡萨布兰卡",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 13.6093,
         "jpy_m": 2191.77,
@@ -6524,6 +6767,9 @@
         "S99"
       ],
       "city": "伦敦 / 希思罗",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6549,6 +6795,9 @@
         "S99"
       ],
       "city": "亚特兰大",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6575,6 +6824,9 @@
         "S130"
       ],
       "city": "蒙特利尔",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6600,6 +6852,9 @@
         "S121"
       ],
       "city": "赫尔格达",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 4.5904,
         "jpy_m": 739.29,
@@ -6630,6 +6885,9 @@
         "S122"
       ],
       "city": "符拉迪沃斯托克",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6655,6 +6913,9 @@
         "S123"
       ],
       "city": "恩厄尔霍尔姆",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": null
     },
     {
@@ -6680,6 +6941,9 @@
         "S124"
       ],
       "city": "昆明",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
       "money_display": {
         "usd_m": 32.403,
         "jpy_m": 5218.5,
@@ -7280,17 +7544,6 @@
       ]
     },
     {
-      "id": "F10",
-      "group_key": "战略",
-      "label": "2027 集团营业利润率目标",
-      "value": "15.0%",
-      "context": "2026 年 2 月更新的集团目标；不是机场事业部目标。",
-      "asof": "2026-02",
-      "source_ids": [
-        "S55"
-      ]
-    },
-    {
       "id": "F11",
       "group_key": "资本链",
       "label": "机场业务并购路径",
@@ -7311,74 +7564,6 @@
       "source_ids": [
         "S12",
         "S13"
-      ]
-    },
-    {
-      "id": "F13",
-      "group_key": "group_network",
-      "label": "合并子公司总数",
-      "value": "71家",
-      "context": "大福FY2026前三季度报告口径，截至2026-09-30；FY2025年末旧口径为61家。",
-      "asof": "2026-09-30",
-      "source_ids": [
-        "S151"
-      ]
-    },
-    {
-      "id": "F14",
-      "group_key": "group_network",
-      "label": "FY2026前三季度新增并表公司",
-      "value": "9家",
-      "context": "三季报称新增九家公司，其中包括Eisenmann GmbH及另外八家公司；报告未逐一列出另外八家名称。",
-      "asof": "2026-09-30",
-      "source_ids": [
-        "S152"
-      ]
-    },
-    {
-      "id": "F15",
-      "group_key": "group_network",
-      "label": "集团经营国家与地区",
-      "value": "24个",
-      "context": "DAIFUKU PROFILE 2026口径，截至2025-12-31；并购后是否变化，尚无更新总数。",
-      "asof": "2025-12-31",
-      "source_ids": [
-        "S146"
-      ]
-    },
-    {
-      "id": "F16",
-      "group_key": "group_network",
-      "label": "日本销售与服务办公室",
-      "value": "约55处",
-      "context": "DAIFUKU PROFILE 2026口径，截至2025-12-31；不是全球办公室总数。",
-      "asof": "2025-12-31",
-      "source_ids": [
-        "S146"
-      ]
-    },
-    {
-      "id": "F17",
-      "group_key": "group_network",
-      "label": "日本境外合并子公司数",
-      "value": "55家",
-      "context": "DAIFUKU PROFILE 2026口径，截至2025-12-31；FY2026三季报未更新境外拆分。",
-      "asof": "2025-12-31",
-      "source_ids": [
-        "S146"
-      ]
-    },
-    {
-      "id": "F18",
-      "group_key": "acquisition",
-      "label": "Eisenmann收购完成",
-      "value": "2026-07-01",
-      "context": "Daifuku完成收购Eisenmann GmbH；三季报称其及关联实体进入合并范围。该并购强化汽车涂装和欧洲系统方案，不是机场BHS授标。",
-      "asof": "2026-07-01",
-      "source_ids": [
-        "S153",
-        "S154",
-        "S151"
       ]
     }
   ],
@@ -7682,7 +7867,8 @@
         "S132",
         "S133",
         "S146"
-      ]
+      ],
+      "airport_business": "北美机场 BHS 的设计、制造、系统集成与售后。"
     },
     {
       "id": "C02",
@@ -7698,7 +7884,8 @@
       "source_ids": [
         "S133",
         "S145"
-      ]
+      ],
+      "airport_business": "美国机场 BHS 与登机桥的运营维护。"
     },
     {
       "id": "C03",
@@ -7715,7 +7902,8 @@
         "S134",
         "S135",
         "S136"
-      ]
+      ],
+      "airport_business": "欧洲与非洲机场 BHS 工程、制造、安装与售后。"
     },
     {
       "id": "C04",
@@ -7732,7 +7920,8 @@
         "S137",
         "S138",
         "S147"
-      ]
+      ],
+      "airport_business": "机场行李软件、自助托运及智能安检。"
     },
     {
       "id": "C05",
@@ -7748,7 +7937,8 @@
       "source_ids": [
         "S139",
         "S146"
-      ]
+      ],
+      "airport_business": "大洋洲机场 BHS、自助托运工程与售后；公司也经营非机场业务，此处只追机场合同。"
     },
     {
       "id": "C06",
@@ -7765,7 +7955,8 @@
         "S139",
         "S140",
         "S148"
-      ]
+      ],
+      "airport_business": "马来西亚机场 BHS 的工程、制造与服务；具体机场设备产能待核。"
     },
     {
       "id": "C07",
@@ -7782,7 +7973,8 @@
         "S141",
         "S142",
         "S145"
-      ]
+      ],
+      "airport_business": "日本机场 BHS 的设计、制造、销售及维护。"
     },
     {
       "id": "C08",
@@ -7799,7 +7991,8 @@
         "S141",
         "S143",
         "S145"
-      ]
+      ],
+      "airport_business": "日本旅客自助托运与智能安检设备。"
     },
     {
       "id": "C09",
@@ -7815,184 +8008,8 @@
       "source_ids": [
         "S144",
         "S149"
-      ]
-    },
-    {
-      "id": "C10",
-      "name": "Daifuku North America, Inc.",
-      "former_name": "Daifuku North America Holding Company",
-      "parent_note": "大福北美区域控股公司，统筹旗下美国运营公司。",
-      "business": "区域控股与业务协调；下属公司覆盖机场、汽车、洁净室、仓储物流和服务。",
-      "operations": "Novi总部统筹美国经营公司；FY2026前三季度北美报告分部销售和利润有披露，但包含多家子公司与多条业务线。",
-      "disclosure_note": "分部经营数字不是本法人的独立报表，也不等于机场业务利润。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/north-america-holding/001.jpg",
-      "image_caption": "官方照片：Daifuku North America Novi总部外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/north-america-holding/",
-      "source_ids": [
-        "S150",
-        "S151",
-        "S146"
-      ]
-    },
-    {
-      "id": "C11",
-      "name": "Daifuku Automotive America Corporation",
-      "former_name": "Daifuku America Corporation",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "汽车生产线自动化系统的销售、工程、制造、安装和售后。",
-      "operations": "总部及主工厂在俄亥俄州Reynoldsburg；其他州设项目办公室与生产据点。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/g18/001.jpg",
-      "image_caption": "官方照片：Reynoldsburg汽车业务公司外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/g18/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C12",
-      "name": "Daifuku Cleanroom America Corporation",
-      "former_name": "Daifuku Cleanroom Automation America Corporation",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "洁净室自动搬运系统，服务半导体及高科技制造。",
-      "operations": "Chandler主办公室；Austin和Oregon设办公室/测试中心。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/americas/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C13",
-      "name": "Daifuku Intralogistics America Corporation",
-      "former_name": "Wynright Corporation",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "仓储自动化、机器人、AS/RS、订单履约、输送和分拣系统。",
-      "operations": "Hobart总部与工厂承担北美仓储自动化交付；另设创新中心、办公室和生产设施。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/daifuku-square/assets/images/article/001944/img003.jpg",
-      "image_caption": "官方照片：Hobart仓储自动化工厂扩建现场。",
-      "image_source_url": "https://www.daifuku.com/daifuku-square/article/001944/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C14",
-      "name": "Contec Americas Inc.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "工业计算机、控制板和工业网络产品。",
-      "operations": "佛罗里达州Melbourne据点服务北美电子与自动化客户。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.contec.com/cn/news/2021/2021030040-contec-americas-intel-catalyst/-/media/contec/news/2019/20190131/contec-americas-hq.jpg",
-      "image_caption": "官方照片：Contec Americas总部外观。",
-      "image_source_url": "https://www.contec.com/cn/news/2021/2021030040-contec-americas-intel-catalyst/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C15",
-      "name": "Daifuku Canada Inc.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "加拿大区域销售、工程及售后服务；具体承接业务按项目核实。",
-      "operations": "总部在安大略省Mississauga。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C16",
-      "name": "Daifuku Manufacturing Canada Corporation",
-      "former_name": "Jervis B. Webb Company of Canada, Ltd.",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "汽车生产线、金属加工与物料搬运设备的销售、工程、制造、安装和售后。",
-      "operations": "Hamilton生产和工程基地面向加拿大及北美客户；公开集团资料亦列机场行李系统能力。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/canada-intralogistics/dmca.jpg",
-      "image_caption": "官方照片：Hamilton公司/生产据点外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/canada-intralogistics/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C17",
-      "name": "Daifuku de México, S.A. de C.V.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "墨西哥区域客户与项目支持；单一业务分部公开资料不足。",
-      "operations": "法人登记地址位于Querétaro；项目范围和单独经营数据未公开。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C18",
-      "name": "Daifuku Europe GmbH",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "欧洲物料搬运和仓储自动化系统的销售、工程、安装与售后。",
-      "operations": "德国总部管理欧洲区域业务；公开资料列出丹麦、瑞典及英国分支。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/ogp/deg.jpg",
-      "image_caption": "官方业务图：欧洲仓储自动化系统，不是德国办公楼照片。",
-      "image_source_url": "https://www.daifuku.com/de/company/groupcompanies/europe-intralogistics/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C19",
-      "name": "Daifuku Automotive U.K. Ltd.",
-      "former_name": "Jervis B. Webb Company, Ltd.",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "英国汽车工厂输送与生产线自动化业务。",
-      "operations": "Milton Keynes办公室服务英国汽车制造客户；具体项目和收入未单独披露。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C20",
-      "name": "Daifuku Australia Pty Limited",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "澳大利亚地区集团公司；公司级细分业务和财务需以后续项目与法定资料核实。",
-      "operations": "官方集团名录列示地址在Sydney Airport附近的Mascot。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
+      ],
+      "airport_business": "中国机场信息系统的开发、销售、安装和售后。"
     },
     {
       "id": "C21",
@@ -8008,940 +8025,11 @@
       "source_ids": [
         "S150",
         "S146"
-      ]
-    },
-    {
-      "id": "C22",
-      "name": "Daifuku (China) Co., Ltd.",
-      "former_name": "大福（中国）有限公司",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "统筹大福在中国的集团公司及物流自动化业务。",
-      "operations": "上海总部承担中国区域管理与客户接口；制造、汽车、洁净室、电子业务由各运营公司分工。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/china-holding/001.jpg",
-      "image_caption": "官方照片：上海大福中国总部办公楼。",
-      "image_source_url": "https://www.daifuku.com/jp/company/groupcompanies/china-holding/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C23",
-      "name": "Daifuku (China) Automation Co., Ltd.",
-      "former_name": "大福（中国）自动化设备有限公司",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "汽车生产线及相关自动化系统的设计、制造、安装和服务。",
-      "operations": "常熟总部和工厂；公开名录还列出北京、长春、重庆、广州、天津、武汉等分支，以及其他中国地区办公室。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/china-automotive/001.jpg",
-      "image_caption": "官方照片：常熟总部与主工厂外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/china-automotive/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C24",
-      "name": "Daifuku (China) Manufacturing Co., Ltd.",
-      "former_name": "大福（中国）物流设备有限公司",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "物流搬运系统的生产、销售、安装与售后。",
-      "operations": "上海总部与工厂；在北京、重庆、广州、南京、深圳、武汉等城市设分支或办公室。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/china-intralogistics/001.jpg",
-      "image_caption": "官方照片：上海物流设备工厂外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/china-intralogistics/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C25",
-      "name": "Daifuku (Suzhou) Cleanroom Automation Co., Ltd.",
-      "former_name": "大福自動搬送設備（蘇州）有限公司",
-      "parent_note": "洁净室报告分部公司；FY2026前三季度披露订单、销售和分部利润。",
-      "business": "面向半导体客户提供洁净室搬运系统的销售、制造、安装与售后。",
-      "operations": "苏州总部和工厂是中国洁净室系统交付基地；2026三季报称订单与销售增长，主要受半导体项目推动。",
-      "disclosure_note": "三季报数据为公司报告分部口径，不可等同集团全部中国业务。",
-      "image_url": "https://www.daifuku.com/daifuku-square/assets/images/article/001100/001100.jpg",
-      "image_caption": "官方照片：扩建后的苏州半导体系统生产设施。",
-      "image_source_url": "https://www.daifuku.com/cn/daifuku-square/article/001100/",
-      "source_ids": [
-        "S150",
-        "S151",
-        "S146"
-      ]
-    },
-    {
-      "id": "C26",
-      "name": "Contec (Shanghai) Co., Ltd.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "工业电脑、测量控制与网络相关产品。",
-      "operations": "上海主办公室，并在北京设有其他办公室。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C27",
-      "name": "Daifuku India Private Limited",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "印度汽车生产线自动化业务的销售、工程和服务。",
-      "operations": "Gurugram总部；Bengaluru和Gujarat设其他办公室。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/india-automotive/001.jpg",
-      "image_caption": "官方照片：Gurugram印度公司办公室外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/india-automotive/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C28",
-      "name": "Daifuku Manufacturing India Private Ltd.",
-      "former_name": "ForgePro India Private Limited",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "汽车零部件锻造与加工。",
-      "operations": "Karnataka的Harohalli工厂生产汽车零部件；2024年由ForgePro更名。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/india-manufacturing/001.jpg",
-      "image_caption": "官方照片：Harohalli汽车零部件工厂。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/india-manufacturing/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C29",
-      "name": "Daifuku Intralogistics India Private Limited",
-      "former_name": "Vega Conveyors & Automation",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "仓储与工厂自动化系统，涵盖自动仓库、输送、分拣与高速搬运设备。",
-      "operations": "Hyderabad新工厂于2025年投入运营，兼具生产、研发和办公室功能；Mumbai设办公室。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/250422_01.jpg",
-      "image_caption": "官方照片：2025年投入运营的Hyderabad新工厂外观。",
-      "image_source_url": "https://www.daifuku.com/jp/company/news/2025/0422_01/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C30",
-      "name": "P.T. Daifuku Indonesia",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "印尼汽车生产线与物流搬运系统的销售、工程、安装和服务。",
-      "operations": "Jakarta主办公室；Bekasi/Deltamas办公室支援工业客户。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/ogp/ptdi.png",
-      "image_caption": "官方业务图：印尼公司展示的仓储和汽车系统，不是办公室外观。",
-      "image_source_url": "https://www.daifuku.com/kr/company/groupcompanies/indonesia/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C31",
-      "name": "Daifuku Korea Co., Ltd.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "韩国本地物料搬运系统的研发、生产、销售与售后。",
-      "operations": "仁川总部、研发中心及工厂；为韩国制造与物流客户交付系统。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/korea/001.jpg",
-      "image_caption": "官方照片：仁川韩国公司总部外观。",
-      "image_source_url": "https://www.daifuku.com/id/company/groupcompanies/korea/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C32",
-      "name": "Clean Factomation, Inc.",
-      "former_name": "",
-      "parent_note": "洁净室报告分部公司；FY2026前三季度披露订单、销售和分部利润。",
-      "business": "韩国半导体生产线洁净室搬运系统的销售、制造、安装和售后。",
-      "operations": "三季报显示AI相关半导体投资带动订单和利润增长；该分部数据仍不等于集团全部洁净室或机场业务。",
-      "disclosure_note": "三季报数据为报告分部口径，不是机场业务收入。",
-      "image_url": "https://www.daifuku.com/jp/daifuku-square/assets/images/article/000953/innovation09_img004.jpg",
-      "image_caption": "官方照片：韩国CFI生产园区。",
-      "image_source_url": "https://www.daifuku.com/jp/daifuku-square/article/000953/",
-      "source_ids": [
-        "S150",
-        "S151",
-        "S146"
-      ]
-    },
-    {
-      "id": "C33",
-      "name": "Hallim Machinery Co., Ltd.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "自动洗车设备的研发、生产、销售及服务。",
-      "operations": "韩国京畿道总部和工厂；公开名录列釜山、大邱、大田、光州、首尔办公室。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C34",
-      "name": "Daifuku (Malaysia) Sdn. Bhd.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "马来西亚仓储物流和汽车工厂物料搬运自动化。",
-      "operations": "Selangor/Shah Alam办公室提供销售、工程、安装与售后。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/malaysia/001.jpg",
-      "image_caption": "官方照片：Daifuku Malaysia总部外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/malaysia/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C35",
-      "name": "Daifuku Mechatronics (Singapore) Pte. Ltd.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "新加坡区域的物料搬运/机电系统业务。",
-      "operations": "官方名录地址位于Ang Mo Kio Techplace 1；独立财务和客户行业拆分未披露。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C36",
-      "name": "Singapore Contec Pte. Ltd.",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "工业电脑及控制设备业务。",
-      "operations": "官方名录地址位于Ang Mo Kio Techplace 1。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C37",
-      "name": "Taiwan Daifuku Co., Ltd.",
-      "former_name": "台灣大福高科技設備股份有限公司",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "台湾半导体、面板工厂和物流中心物料搬运系统的销售、工程、制造、安装和售后。",
-      "operations": "台南总部与工厂；新竹设分支，台中设工厂。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/taiwan/001.jpg",
-      "image_caption": "官方照片：台南台湾大福工厂外观。",
-      "image_source_url": "https://www.daifuku.com/jp/company/groupcompanies/taiwan/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C38",
-      "name": "Taiwan Contec Co., Ltd.",
-      "former_name": "台灣康泰克股份有限公司",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "工业电脑、接口板与工业电子产品。",
-      "operations": "总部位于新北市；财务与其他办公室未在集团简介中逐项披露。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C39",
-      "name": "Daifuku (Thailand) Limited",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "汽车工厂、仓库及配送中心自动化，涵盖AS/RS、输送、分拣与拣选系统。",
-      "operations": "春武里Pinthong总部和工厂；曼谷办公室及春武里生产据点。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/thailand/001.jpg",
-      "image_caption": "官方照片：泰国公司春武里生产据点外观。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/thailand/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C40",
-      "name": "Daifuku Intralogistics Vietnam Company Limited",
-      "former_name": "",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "越南仓库、工厂和配送中心自动化系统的销售、工程、安装与售后。",
-      "operations": "胡志明市总部；河内办公室覆盖越南北部客户。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.daifuku.com/company/assets/images/groupcompanies/vietnam-intralogistics/001.jpg",
-      "image_caption": "官方照片：胡志明市越南公司办公楼。",
-      "image_source_url": "https://www.daifuku.com/company/groupcompanies/vietnam-intralogistics/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C41",
-      "name": "Contec Co., Ltd.",
-      "former_name": "株式会社コンテック",
-      "parent_note": "日本母公司下的电子设备业务法人。",
-      "business": "生产和销售工业电脑、测量控制及网络产品，提供相关解决方案。",
-      "operations": "大阪总部；公司级收入并入集团分部披露。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C42",
-      "name": "Daifuku Plusmore Co., Ltd.",
-      "former_name": "株式会社ダイフクプラスモア",
-      "parent_note": "大福日本子公司；三季报称其经营洗车机及相关服务。",
-      "business": "提供洗车机销售、安装和相关服务，属于Auto Wash业务。",
-      "operations": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "disclosure_note": "https://www.daifuku-carwash.jp/media/company/showroom/images/showroom_main_fig01.jpg",
-      "image_url": "官方照片：大福Plusmore洗车机展示区，不是办公室外观。",
-      "image_caption": "https://www.daifuku-carwash.jp/company/showroom/",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C43",
-      "name": "Daifuku Business Service Corporation",
-      "former_name": "株式会社ダイフクビジネスサービス",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "房地产与财产保险相关业务。",
-      "operations": "大阪总部；属于集团支持型服务公司。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C44",
-      "name": "Daifuku Manufacturing Technology Co., Ltd.",
-      "former_name": "株式会社ダイフク・マニュファクチャリング・テクノロジー",
-      "parent_note": "集团官网或2026公司简介列名的集团公司；FY2026三季报披露集团合并子公司总数，但未逐家公司公开并表名单。",
-      "business": "物流系统制造、制造支持、安装和服务。",
-      "operations": "大阪府茨木市据点支援集团制造和工程交付。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C45",
-      "name": "MicroNet Co., Ltd.",
-      "former_name": "株式会社マイクロネット",
-      "parent_note": "Daifuku官方日本据点页明确列为Contec子公司；其是否计入最新71家合并子公司总数未逐项披露。",
-      "business": "工业系统平台和控制软件的开发与销售。",
-      "operations": "据点在茨城县神栖市；与机场BHS没有直接业务证据。",
-      "disclosure_note": "该公司在地图中作为公开披露的集团公司关系展示；不要据此推算71家名单全貌。",
-      "image_url": "",
-      "image_caption": "",
-      "image_source_url": "",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C46",
-      "name": "Eisenmann GmbH",
-      "former_name": "",
-      "parent_note": "2026年7月1日Daifuku完成收购，纳入合并范围；为集团Other报告分部的重要新成员。",
-      "business": "汽车涂装线、工业表面处理和物料流自动化工程；覆盖规划、设计、安装调试与售后。",
-      "operations": "交易顾问披露Eisenmann GmbH及其子公司2024年收入约EUR 87.7m。FY2026前三季度Daifuku的Other分部含Eisenmann，但分部含多家其他子公司。",
-      "disclosure_note": "2024收入为Eisenmann GmbH及其子公司口径；2026分部数字不是Eisenmann单体。机场相关产品案例不代表机场BHS主业。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，展示设备服务场景，非总部外观。",
-      "image_source_url": "https://www.eisenmann.com/en/",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "C47",
-      "name": "Eisenmann Real Estate GmbH",
-      "former_name": "",
-      "parent_note": "Daifuku FY2026三季报明确列为与Eisenmann GmbH一同纳入合并范围的德国公司。",
-      "business": "名称和并购公告显示为Eisenmann关联房地产公司；公开资料未披露独立经营活动。",
-      "operations": "所在地与Eisenmann GmbH同属Böblingen；独立财务和物业范围未公开。",
-      "disclosure_note": "并表状态有官方确认；业务性质根据公司名称与收购公告识别，具体资产范围待核。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，非房地产公司办公楼或物业实景。",
-      "image_source_url": "https://www.eisenmann.com/en/company/about-us/",
-      "source_ids": [
-        "S151",
-        "S152",
-        "S153",
-        "S154"
-      ]
-    },
-    {
-      "id": "C48",
-      "name": "Eisenmann Inc.",
-      "former_name": "",
-      "parent_note": "Eisenmann GmbH的美国集团公司；随2026年收购后进入大福集团范围。",
-      "business": "为美国客户提供工业涂装和物料流自动化的规划、项目管理、工程、备件与现场服务。",
-      "operations": "Greer团队是美国客户本地接口；未披露单独财务。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，不是Greer办公楼实景。",
-      "image_source_url": "https://www.eisenmann.com/en/contact-eisenmann-inc",
-      "source_ids": [
-        "S153",
-        "S154",
-        "S158"
-      ]
-    },
-    {
-      "id": "C49",
-      "name": "Eisenmann Surface Finishing Mexico S.A. de C.V.",
-      "former_name": "Eisenmann Mexico S.A. de C.V.",
-      "parent_note": "Eisenmann GmbH的墨西哥集团公司；随2026年收购后进入大福集团范围。",
-      "business": "新建和改造工业涂装系统的规划与项目管理；协同德国总部提供表面处理和物料流自动化方案。",
-      "operations": "Puebla地区设点，为墨西哥客户提供本地项目支持；未披露单独财务。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，不是Puebla办公点实景。",
-      "image_source_url": "https://www.eisenmann.com/en/contact-eisenmann-mexico",
-      "source_ids": [
-        "S153",
-        "S154",
-        "S159"
-      ]
-    },
-    {
-      "id": "C50",
-      "name": "Eisenmann Italy S.r.l.",
-      "former_name": "",
-      "parent_note": "Eisenmann GmbH的意大利集团公司；随2026年收购后进入大福集团范围。",
-      "business": "现场服务、维护、备件和小型改造；也管理涂装车间新建与现代化项目。",
-      "operations": "Saronno及Modena设点；官方页面称当地团队超过200人，独立营收未披露。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，不是意大利办公室实景。",
-      "image_source_url": "https://www.eisenmann.com/en/contact-eisenmann-italy",
-      "source_ids": [
-        "S153",
-        "S154",
-        "S160"
-      ]
-    },
-    {
-      "id": "C51",
-      "name": "Eisenmann Mühendislik Ticaret Limited Şirketi",
-      "former_name": "Eisenmann MTLS",
-      "parent_note": "Eisenmann GmbH的土耳其集团公司；随2026年收购后进入大福集团范围。",
-      "business": "为欧亚地区客户提供工业涂装和物料流自动化的销售、工程与服务。",
-      "operations": "伊斯坦布尔办公室是土耳其及欧亚客户的本地接口；未披露单独财务。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，不是伊斯坦布尔办公室实景。",
-      "image_source_url": "https://www.eisenmann.com/en/contact-eisenmann-tr",
-      "source_ids": [
-        "S153",
-        "S154",
-        "S161"
-      ]
-    },
-    {
-      "id": "C52",
-      "name": "Eisenmann Saudi Industrial",
-      "former_name": "",
-      "parent_note": "Eisenmann GmbH的沙特集团公司；随2026年收购后进入大福集团范围。",
-      "business": "在沙特及阿拉伯地区提供工业表面处理和物料流自动化方案的销售、服务及客户接口。",
-      "operations": "吉达办公室与德国总部协作；未披露单独财务。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，不是吉达办公室实景。",
-      "image_source_url": "https://www.eisenmann.com/en/contact_en/eisenmann-saudi-industrial-sa",
-      "source_ids": [
-        "S153",
-        "S154",
-        "S162"
-      ]
-    },
-    {
-      "id": "C53",
-      "name": "Eisenmann Poland Sp. z o.o.",
-      "former_name": "",
-      "parent_note": "Eisenmann GmbH于2026年6月设立的波兰子公司；后随母公司收购进入大福集团范围。",
-      "business": "为东欧客户提供涂装系统工程、项目管理、备件、服务和改造支持。",
-      "operations": "Rzeszów团队支持东欧项目并协助Böblingen总部处理工程和存量设备服务；未披露单独财务。",
-      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "image_url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
-      "image_caption": "Eisenmann官方服务照片，不是Rzeszów办公点实景。",
-      "image_source_url": "https://www.eisenmann.com/en/contact_en/eisenmann-poland-sp-z-o-o-pl",
-      "source_ids": [
-        "S153",
-        "S154",
-        "S157"
-      ]
+      ],
+      "airport_business": "澳大利亚机场系统相关维护服务；单独的机场业务收入未披露。"
     }
   ],
   "company_locations": [
-    {
-      "id": "GNL001",
-      "company_id": "C10",
-      "location_type": "总部",
-      "city": "Novi",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 42.48,
-      "longitude": -83.48,
-      "address": "30100 Cabot Drive, Novi, MI 48377",
-      "local_role": "北美控股公司总部；协调美国各运营公司。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL002",
-      "company_id": "C11",
-      "location_type": "总部",
-      "city": "Reynoldsburg",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 39.95,
-      "longitude": -82.81,
-      "address": "6700 Tussing Road, Reynoldsburg, OH 43068-5083",
-      "local_role": "汽车系统业务总部与主要工厂。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL003",
-      "company_id": "C11",
-      "location_type": "工厂",
-      "city": "South Point",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 38.42,
-      "longitude": -82.59,
-      "address": "South Point, Kentucky",
-      "local_role": "汽车锻造与生产设施；街道地址未在集团简介列出。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL004",
-      "company_id": "C12",
-      "location_type": "总部",
-      "city": "Chandler",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 33.31,
-      "longitude": -111.84,
-      "address": "7406 West Detroit Street, Chandler, AZ 85226",
-      "local_role": "洁净室自动化总部。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL005",
-      "company_id": "C12",
-      "location_type": "办公室",
-      "city": "Austin",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 30.27,
-      "longitude": -97.74,
-      "address": "Austin, Texas",
-      "local_role": "洁净室业务办公室；地址未单独披露。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL006",
-      "company_id": "C12",
-      "location_type": "办公室",
-      "city": "Oregon",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 44.05,
-      "longitude": -123.09,
-      "address": "Oregon Test Center & Office",
-      "local_role": "洁净室测试中心和办公室；地图使用Eugene近似坐标。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL007",
-      "company_id": "C13",
-      "location_type": "总部",
-      "city": "Hobart",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 41.53,
-      "longitude": -87.25,
-      "address": "6300 Northwind Parkway, Hobart, IN 46342",
-      "local_role": "仓储物流系统总部。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL008",
-      "company_id": "C13",
-      "location_type": "办公室",
-      "city": "Illinois",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 41.88,
-      "longitude": -87.63,
-      "address": "Illinois Innovation Center",
-      "local_role": "创新中心；城市坐标按Chicago近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL009",
-      "company_id": "C13",
-      "location_type": "办公室",
-      "city": "Florida",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 28.54,
-      "longitude": -81.38,
-      "address": "Florida office; street address not disclosed",
-      "local_role": "区域客户和服务办公室；城市坐标按Orlando近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL010",
-      "company_id": "C13",
-      "location_type": "办公室",
-      "city": "Kentucky",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 38.2,
-      "longitude": -85.68,
-      "address": "Kentucky office; street address not disclosed",
-      "local_role": "区域客户和服务办公室；城市坐标按Louisville近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL011",
-      "company_id": "C13",
-      "location_type": "办公室",
-      "city": "Michigan",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 42.73,
-      "longitude": -84.55,
-      "address": "Michigan office; street address not disclosed",
-      "local_role": "区域客户和服务办公室；城市坐标按Lansing近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL012",
-      "company_id": "C13",
-      "location_type": "办公室",
-      "city": "Utah",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 40.76,
-      "longitude": -111.89,
-      "address": "Utah office; street address not disclosed",
-      "local_role": "区域客户和服务办公室；城市坐标按Salt Lake City近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL013",
-      "company_id": "C13",
-      "location_type": "工厂",
-      "city": "Indiana",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 41.53,
-      "longitude": -87.25,
-      "address": "Indiana plant; street address not disclosed",
-      "local_role": "仓储系统生产设施；城市坐标按Hobart近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL014",
-      "company_id": "C13",
-      "location_type": "工厂",
-      "city": "Texas",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 32.78,
-      "longitude": -96.8,
-      "address": "Texas plant; street address not disclosed",
-      "local_role": "仓储系统生产设施；城市坐标按Dallas近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL015",
-      "company_id": "C14",
-      "location_type": "总部",
-      "city": "Melbourne, Florida",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 28.08,
-      "longitude": -80.61,
-      "address": "3991 Sarno Road, Melbourne, FL 32934",
-      "local_role": "工业电子产品北美总部。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL016",
-      "company_id": "C15",
-      "location_type": "总部",
-      "city": "Mississauga",
-      "country": "加拿大",
-      "country_code": "CAN",
-      "region": "北美",
-      "latitude": 43.59,
-      "longitude": -79.64,
-      "address": "216a Matheson Blvd. East, Mississauga, Ontario L4Z 1X1",
-      "local_role": "加拿大区域办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL017",
-      "company_id": "C16",
-      "location_type": "总部",
-      "city": "Hamilton",
-      "country": "加拿大",
-      "country_code": "CAN",
-      "region": "北美",
-      "latitude": 43.25,
-      "longitude": -79.87,
-      "address": "1647 Burlington Street East, Hamilton, Ontario L8H 7M5",
-      "local_role": "制造、金属加工和汽车/机场系统工程据点。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL018",
-      "company_id": "C17",
-      "location_type": "总部",
-      "city": "Querétaro",
-      "country": "墨西哥",
-      "country_code": "MEX",
-      "region": "北美",
-      "latitude": 20.59,
-      "longitude": -100.39,
-      "address": "Blvd. Bernardo Quintana No. 300, Torre 57, Querétaro",
-      "local_role": "墨西哥公司登记地址；当地业务分工待补证。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL019",
-      "company_id": "C18",
-      "location_type": "总部",
-      "city": "Mönchengladbach",
-      "country": "德国",
-      "country_code": "DEU",
-      "region": "欧洲",
-      "latitude": 51.2,
-      "longitude": 6.44,
-      "address": "Lürriper Straße 52, D-41065 Mönchengladbach",
-      "local_role": "欧洲物流系统总部。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL020",
-      "company_id": "C18",
-      "location_type": "分支办公室",
-      "city": "Copenhagen",
-      "country": "丹麦",
-      "country_code": "DNK",
-      "region": "欧洲",
-      "latitude": 55.68,
-      "longitude": 12.57,
-      "address": "Daifuku Europe Denmark branch; street address not disclosed",
-      "local_role": "北欧销售与服务分支。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL021",
-      "company_id": "C18",
-      "location_type": "分支办公室",
-      "city": "Jönköping",
-      "country": "瑞典",
-      "country_code": "SWE",
-      "region": "欧洲",
-      "latitude": 57.78,
-      "longitude": 14.16,
-      "address": "Daifuku Europe Sweden branch; street address not disclosed",
-      "local_role": "北欧销售与服务分支。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL022",
-      "company_id": "C18",
-      "location_type": "分支办公室",
-      "city": "Milton Keynes",
-      "country": "英国",
-      "country_code": "GBR",
-      "region": "欧洲",
-      "latitude": 52.04,
-      "longitude": -0.76,
-      "address": "Daifuku Europe UK branch; street address not disclosed",
-      "local_role": "欧洲区域销售与工程分支；另有英国汽车和机场公司。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL023",
-      "company_id": "C19",
-      "location_type": "总部",
-      "city": "Milton Keynes",
-      "country": "英国",
-      "country_code": "GBR",
-      "region": "欧洲",
-      "latitude": 52.04,
-      "longitude": -0.76,
-      "address": "Unit 5, Dunfermline Court, Kingston, Milton Keynes MK10 0BY",
-      "local_role": "英国汽车业务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL024",
-      "company_id": "C20",
-      "location_type": "总部",
-      "city": "Mascot / Sydney",
-      "country": "澳大利亚",
-      "country_code": "AUS",
-      "region": "大洋洲",
-      "latitude": -33.93,
-      "longitude": 151.19,
-      "address": "Suite 4, Level 1, Building B, 8 Bourke Street, Mascot NSW 2020",
-      "local_role": "澳大利亚集团公司总部地址。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
     {
       "id": "GNL025",
       "company_id": "C21",
@@ -8957,1384 +8045,6 @@
       "source_ids": [
         "S150",
         "S146"
-      ]
-    },
-    {
-      "id": "GNL026",
-      "company_id": "C22",
-      "location_type": "总部",
-      "city": "Shanghai",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.23,
-      "longitude": 121.46,
-      "address": "Room 901, Shanghai International Trade Center, 2201 Yan An West Road, Shanghai 200336",
-      "local_role": "中国区域管理及集团公司协调。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL027",
-      "company_id": "C23",
-      "location_type": "总部",
-      "city": "Changshu",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.65,
-      "longitude": 120.75,
-      "address": "15 Mocheng Avenue, Changshu, Jiangsu 215556",
-      "local_role": "汽车自动化总部与工厂。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL028",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Beijing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 39.9,
-      "longitude": 116.4,
-      "address": "Beijing office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL029",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Changchun",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 43.82,
-      "longitude": 125.32,
-      "address": "Changchun office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL030",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Chongqing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 29.56,
-      "longitude": 106.55,
-      "address": "Chongqing office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL031",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Guangzhou",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 23.13,
-      "longitude": 113.26,
-      "address": "Guangzhou office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL032",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Tianjin",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 39.12,
-      "longitude": 117.2,
-      "address": "Tianjin office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL033",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Wuhan",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 30.59,
-      "longitude": 114.3,
-      "address": "Wuhan office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL034",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Nansha",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 22.8,
-      "longitude": 113.52,
-      "address": "Nansha office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL035",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "TEDA",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 39.0,
-      "longitude": 117.7,
-      "address": "TEDA office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL036",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Yanjing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 40.0,
-      "longitude": 116.4,
-      "address": "Yanjing office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL037",
-      "company_id": "C23",
-      "location_type": "分支办公室",
-      "city": "Zhengzhou",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 34.75,
-      "longitude": 113.62,
-      "address": "Zhengzhou office; street address not disclosed",
-      "local_role": "汽车自动化区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL038",
-      "company_id": "C24",
-      "location_type": "总部",
-      "city": "Shanghai",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.23,
-      "longitude": 121.46,
-      "address": "388 Tangming Road, Shihudang Town, Songjiang District, Shanghai 201617",
-      "local_role": "物流设备总部与工厂。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL039",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Beijing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 39.9,
-      "longitude": 116.4,
-      "address": "Beijing office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL040",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Chongqing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 29.56,
-      "longitude": 106.55,
-      "address": "Chongqing office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL041",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Guangzhou",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 23.13,
-      "longitude": 113.26,
-      "address": "Guangzhou office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL042",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Nanjing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 32.06,
-      "longitude": 118.8,
-      "address": "Nanjing office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL043",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Shenzhen",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 22.54,
-      "longitude": 114.06,
-      "address": "Shenzhen office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL044",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Wuhan",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 30.59,
-      "longitude": 114.3,
-      "address": "Wuhan office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL045",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Chengdu",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 30.57,
-      "longitude": 104.06,
-      "address": "Chengdu office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL046",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Hongqiao",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.2,
-      "longitude": 121.33,
-      "address": "Hongqiao office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL047",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Ningbo",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 29.87,
-      "longitude": 121.55,
-      "address": "Ningbo office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL048",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Suzhou",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.3,
-      "longitude": 120.6,
-      "address": "Suzhou office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL049",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Tianjin",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 39.12,
-      "longitude": 117.2,
-      "address": "Tianjin office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL050",
-      "company_id": "C24",
-      "location_type": "分支办公室",
-      "city": "Xi'an",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 34.34,
-      "longitude": 108.94,
-      "address": "Xi'an office; street address not disclosed",
-      "local_role": "物流设备区域销售、工程或客户服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL051",
-      "company_id": "C25",
-      "location_type": "总部",
-      "city": "Suzhou",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.3,
-      "longitude": 120.62,
-      "address": "2 Yongchang Road, Caohu subdistrict, Xiangcheng District, Suzhou, Jiangsu 215143",
-      "local_role": "洁净室自动化总部与工厂。",
-      "source_ids": [
-        "S150",
-        "S151",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL052",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Beijing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 39.9,
-      "longitude": 116.4,
-      "address": "Beijing office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL053",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Chengdu",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 30.57,
-      "longitude": 104.06,
-      "address": "Chengdu office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL054",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Hangzhou",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 30.27,
-      "longitude": 120.15,
-      "address": "Hangzhou office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL055",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Qingdao",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 36.07,
-      "longitude": 120.38,
-      "address": "Qingdao office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL056",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Shanghai",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.23,
-      "longitude": 121.46,
-      "address": "Shanghai office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL057",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Shenzhen",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 22.54,
-      "longitude": 114.06,
-      "address": "Shenzhen office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL058",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Wuhan",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 30.59,
-      "longitude": 114.3,
-      "address": "Wuhan office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL059",
-      "company_id": "C25",
-      "location_type": "分支办公室",
-      "city": "Xi'an",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 34.34,
-      "longitude": 108.94,
-      "address": "Xi'an office; street address not disclosed",
-      "local_role": "洁净室系统销售、工程和客户支持。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL060",
-      "company_id": "C26",
-      "location_type": "总部",
-      "city": "Shanghai",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 31.18,
-      "longitude": 121.43,
-      "address": "Room 1002, Qilai Building, 889 Yishan Road, Shanghai 200233",
-      "local_role": "工业电子主办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL061",
-      "company_id": "C26",
-      "location_type": "分支办公室",
-      "city": "Beijing",
-      "country": "中国",
-      "country_code": "CHN",
-      "region": "东亚",
-      "latitude": 39.9,
-      "longitude": 116.4,
-      "address": "Beijing office; street address not disclosed",
-      "local_role": "工业电子区域办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL062",
-      "company_id": "C27",
-      "location_type": "总部",
-      "city": "Gurugram",
-      "country": "印度",
-      "country_code": "IND",
-      "region": "南亚",
-      "latitude": 28.46,
-      "longitude": 77.03,
-      "address": "SLV House, 2nd floor, Plot No. 14, Sector 44, Gurugram, Haryana 122002",
-      "local_role": "印度汽车自动化业务总部。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL063",
-      "company_id": "C27",
-      "location_type": "办公室",
-      "city": "Bengaluru",
-      "country": "印度",
-      "country_code": "IND",
-      "region": "南亚",
-      "latitude": 12.97,
-      "longitude": 77.59,
-      "address": "Bengaluru office; street address not disclosed",
-      "local_role": "南部区域办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL064",
-      "company_id": "C27",
-      "location_type": "办公室",
-      "city": "Gujarat",
-      "country": "印度",
-      "country_code": "IND",
-      "region": "南亚",
-      "latitude": 23.02,
-      "longitude": 72.57,
-      "address": "Gujarat office; city/address not disclosed",
-      "local_role": "区域办公室，地图坐标用Ahmedabad近似。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL065",
-      "company_id": "C28",
-      "location_type": "工厂",
-      "city": "Harohalli",
-      "country": "印度",
-      "country_code": "IND",
-      "region": "南亚",
-      "latitude": 12.66,
-      "longitude": 77.48,
-      "address": "No. 2, 3 & 4 (Part), Harohalli Industrial Area, Karnataka 562112",
-      "local_role": "汽车零部件锻造与制造。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL066",
-      "company_id": "C29",
-      "location_type": "总部",
-      "city": "Hyderabad",
-      "country": "印度",
-      "country_code": "IND",
-      "region": "南亚",
-      "latitude": 17.38,
-      "longitude": 78.48,
-      "address": "Survey No. 190 & 195, Plot No. 6/A, Chandanvelly, Shabad, Hyderabad, Telangana 501503",
-      "local_role": "仓储自动化系统总部、工厂与研发设施。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL067",
-      "company_id": "C29",
-      "location_type": "办公室",
-      "city": "Mumbai",
-      "country": "印度",
-      "country_code": "IND",
-      "region": "南亚",
-      "latitude": 19.08,
-      "longitude": 72.88,
-      "address": "Mumbai office; street address not disclosed",
-      "local_role": "西印度区域办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL068",
-      "company_id": "C30",
-      "location_type": "总部",
-      "city": "Jakarta",
-      "country": "印度尼西亚",
-      "country_code": "IDN",
-      "region": "东南亚",
-      "latitude": -6.21,
-      "longitude": 106.85,
-      "address": "Menara Bidakara 1, South Jakarta 12870",
-      "local_role": "印尼区域销售、工程与客户服务。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL069",
-      "company_id": "C30",
-      "location_type": "办公室",
-      "city": "Bekasi / Deltamas",
-      "country": "印度尼西亚",
-      "country_code": "IDN",
-      "region": "东南亚",
-      "latitude": -6.31,
-      "longitude": 107.17,
-      "address": "Deltamas office; street address not disclosed",
-      "local_role": "工业园区客户和项目服务据点。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL070",
-      "company_id": "C31",
-      "location_type": "总部",
-      "city": "Incheon",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 37.46,
-      "longitude": 126.71,
-      "address": "8 Harmony-ro, Yeonsu-gu, Incheon 22014",
-      "local_role": "韩国总部和研发中心。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL071",
-      "company_id": "C31",
-      "location_type": "工厂",
-      "city": "Incheon",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 37.41,
-      "longitude": 126.7,
-      "address": "Incheon plant",
-      "local_role": "韩国本地生产据点；街道地址未在Profile列出。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL072",
-      "company_id": "C32",
-      "location_type": "总部",
-      "city": "Hwaseong",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 37.2,
-      "longitude": 127.03,
-      "address": "14 Dongtanjiseong-ro, Hwaseong-si, Gyeonggi-do 18453",
-      "local_role": "半导体洁净室系统总部。",
-      "source_ids": [
-        "S150",
-        "S151",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL073",
-      "company_id": "C32",
-      "location_type": "工厂",
-      "city": "Asan",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 36.79,
-      "longitude": 127.0,
-      "address": "Asan plant, Chungcheongnam-do",
-      "local_role": "洁净室设备生产；官方资料称扩产提升产能。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL074",
-      "company_id": "C33",
-      "location_type": "总部",
-      "city": "Hwaseong",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 37.2,
-      "longitude": 127.03,
-      "address": "32 Cheongwonsandan 2-gil, Mado-myeon, Hwaseong-si, Gyeonggi-do 18541",
-      "local_role": "自动洗车设备总部和工厂。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL075",
-      "company_id": "C33",
-      "location_type": "分支办公室",
-      "city": "Busan",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 35.18,
-      "longitude": 129.08,
-      "address": "Busan office; street address not disclosed",
-      "local_role": "自动洗车设备销售与服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL076",
-      "company_id": "C33",
-      "location_type": "分支办公室",
-      "city": "Daegu",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 35.87,
-      "longitude": 128.6,
-      "address": "Daegu office; street address not disclosed",
-      "local_role": "自动洗车设备销售与服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL077",
-      "company_id": "C33",
-      "location_type": "分支办公室",
-      "city": "Daejeon",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 36.35,
-      "longitude": 127.38,
-      "address": "Daejeon office; street address not disclosed",
-      "local_role": "自动洗车设备销售与服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL078",
-      "company_id": "C33",
-      "location_type": "分支办公室",
-      "city": "Gwangju",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 35.16,
-      "longitude": 126.85,
-      "address": "Gwangju office; street address not disclosed",
-      "local_role": "自动洗车设备销售与服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL079",
-      "company_id": "C33",
-      "location_type": "分支办公室",
-      "city": "Seoul",
-      "country": "韩国",
-      "country_code": "KOR",
-      "region": "东亚",
-      "latitude": 37.57,
-      "longitude": 126.98,
-      "address": "Seoul office; street address not disclosed",
-      "local_role": "自动洗车设备销售与服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL080",
-      "company_id": "C34",
-      "location_type": "总部",
-      "city": "Shah Alam",
-      "country": "马来西亚",
-      "country_code": "MYS",
-      "region": "东南亚",
-      "latitude": 3.07,
-      "longitude": 101.52,
-      "address": "Unit 9-1, Level 9, Tower 2B, UOA Business Park, Shah Alam 40150",
-      "local_role": "仓储物流与汽车系统区域办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL081",
-      "company_id": "C35",
-      "location_type": "总部",
-      "city": "Singapore",
-      "country": "新加坡",
-      "country_code": "SGP",
-      "region": "东南亚",
-      "latitude": 1.35,
-      "longitude": 103.82,
-      "address": "Block 4010, Ang Mo Kio Avenue 10, Techplace 1, #07-01",
-      "local_role": "机电系统办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL082",
-      "company_id": "C36",
-      "location_type": "总部",
-      "city": "Singapore",
-      "country": "新加坡",
-      "country_code": "SGP",
-      "region": "东南亚",
-      "latitude": 1.35,
-      "longitude": 103.82,
-      "address": "Block 4010, Ang Mo Kio Avenue 10, Techplace 1, #07-01",
-      "local_role": "工业电子产品办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL083",
-      "company_id": "C37",
-      "location_type": "总部",
-      "city": "Tainan",
-      "country": "中国台湾",
-      "country_code": "TWN",
-      "region": "东亚",
-      "latitude": 22.99,
-      "longitude": 120.2,
-      "address": "No. 7, Daye 1st Road, Southern Taiwan Science Park, Tainan 74146",
-      "local_role": "台湾总部与主工厂。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL084",
-      "company_id": "C37",
-      "location_type": "分支办公室",
-      "city": "Hsinchu",
-      "country": "中国台湾",
-      "country_code": "TWN",
-      "region": "东亚",
-      "latitude": 24.81,
-      "longitude": 120.97,
-      "address": "Hsinchu branch; street address not disclosed",
-      "local_role": "半导体客户销售和工程服务。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL085",
-      "company_id": "C37",
-      "location_type": "工厂",
-      "city": "Taichung",
-      "country": "中国台湾",
-      "country_code": "TWN",
-      "region": "东亚",
-      "latitude": 24.15,
-      "longitude": 120.68,
-      "address": "Taichung plant; street address not disclosed",
-      "local_role": "台湾生产据点。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL086",
-      "company_id": "C38",
-      "location_type": "总部",
-      "city": "New Taipei",
-      "country": "中国台湾",
-      "country_code": "TWN",
-      "region": "东亚",
-      "latitude": 25.01,
-      "longitude": 121.46,
-      "address": "9FL, No. 738, Zhongzheng Road, Zhonghe District, New Taipei 23511",
-      "local_role": "工业电子产品总部。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL087",
-      "company_id": "C39",
-      "location_type": "总部",
-      "city": "Chonburi",
-      "country": "泰国",
-      "country_code": "THA",
-      "region": "东南亚",
-      "latitude": 13.36,
-      "longitude": 100.98,
-      "address": "150/46 Moo 9, Pinthong Industrial Estate, Nongkham, Sriracha, Chonburi 20230",
-      "local_role": "泰国总部与Pinthong工厂。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL088",
-      "company_id": "C39",
-      "location_type": "办公室",
-      "city": "Bangkok",
-      "country": "泰国",
-      "country_code": "THA",
-      "region": "东南亚",
-      "latitude": 13.75,
-      "longitude": 100.5,
-      "address": "Bangkok office; street address not disclosed",
-      "local_role": "首都圈区域客户与服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL089",
-      "company_id": "C39",
-      "location_type": "工厂",
-      "city": "Chonburi",
-      "country": "泰国",
-      "country_code": "THA",
-      "region": "东南亚",
-      "latitude": 13.36,
-      "longitude": 100.98,
-      "address": "Chonburi plant; street address not disclosed",
-      "local_role": "物料搬运设备生产据点。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL090",
-      "company_id": "C40",
-      "location_type": "总部",
-      "city": "Ho Chi Minh City",
-      "country": "越南",
-      "country_code": "VNM",
-      "region": "东南亚",
-      "latitude": 10.78,
-      "longitude": 106.69,
-      "address": "Unit 703, 7th floor, Zen Plaza, 54-56 Nguyen Trai Street, Ho Chi Minh City",
-      "local_role": "越南南部销售、工程与售后总部。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL091",
-      "company_id": "C40",
-      "location_type": "分支办公室",
-      "city": "Hanoi",
-      "country": "越南",
-      "country_code": "VNM",
-      "region": "东南亚",
-      "latitude": 21.03,
-      "longitude": 105.84,
-      "address": "7th floor, Unit 702, CMC Tower, 11 Duy Tan, Hanoi",
-      "local_role": "越南北部销售与服务办公室。",
-      "source_ids": [
-        "S150",
-        "S146"
-      ]
-    },
-    {
-      "id": "GNL092",
-      "company_id": "C41",
-      "location_type": "总部",
-      "city": "Osaka",
-      "country": "日本",
-      "country_code": "JPN",
-      "region": "日本",
-      "latitude": 34.71,
-      "longitude": 135.49,
-      "address": "3-9-31 Himesato, Nishiyodogawa-ku, Osaka 555-0025",
-      "local_role": "工业计算机与控制产品总部。",
-      "source_ids": [
-        "S141",
-        "S150"
-      ]
-    },
-    {
-      "id": "GNL093",
-      "company_id": "C42",
-      "location_type": "总部",
-      "city": "Kawasaki",
-      "country": "日本",
-      "country_code": "JPN",
-      "region": "日本",
-      "latitude": 35.53,
-      "longitude": 139.7,
-      "address": "Solid Square East Tower 3F, 580 Horikawa-cho, Saiwai-ku, Kawasaki 212-0013",
-      "local_role": "洗车机销售与相关服务总部。",
-      "source_ids": [
-        "S141",
-        "S150"
-      ]
-    },
-    {
-      "id": "GNL094",
-      "company_id": "C43",
-      "location_type": "总部",
-      "city": "Osaka",
-      "country": "日本",
-      "country_code": "JPN",
-      "region": "日本",
-      "latitude": 34.71,
-      "longitude": 135.46,
-      "address": "3-2-11 Mitejima, Nishiyodogawa-ku, Osaka 555-0012",
-      "local_role": "房地产及保险相关集团支持服务。",
-      "source_ids": [
-        "S141",
-        "S150"
-      ]
-    },
-    {
-      "id": "GNL095",
-      "company_id": "C44",
-      "location_type": "总部",
-      "city": "Ibaraki, Osaka",
-      "country": "日本",
-      "country_code": "JPN",
-      "region": "日本",
-      "latitude": 34.82,
-      "longitude": 135.57,
-      "address": "5-3-50 Ayukawa, Ibaraki, Osaka 567-0831",
-      "local_role": "物流设备制造、制造支持、安装及服务。",
-      "source_ids": [
-        "S141",
-        "S150"
-      ]
-    },
-    {
-      "id": "GNL096",
-      "company_id": "C45",
-      "location_type": "总部",
-      "city": "Kamisu",
-      "country": "日本",
-      "country_code": "JPN",
-      "region": "日本",
-      "latitude": 35.89,
-      "longitude": 140.66,
-      "address": "3-8-11 Horiwari, Kamisu, Ibaraki 314-0135",
-      "local_role": "工业系统平台与控制软件。",
-      "source_ids": [
-        "S150"
-      ]
-    },
-    {
-      "id": "GNL097",
-      "company_id": "C46",
-      "location_type": "总部",
-      "city": "Böblingen",
-      "country": "德国",
-      "country_code": "DEU",
-      "region": "欧洲",
-      "latitude": 48.68,
-      "longitude": 9.01,
-      "address": "Tübinger Straße 81, 71032 Böblingen",
-      "local_role": "Eisenmann公司总部；汽车涂装和工业工程系统。",
-      "source_ids": [
-        "S153",
-        "S154"
-      ]
-    },
-    {
-      "id": "GNL098",
-      "company_id": "C46",
-      "location_type": "办公室",
-      "city": "Rzeszów",
-      "country": "波兰",
-      "country_code": "POL",
-      "region": "欧洲",
-      "latitude": 50.04,
-      "longitude": 22.0,
-      "address": "Eisenmann新设波兰子公司据点；街道地址与法人名称待确认",
-      "local_role": "2026年6月1日新设子公司；具体法人登记和经营范围待核。",
-      "source_ids": [
-        "S157"
-      ]
-    },
-    {
-      "id": "GNL099",
-      "company_id": "C47",
-      "location_type": "总部",
-      "city": "Böblingen",
-      "country": "德国",
-      "country_code": "DEU",
-      "region": "欧洲",
-      "latitude": 48.68,
-      "longitude": 9.01,
-      "address": "Eisenmann关联房地产公司；公开名录未单列街道地址",
-      "local_role": "集团并表实体；具体物业和资产范围待查。",
-      "source_ids": [
-        "S151",
-        "S152",
-        "S153"
-      ]
-    },
-    {
-      "id": "GNL100",
-      "company_id": "C48",
-      "location_type": "总部",
-      "city": "Greer, South Carolina",
-      "country": "美国",
-      "country_code": "USA",
-      "region": "北美",
-      "latitude": 34.94,
-      "longitude": -82.23,
-      "address": "508A Pennsylvania Avenue, Greer, SC 29650",
-      "local_role": "美国客户本地工程、项目和服务接口。",
-      "source_ids": [
-        "S158",
-        "S153"
-      ]
-    },
-    {
-      "id": "GNL101",
-      "company_id": "C49",
-      "location_type": "总部",
-      "city": "San Andrés Cholula, Puebla",
-      "country": "墨西哥",
-      "country_code": "MEX",
-      "region": "北美",
-      "latitude": 19.05,
-      "longitude": -98.3,
-      "address": "Lateral Norte Recta Puebla-Cholula No. 3814, San Andrés Cholula, Puebla 72813",
-      "local_role": "墨西哥项目规划、管理和涂装系统改造。",
-      "source_ids": [
-        "S159",
-        "S153"
-      ]
-    },
-    {
-      "id": "GNL102",
-      "company_id": "C50",
-      "location_type": "总部",
-      "city": "Saronno",
-      "country": "意大利",
-      "country_code": "ITA",
-      "region": "欧洲",
-      "latitude": 45.63,
-      "longitude": 9.03,
-      "address": "Via Ferrari 13, 21047 Saronno",
-      "local_role": "意大利售后、维护、备件和改造服务。",
-      "source_ids": [
-        "S160",
-        "S153"
-      ]
-    },
-    {
-      "id": "GNL103",
-      "company_id": "C50",
-      "location_type": "办公室",
-      "city": "Modena",
-      "country": "意大利",
-      "country_code": "ITA",
-      "region": "欧洲",
-      "latitude": 44.65,
-      "longitude": 10.93,
-      "address": "Viale Virgilio 58/C, 41123 Modena",
-      "local_role": "意大利项目与服务团队据点。",
-      "source_ids": [
-        "S160",
-        "S153"
-      ]
-    },
-    {
-      "id": "GNL104",
-      "company_id": "C51",
-      "location_type": "总部",
-      "city": "Istanbul",
-      "country": "土耳其",
-      "country_code": "TUR",
-      "region": "欧洲",
-      "latitude": 41.01,
-      "longitude": 28.97,
-      "address": "Tomtom Mah. İstiklal Cad. Beyoğlu İş Merkezi No: 187 D, Beyoğlu, Istanbul",
-      "local_role": "土耳其及欧亚销售与服务办公室。",
-      "source_ids": [
-        "S161",
-        "S153"
-      ]
-    },
-    {
-      "id": "GNL105",
-      "company_id": "C52",
-      "location_type": "总部",
-      "city": "Jeddah",
-      "country": "沙特阿拉伯",
-      "country_code": "SAU",
-      "region": "中东",
-      "latitude": 21.49,
-      "longitude": 39.19,
-      "address": "9293 Ibrahim Al Jaffali St 3705, Jeddah 23326",
-      "local_role": "阿拉伯地区销售与服务办公室。",
-      "source_ids": [
-        "S162",
-        "S153"
-      ]
-    },
-    {
-      "id": "GNL106",
-      "company_id": "C53",
-      "location_type": "总部",
-      "city": "Rzeszów",
-      "country": "波兰",
-      "country_code": "POL",
-      "region": "欧洲",
-      "latitude": 50.04,
-      "longitude": 22.0,
-      "address": "ul. Generała Stanisława Maczka 6, 35-234 Rzeszów",
-      "local_role": "东欧项目工程、销售、备件和服务办公室。",
-      "source_ids": [
-        "S157",
-        "S153"
       ]
     },
     {
@@ -10778,240 +8488,6 @@
         "original_m": 2079.960604,
         "original_currency": "JPY"
       }
-    },
-    {
-      "id": "M10",
-      "company_id": "C10",
-      "period": "2026 Q1–Q3",
-      "metric": "订单额",
-      "amount_m": 171363.0,
-      "currency": "JPY",
-      "note": "Daifuku North America报告分部，包含旗下多家公司和机场/非机场业务；非单体报表。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 1064.03666,
-        "jpy_m": 171363.0,
-        "original_m": 171363.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M11",
-      "company_id": "C10",
-      "period": "2026 Q1–Q3",
-      "metric": "销售额",
-      "amount_m": 142813.0,
-      "currency": "JPY",
-      "note": "北美报告分部；分部利润 ¥11,887m，相当于分部销售额约8.3%，不是机场业务利润率。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 886.76241,
-        "jpy_m": 142813.0,
-        "original_m": 142813.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M12",
-      "company_id": "C10",
-      "period": "2026 Q1–Q3",
-      "metric": "分部利润",
-      "amount_m": 11887.0,
-      "currency": "JPY",
-      "note": "北美报告分部口径，包含多业务；同比下降1.9%。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 73.80942,
-        "jpy_m": 11887.0,
-        "original_m": 11887.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M13",
-      "company_id": "C32",
-      "period": "2026 Q1–Q3",
-      "metric": "订单额",
-      "amount_m": 121732.0,
-      "currency": "JPY",
-      "note": "Clean Factomation报告分部；AI相关半导体投资推动订单增长。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 755.86509,
-        "jpy_m": 121732.0,
-        "original_m": 121732.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M14",
-      "company_id": "C32",
-      "period": "2026 Q1–Q3",
-      "metric": "销售额",
-      "amount_m": 55038.0,
-      "currency": "JPY",
-      "note": "Clean Factomation报告分部；分部利润 ¥9,762m，约为销售额17.7%。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 341.74501,
-        "jpy_m": 55038.0,
-        "original_m": 55038.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M15",
-      "company_id": "C32",
-      "period": "2026 Q1–Q3",
-      "metric": "分部利润",
-      "amount_m": 9762.0,
-      "currency": "JPY",
-      "note": "Clean Factomation报告分部口径。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 60.61475,
-        "jpy_m": 9762.0,
-        "original_m": 9762.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M16",
-      "company_id": "C25",
-      "period": "2026 Q1–Q3",
-      "metric": "订单额",
-      "amount_m": 65089.0,
-      "currency": "JPY",
-      "note": "Daifuku (Suzhou) Cleanroom Automation报告分部。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 404.15423,
-        "jpy_m": 65089.0,
-        "original_m": 65089.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M17",
-      "company_id": "C25",
-      "period": "2026 Q1–Q3",
-      "metric": "销售额",
-      "amount_m": 33002.0,
-      "currency": "JPY",
-      "note": "苏州洁净室报告分部；分部利润 ¥8,791m，约为销售额26.6%。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 204.91785,
-        "jpy_m": 33002.0,
-        "original_m": 33002.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M18",
-      "company_id": "C25",
-      "period": "2026 Q1–Q3",
-      "metric": "分部利润",
-      "amount_m": 8791.0,
-      "currency": "JPY",
-      "note": "Daifuku (Suzhou) Cleanroom Automation报告分部口径。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 54.58557,
-        "jpy_m": 8791.0,
-        "original_m": 8791.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M19",
-      "company_id": "C46",
-      "period": "2026 Q1–Q3",
-      "metric": "Other报告分部订单额",
-      "amount_m": 137023.0,
-      "currency": "JPY",
-      "note": "Other分部含Eisenmann及多家其他国内外子公司，不是Eisenmann单体。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 850.81082,
-        "jpy_m": 137023.0,
-        "original_m": 137023.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M20",
-      "company_id": "C46",
-      "period": "2026 Q1–Q3",
-      "metric": "Other报告分部销售额",
-      "amount_m": 131460.0,
-      "currency": "JPY",
-      "note": "Other分部含多家集团公司；分部利润 ¥15,559m，约为分部销售额11.8%。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 816.26873,
-        "jpy_m": 131460.0,
-        "original_m": 131460.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M21",
-      "company_id": "C46",
-      "period": "2026 Q1–Q3",
-      "metric": "Other报告分部利润",
-      "amount_m": 15559.0,
-      "currency": "JPY",
-      "note": "Other分部口径，包含Eisenmann及多家其他子公司，不能当作Eisenmann自身利润。",
-      "source_ids": [
-        "S151"
-      ],
-      "money_display": {
-        "usd_m": 96.60981,
-        "jpy_m": 15559.0,
-        "original_m": 15559.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "M22",
-      "company_id": "C46",
-      "period": "2024",
-      "metric": "Eisenmann及子公司收入",
-      "amount_m": 87.7,
-      "currency": "EUR",
-      "note": "交易顾问披露的Eisenmann GmbH及其子公司合计收入；不是Daifuku合并收入。网页按2026-12-04参考汇率换算。",
-      "source_ids": [
-        "S156"
-      ],
-      "money_display": {
-        "usd_m": 94.72477,
-        "jpy_m": 15255.415,
-        "original_m": 87.7,
-        "original_currency": "EUR"
-      }
     }
   ],
   "corporate_events": [
@@ -11023,22 +8499,6 @@
       "summary": "大福前身于大阪成立，初始业务是锻压机械；公司官方资料给出明确成立日。",
       "ownership_change": "公司成立；尚未涉及机场业务",
       "airport_relevance": "机场关联：无，当时主营锻压机械。",
-      "source_ids": [
-        "S35"
-      ],
-      "amount_m": null,
-      "currency": null,
-      "amount_basis": "",
-      "money_display": null
-    },
-    {
-      "id": "C02",
-      "event_date": "1947",
-      "event_type": "更名",
-      "title": "公司名称改为 Daifuku Machinery Works",
-      "summary": "公司由早期名称演变为大福机械制作所；此处是名称变化，不是股权交易。",
-      "ownership_change": "公司更名；无控股权变更",
-      "airport_relevance": "机场关联：无。",
       "source_ids": [
         "S35"
       ],
@@ -11117,23 +8577,6 @@
       "money_display": null
     },
     {
-      "id": "C07",
-      "event_date": "2013",
-      "event_type": "收购/控股",
-      "title": "收购 Wynright，扩展北美物流自动化业务",
-      "summary": "Daifuku Webb Holding收购Wynright，后者主要服务仓储与分销自动化，并非机场业务收购。",
-      "ownership_change": "收购纳入集团；本页不将其计入机场并购",
-      "airport_relevance": "机场关联：间接增强北美自动化组织规模；不是BHS机场项目证据。",
-      "source_ids": [
-        "S35",
-        "S164"
-      ],
-      "amount_m": null,
-      "currency": null,
-      "amount_basis": "",
-      "money_display": null
-    },
-    {
       "id": "C08",
       "event_date": "2014",
       "event_type": "收购/控股",
@@ -11168,23 +8611,6 @@
       "money_display": null
     },
     {
-      "id": "C10",
-      "event_date": "2018",
-      "event_type": "出售/退出",
-      "title": "Daifuku 出售 KNAPP AG 全部股份",
-      "summary": "公司历史记载转让Knapp股份；KNAPP并非机场BHS核心资产，此项体现集团调整股权投资。",
-      "ownership_change": "退出对KNAPP的全部持股/资本关系",
-      "airport_relevance": "机场关联：有限；不要把KNAPP计为现有大福机场子公司。",
-      "source_ids": [
-        "S35",
-        "S164"
-      ],
-      "amount_m": null,
-      "currency": null,
-      "amount_basis": "",
-      "money_display": null
-    },
-    {
       "id": "C11",
       "event_date": "2019",
       "event_type": "收购/控股",
@@ -11195,22 +8621,6 @@
       "source_ids": [
         "S144",
         "S164"
-      ],
-      "amount_m": null,
-      "currency": null,
-      "amount_basis": "",
-      "money_display": null
-    },
-    {
-      "id": "C12",
-      "event_date": "2022",
-      "event_type": "控股整合",
-      "title": "通过要约收购将 Contec 变为全资子公司",
-      "summary": "Contec原为上市合并子公司；要约收购后成为Daifuku全资子公司，并于2022-04-28退市。",
-      "ownership_change": "上市子公司少数股权收购并全资化",
-      "airport_relevance": "机场关联：控制、通信与电子设备能力；不代表机场BHS收购。",
-      "source_ids": [
-        "S168"
       ],
       "amount_m": null,
       "currency": null,
@@ -11235,15 +8645,15 @@
       "money_display": null
     },
     {
-      "id": "C14",
-      "event_date": "2024-04-01",
-      "event_type": "吸收合并",
-      "title": "将全资子公司 Iwasaki Seisakusho 吸收并入 Daifuku",
-      "summary": "Iwasaki于2012年被Daifuku全资收购，之后吸收合并至母公司；这是内部法人整合，不是外部新收购。",
-      "ownership_change": "全资子公司吸收合并，法人层级减少",
-      "airport_relevance": "机场关联：无直接机场范围；展示大福持续整理法人架构。",
+      "id": "C18",
+      "event_date": "2025-04",
+      "event_type": "机场业务全资化",
+      "title": "收购 Scarabee 剩余 15% 股权",
+      "summary": "Daifuku 机场荷兰公司公告收购剩余股权；原 85% 持股升至 100%。",
+      "ownership_change": "Daifuku 成为 Scarabee 唯一股东；持股从 85% 升至 100%。",
+      "airport_relevance": "旅客安检、自助托运与机场软件的控制权完整纳入。",
       "source_ids": [
-        "S169"
+        "S215"
       ],
       "amount_m": null,
       "currency": null,
@@ -11251,38 +8661,15 @@
       "money_display": null
     },
     {
-      "id": "C15",
-      "event_date": "2026-04-17",
-      "event_type": "收购决议",
-      "title": "董事会决议收购德国 EISENMANN GmbH",
-      "summary": "Daifuku董事会决议收购EISENMANN GmbH股份并纳为子公司；5月公司说明预计收购成本约¥12bn，4月决议同时说明最终对价尚未确定。收购目的是加强欧洲汽车涂装与工业自动化业务。",
-      "ownership_change": "拟取得控股；预估收购成本约US$74.5m（约¥12,000m），不能视为最终成交价",
-      "airport_relevance": "战略关联：补强欧洲汽车业务与系统工程，不应解读为机场业务优先扩张。",
+      "id": "C19",
+      "event_date": "2025-12-03",
+      "event_type": "机场法人更名",
+      "title": "Daifuku Logan 更名为 Daifuku Airport UK",
+      "summary": "英国 Companies House 法定更名证书生效；是原法人更名，并非新设机场公司。",
+      "ownership_change": "原英国法人存续；集团机场业务品牌统一。",
+      "airport_relevance": "欧洲机场 BHS 工程与制造实体名称变化。",
       "source_ids": [
-        "S170",
-        "S190"
-      ],
-      "amount_m": 12000.0,
-      "currency": "JPY",
-      "amount_basis": "Daifuku 2026-05披露的预计成本；按本平台2026-12-04参考汇率换算，4月收购决议注明最终价格尚未确定。",
-      "money_display": {
-        "usd_m": 74.51107,
-        "jpy_m": 12000.0,
-        "original_m": 12000.0,
-        "original_currency": "JPY"
-      }
-    },
-    {
-      "id": "C16",
-      "event_date": "2026-07-01",
-      "event_type": "收购完成",
-      "title": "Daifuku 完成收购 Eisenmann GmbH 全部股份",
-      "summary": "Eisenmann公告称交易于2026-07-01完成；大福Q3报告确认其自2026年7月起成为集团子公司。",
-      "ownership_change": "完成控股；Eisenmann GmbH 100%股份转让已完成",
-      "airport_relevance": "战略关联：汽车涂装系统；并表扩大集团欧洲业务，不是机场BHS并购。",
-      "source_ids": [
-        "S153",
-        "S151"
+        "S216"
       ],
       "amount_m": null,
       "currency": null,
@@ -11290,16 +8677,16 @@
       "money_display": null
     },
     {
-      "id": "C17",
-      "event_date": "2026-09-30",
-      "event_type": "合并范围",
-      "title": "Q3披露集团合并子公司71家，前三季度新增并表9家公司",
-      "summary": "Daifuku只点名Eisenmann GmbH及其子公司，其余8家在该披露中未逐一列名；不能把官网集团目录当作完整并表名单。",
-      "ownership_change": "71家合并子公司；当期新纳入9家",
-      "airport_relevance": "用于跟踪大福集团范围；不是机场法人数量或办公室数量。",
+      "id": "C20",
+      "event_date": "2026",
+      "event_type": "机场业务品牌整合",
+      "title": "Scarabee 品牌转为 Daifuku Airport Netherlands",
+      "summary": "公司官网称 2026 年弃用 Scarabee 名称，改用 Daifuku Airport Netherlands；具体工商更名日待查。",
+      "ownership_change": "2025 年全资化后进行品牌整合；不能把品牌变更计成第二次收购。",
+      "airport_relevance": "机场行李软件、自助托运与智能安检团队。",
       "source_ids": [
-        "S151",
-        "S152"
+        "S138",
+        "S215"
       ],
       "amount_m": null,
       "currency": null,
@@ -11925,6 +9312,34 @@
         "usd_m": 5.5,
         "jpy_m": 885.774,
         "original_m": 5.5,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O26",
+      "event_date": "2026-09-29",
+      "updated_asof": "2026-12-08",
+      "airport": "Denver International Airport",
+      "iata": "DEN",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 单一来源采购已授予",
+      "summary": "TSA 公示于 2026-09-29 将 DEN 自动安检通道周转箱采购单 70T05026P5903N023 授予大福；独立于 Concourse A BHS 工程包。",
+      "daifuku_role": "Daifuku Airport America 为采购单中标方",
+      "confidence": "中（官方公示确认采购单，第三方采购库列金额）",
+      "next_action": "核对 SAM/FPDS 官方金额、交付验收以及具体周转箱数量。",
+      "source_ids": [
+        "S213",
+        "S214"
+      ],
+      "amount_m": 0.08162323,
+      "currency": "USD",
+      "amount_basis": "联邦采购数据转录的采购单面值；不得与大福 BHS 工程额混算。",
+      "money_display": {
+        "usd_m": 0.08162,
+        "jpy_m": 13.145,
+        "original_m": 0.08162323,
         "original_currency": "USD"
       }
     }
