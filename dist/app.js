@@ -11,7 +11,7 @@
   let dragEndedAt = 0;
   const countries = () => [...new Map(data.projects.map(p => [p.country_code,p.country])).entries()].sort((a,b)=>a[1].localeCompare(b[1],'zh-CN'));
   const source = id => data.sources.find(s => s.id === id);
-  const links = ids => `<div class="source-links">${ids.map(id => {const s=source(id);return s ? `<a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer">${esc(id)} · ${esc(s.publisher)}</a>` : '';}).join('')}</div>`;
+  const links = ids => `<div class="source-links">${ids.map(id => {const s=source(id);return s ? `<span class="source-pair"><a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer" data-source-id="${esc(id)}">${esc(id)} · ${esc(s.publisher)}</a><button type="button" class="report-link" data-report-source="${esc(id)}" aria-label="报告 ${esc(id)} 链接失效或内容无关">报告问题</button></span>` : '';}).join('')}</div>`;
   const options = (el, values) => values.forEach(x => {const o=document.createElement('option');o.value=x;o.textContent=x;el.append(o);});
   const unique = values => [...new Set(values)];
   const compactMoney = value => Number(value).toLocaleString('en-US',{maximumFractionDigits:Number(value)<1?2:1});
@@ -19,10 +19,48 @@
   const money = p => p.money_display ? `<strong class="money-main">US$${compactMoney(p.money_display.usd_m)}m${p.money_display.qualifier}</strong><small class="money-secondary">≈ ¥${compactMoney(p.money_display.jpy_m)}m${p.money_display.qualifier} · ${esc(fxNote())}</small><p>${esc(p.amount_basis)}</p>` : '';
   const partnerMoney = p => p.money_display ? `<div class="partner-amount"><strong>US$${compactMoney(p.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(p.money_display.jpy_m)}m · 2026-12-04 参考汇率约算</small><small>${esc(p.amount_basis)}</small></div>` : '';
 
+  function reportMenu(id, anchor) {
+    const s=source(id);if(!s)return;
+    document.querySelector('.report-panel')?.remove();
+    const panel=document.createElement('div');panel.className='report-panel';panel.setAttribute('role','dialog');panel.setAttribute('aria-label','报告资源链接问题');
+    panel.innerHTML=`<b>报告 ${esc(id)} 的问题</b><small>${esc(s.title)}</small><div><button type="button" data-reason="invalid">链接失效</button><button type="button" data-reason="irrelevant">内容无关</button><button type="button" data-close="1">取消</button></div><p aria-live="polite"></p>`;
+    document.body.append(panel);
+    const rect=anchor.getBoundingClientRect();panel.style.top=`${Math.min(innerHeight-170,Math.max(8,rect.bottom+5))}px`;panel.style.left=`${Math.min(innerWidth-310,Math.max(8,rect.left))}px`;
+    panel.querySelector('[data-close]').addEventListener('click',()=>panel.remove());
+    panel.querySelectorAll('[data-reason]').forEach(btn=>btn.addEventListener('click',async()=>{
+      panel.querySelectorAll('button').forEach(b=>b.disabled=true);
+      const status=panel.querySelector('p');status.textContent='提交中…';
+      try {
+        const response=await fetch('/api/link-reports',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source_id:id,reason:btn.dataset.reason,context:`${location.pathname}${location.hash}`})});
+        if(!response.ok)throw Error(`HTTP ${response.status}`);
+        status.textContent='已写入待核查台账。核实后会替换有效出处，或撤下失去证据的线索。';
+        refreshReportSummary();setTimeout(()=>panel.remove(),3500);
+      } catch(err){status.textContent=`未成功入库（${err.message}），请稍后重试。`;panel.querySelectorAll('button').forEach(b=>b.disabled=false);}
+    }));
+    panel.querySelector('[data-reason]').focus();
+  }
+  function setupLinkReports() {
+    document.addEventListener('click',e=>{
+      const b=e.target.closest?.('[data-report-source]');if(b){e.preventDefault();reportMenu(b.dataset.reportSource,b);return;}
+      if(!e.target.closest?.('.report-panel'))document.querySelector('.report-panel')?.remove();
+    });
+    document.addEventListener('contextmenu',e=>{
+      const a=e.target.closest?.('a[href]');if(!a)return;
+      const id=a.dataset.sourceId||data.sources.find(s=>s.url===a.href)?.id;
+      if(id){e.preventDefault();reportMenu(id,a);}
+    });
+  }
+  async function refreshReportSummary(){
+    const el=$('report-stats');if(!el)return;
+    try{const r=await fetch('/api/link-reports/summary',{cache:'no-store'});if(!r.ok)throw Error();const x=await r.json();
+      el.textContent=`反馈 ${x.total} 条 · 待核查 ${x.pending} · 链接失效 ${x.invalid} · 内容无关 ${x.irrelevant} · 已替换 ${x.replaced} · 已撤下 ${x.removed}`;
+    }catch{el.textContent='线上链接反馈统计暂不可用';}
+  }
+
   function showProject(p) {
     $('detail-kind').textContent='PROJECT EVIDENCE';
     const body = $('dialog-body');
-    body.innerHTML = `<div class="detail-meta">${esc(p.region)} · ${esc(p.country)} · ${esc(p.city)} · ${esc(p.category)} · ${esc(p.stage)}（截至 ${esc(p.stage_asof)}）</div><h2>${esc(p.name)}</h2><p>${esc(p.airport)}${p.iata ? ` / ${esc(p.iata)}` : ''}</p><h3>交付范围</h3><p>${esc(p.scope)}</p><h3>时间与指标</h3><p>${esc(p.milestone)}${p.metric ? ` · ${esc(p.metric)}` : ''}</p>${p.money_display ? `<h3>金额及口径</h3>${money(p)}` : ''}<h3>证据边界</h3><p>${esc(p.caveat || '尚须以业主验收和最新合同公告复核当前阶段。')}</p><h3>原始来源</h3><ul>${p.source_ids.map(id=>{const s=source(id);return s ? `<li><a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a> <small>(${esc(s.publisher)})</small></li>`:'';}).join('')}</ul>`;
+    body.innerHTML = `<div class="detail-meta">${esc(p.region)} · ${esc(p.country)} · ${esc(p.city)} · ${esc(p.category)} · ${esc(p.stage)}（截至 ${esc(p.stage_asof)}）</div><h2>${esc(p.name)}</h2><p>${esc(p.airport)}${p.iata ? ` / ${esc(p.iata)}` : ''}</p><h3>交付范围</h3><p>${esc(p.scope)}</p><h3>时间与指标</h3><p>${esc(p.milestone)}${p.metric ? ` · ${esc(p.metric)}` : ''}</p>${p.money_display ? `<h3>金额及口径</h3>${money(p)}` : ''}<h3>证据边界</h3><p>${esc(p.caveat || '尚须以业主验收和最新合同公告复核当前阶段。')}</p><h3>原始来源</h3>${links(p.source_ids)}`;
     $('detail-dialog').showModal();
   }
   function dialogSetup() {
@@ -222,9 +260,10 @@
       return `<div><span>${esc(m.period)} · ${esc(m.metric)}</span><b>${loss?'−':''}US$${format(val.usd_m)}m</b><small>≈ ${loss?'−':''}¥${format(val.jpy_m)}m · ${esc(m.note)}</small></div>`;
     }).join('')}</div>`:'<p class="entity-empty">未找到该法人可复核的单独营收和利润表。</p>';
     const locations=data.company_locations.filter(x=>x.company_id===c.id);
-    const photo=c.image_url?`<figure class="entity-photo"><img src="${safe(c.image_url)}" alt="${esc(c.image_caption)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>影像暂无法加载，请打开图片来源查看。</span><figcaption>${esc(c.image_caption)} <a href="${safe(c.image_source_url)}" target="_blank" rel="noopener noreferrer">原图来源 ↗</a></figcaption></figure>`:'';
-    $('detail-kind').textContent='COMPANY DOSSIER';
-    $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 集团公司网络</div><h2>${esc(c.name)}</h2>${c.former_name?`<p>曾用名：${esc(c.former_name)}</p>`:''}${photo}<h3>当地据点</h3><p><b>${esc(l.city)} · ${esc(l.location_type)}</b>：${esc(l.local_role)}</p><p>${esc(l.address)}</p><h3>主要负责的业务</h3><p>${esc(c.business)}</p><h3>经营情况与区域职责</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>可查经营数字（单体或报告分部口径）</h3>${metricsHtml}<p class="entity-disclosure">${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑，日本公司原始币种为日元，Eisenmann 原始币种为欧元。</p><h3>其他有出处的地点</h3><div class="entity-location-chips">${locations.map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)}</button>`).join('')}</div><h3>原始来源</h3>${links(unique([...c.source_ids,...l.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
+    // A company photo or consolidated balance sheet is not evidence about each branch.
+    const photo=l.photo_url?`<figure class="entity-photo"><img src="${safe(l.photo_url)}" alt="${esc(l.photo_caption||l.city)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${esc(l.photo_caption||l.city)} · <a href="${safe(l.photo_source_url)}" target="_blank" rel="noopener noreferrer">地点影像出处 ↗</a></figcaption></figure>`:'<p class="entity-empty">该地点暂无可核实的建筑照片。</p>';
+    $('detail-kind').textContent=`LOCAL DOSSIER · ${l.id}`;
+    $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 地点编号 ${esc(l.id)}</div><h2>${esc(l.city)} · ${esc(c.name)}</h2>${c.former_name?`<p>公司曾用名：${esc(c.former_name)}</p>`:''}${photo}<h3>此地点的业务与职责</h3><p>${esc(l.local_role)}</p><p><b>公开地址：</b>${esc(l.address||'未披露具体地址')}</p><p class="entity-disclosure">地点坐标是城市近似位置；仅将有此地点出处的信息写在本段。</p><h3>所属公司的业务</h3><p>${esc(c.business)}</p><h3>所属公司经营情况（并非此办公室业绩）</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>所属公司可查数字（非地点口径）</h3>${metricsHtml}<p class="entity-disclosure">此地点未披露单独营收或利润。${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑，日本公司为日元，Eisenmann 为欧元。</p><h3>同一法人其他地点（分别查看）</h3><div class="entity-location-chips">${locations.filter(x=>x.id!==l.id).map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)} · ${esc(x.id)}</button>`).join('')||'暂无其他地点'}</div><h3>该地点出处</h3>${links(l.source_ids)}<h3>公司信息出处</h3>${links(unique([...c.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
     $('dialog-body').querySelectorAll('[data-location]').forEach(b=>b.addEventListener('click',()=>{const x=locations.find(a=>a.id===b.dataset.location);if(x)showCompany(x);}));
     companyMap.selected=l.id;renderCompanyMap();if(!$('detail-dialog').open)$('detail-dialog').showModal();
   }
@@ -274,22 +313,25 @@
       });
       bucket.forEach(items=>{
         const x=items.reduce((a,v)=>a+v.x,0)/items.length,y=items.reduce((a,v)=>a+v.y,0)/items.length;
-        const one=items.length===1;
-        const action=one?()=>showCompany(items[0].l):()=>{
-          companyMap.center=[items.reduce((a,v)=>a+companyPoint(v.l)[0],0)/items.length,items.reduce((a,v)=>a+companyPoint(v.l)[1],0)/items.length];
-          companyMap.scale=Math.min(12,s*1.8);clampCompanyCenter();renderCompanyMap();
-          $('company-region-description').textContent=`${items.length} 处相近地点：请从下方列表点选具体公司。`;
-        };
-        const pin=companyMarker(x,y,one?items[0].l.city:`${items.length} 处地点`,items.length,one?'airport':'airport-group',action);
-        if(one&&companyMap.selected===items[0].l.id)pin.classList.add('selected');layer.append(pin);
+        // Fan out coincident city coordinates. Every location remains its own pin and card.
+        items.sort((a,b)=>a.l.id.localeCompare(b.l.id));
+        items.forEach((item,i)=>{
+          const angle=-Math.PI/2+2*Math.PI*i/items.length;
+          const radius=items.length>1?Math.max(26,Math.min(72,items.length*12)):0;
+          const px=clamp(x+radius*Math.cos(angle),24,936),py=clamp(y+radius*Math.sin(angle),23,445);
+          if(items.length>1)layer.append(svg('path',{d:`M${x},${y} L${px},${py}`,class:'company-pin-leader'}));
+          const pin=companyMarker(px,py,`${item.l.city} · ${item.l.id}`,1,'airport',()=>showCompany(item.l));
+          pin.setAttribute('aria-label',`${item.l.city} ${companyOf(item.l).name} ${item.l.id}，打开独立地点资料卡`);
+          if(companyMap.selected===item.l.id)pin.classList.add('selected');layer.append(pin);
+        });
       });
     }
     const visible=region==='全部'?data.company_locations:data.company_locations.filter(l=>l.region===region);
     $('company-region-name').textContent=region==='全部'?'全球集团公司据点':region;
-    $('company-region-description').textContent=`${visible.length} 处可定位地点 · ${unique(visible.map(l=>l.company_id)).length} 家公司档案。点城市查看业务照片与经营数据。`;
+    $('company-region-description').textContent=`${visible.length} 处可定位地点 · ${unique(visible.map(l=>l.company_id)).length} 家公司档案。相近地点展开为独立点位，每张卡只陈述该地点已核实的职责。`;
     $('company-location-list').replaceChildren(...[...visible].sort((a,b)=>a.country.localeCompare(b.country,'zh-CN')||a.city.localeCompare(b.city,'zh-CN')).map(l=>{
       const b=document.createElement('button');b.type='button';b.className='company-location'+(companyMap.selected===l.id?' selected':'');
-      b.innerHTML=`<b>${esc(l.city)} <span>${esc(l.location_type)}</span></b><small>${esc(companyOf(l).name)} · ${esc(l.country)}</small>`;
+      b.innerHTML=`<b>${esc(l.city)} <span>${esc(l.location_type)} · ${esc(l.id)}</span></b><small>${esc(companyOf(l).name)} · ${esc(l.country)}</small>`;
       b.addEventListener('click',()=>showCompany(l));return b;
     }));
     $('company-zoom').textContent=`${s.toFixed(1)}×`;
@@ -346,8 +388,9 @@
     return Number.isFinite(last)&&now-last>=s.frequency_days*86400000;
   }
   function tracking() {
-    $('track-outcome-count').textContent=data.tender_outcomes.length;
-    $('track-airport-count').textContent=unique(data.tender_outcomes.map(x=>x.iata)).length;
+    const recentOutcomes=data.tender_outcomes.filter(x=>/^(2025|2026)/.test(x.event_date));
+    $('track-outcome-count').textContent=recentOutcomes.length;
+    $('track-airport-count').textContent=unique(recentOutcomes.map(x=>x.iata)).length;
     $('track-source-count').textContent=data.sources.length;
     $('track-due-count').textContent=data.sources.filter(s=>s.active&&due(s)).length;
 
@@ -364,9 +407,9 @@
     options($('outcome-region'),unique(data.tender_outcomes.map(x=>x.region)).sort((a,b)=>a.localeCompare(b,'zh-CN')));
     options($('outcome-status'),unique(data.tender_outcomes.map(x=>x.outcome)).sort((a,b)=>a.localeCompare(b,'zh-CN')));
     const renderOutcomes=()=>{
-      const region=$('outcome-region').value,status=$('outcome-status').value,q=$('outcome-search').value.trim().toLocaleLowerCase();
-      const filtered=[...data.tender_outcomes].filter(o=>(region==='全部'||o.region===region)&&(status==='全部'||o.outcome===status)&&[o.iata,o.airport,o.country,o.region,o.category,o.outcome,o.summary,o.daifuku_role,o.next_action].join(' ').toLocaleLowerCase().includes(q)).sort((a,b)=>b.event_date.localeCompare(a.event_date)||a.iata.localeCompare(b.iata));
-      $('outcome-result').textContent=`显示 ${filtered.length} / ${data.tender_outcomes.length} 条；记录的是可追溯公开样本，不是大福全球全部投标。`;
+      const region=$('outcome-region').value,status=$('outcome-status').value,period=$('outcome-period').value,q=$('outcome-search').value.trim().toLocaleLowerCase();
+      const filtered=[...data.tender_outcomes].filter(o=>(period==='全部'||/^(2025|2026)/.test(o.event_date))&&(region==='全部'||o.region===region)&&(status==='全部'||o.outcome===status)&&[o.iata,o.airport,o.country,o.region,o.category,o.outcome,o.summary,o.daifuku_role,o.next_action].join(' ').toLocaleLowerCase().includes(q)).sort((a,b)=>b.event_date.localeCompare(a.event_date)||a.iata.localeCompare(b.iata));
+      $('outcome-result').textContent=`显示 ${filtered.length} 条；2025–2026 可追溯样本 ${recentOutcomes.length} 条，含正式授标、续约、报价及参会等不同阶段；历史 ${data.tender_outcomes.length-recentOutcomes.length} 条另可切换查看。不是大福全球全部投标。`;
       $('outcome-list').replaceChildren(...filtered.map(o=>{
         const card=document.createElement('article');card.className='tender-card';
         const statusClass=/争议|未决|未获|待决/.test(o.outcome)?'disputed':/正式授标|获标|续约|签约/.test(o.outcome)?'confirmed':'observed';
@@ -375,7 +418,7 @@
         return card;
       }));
     };
-    ['outcome-region','outcome-status'].forEach(id=>$(id).addEventListener('change',renderOutcomes));$('outcome-search').addEventListener('input',renderOutcomes);renderOutcomes();
+    ['outcome-region','outcome-status','outcome-period'].forEach(id=>$(id).addEventListener('change',renderOutcomes));$('outcome-search').addEventListener('input',renderOutcomes);renderOutcomes();
 
     const renderSources=()=>{
       const q=$('source-search').value.trim().toLocaleLowerCase(),status=$('source-filter').value;
@@ -383,13 +426,13 @@
       filtered.sort((a,b)=>a.priority-b.priority||a.id.localeCompare(b.id));
       $('source-result').textContent=`显示 ${filtered.length} / ${data.sources.length} 条；“待复查”依据快照日期和 frequency_days 计算。`;
       const root=$('source-list');root.replaceChildren();
-      filtered.forEach(s=>{const a=document.createElement('a');a.className='resource-item';a.href=safe(s.url);a.target='_blank';a.rel='noopener noreferrer';a.innerHTML=`<div><b>${esc(s.id)} · ${esc(s.title)}</b><small>${esc(s.publisher)} / ${esc(s.kind)} / ${esc(s.category)} / ${s.priority} 级优先 / 每 ${s.frequency_days} 天 · ${s.last_checked?'上次核查 '+esc(s.last_checked.slice(0,10)):'本轮待核查'}</small></div><span>${due(s)?'待复查':'已登记'} ${s.access_status==='blocked'?'· 受限':''}</span>`;root.append(a);});
+      filtered.forEach(s=>{const item=document.createElement('div');item.className='resource-item';item.innerHTML=`<a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer" data-source-id="${esc(s.id)}"><b>${esc(s.id)} · ${esc(s.title)}</b><small>${esc(s.publisher)} / ${esc(s.kind)} / ${esc(s.category)} / ${s.priority} 级优先 / 每 ${s.frequency_days} 天 · ${s.last_checked?'上次核查 '+esc(s.last_checked.slice(0,10)):'本轮待核查'}</small></a><div><span>${due(s)?'待复查':'已登记'} ${s.access_status==='blocked'?'· 受限':''}</span><button type="button" class="report-link" data-report-source="${esc(s.id)}">报告问题</button></div>`;root.append(item);});
     };
-    $('source-search').addEventListener('input',renderSources);$('source-filter').addEventListener('change',renderSources);renderSources();
+    $('source-search').addEventListener('input',renderSources);$('source-filter').addEventListener('change',renderSources);renderSources();refreshReportSummary();
   }
   function comparison() {
     const root=$('comparison-list');
     data.comparisons.forEach(c=>{const row=document.createElement('article');row.className='comparison-row';row.innerHTML=`<h3>${esc(c.dimension)}</h3><p>${esc(c.daifuku)}</p><p>${esc(c.pteris)}</p><p class="readout">${esc(c.readout)}<small>证据把握：${esc(c.confidence)} · 分析判断</small>${links(c.source_ids)}</p>`;root.append(row);});
   }
-  fetch('intel.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(d=>{data=d;dialogSetup();const page=document.body.dataset.page;if(page==='about')return about();if(page==='tracking')return tracking();if(page==='comparison')return comparison();}).catch(err=>{const main=document.querySelector('main');const box=document.createElement('p');box.className='scope-note';box.textContent=`数据载入失败：${err.message}。请通过静态服务器访问并核对导出文件。`;main.prepend(box);});
+  fetch('intel.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(d=>{data=d;dialogSetup();setupLinkReports();const page=document.body.dataset.page;if(page==='about')return about();if(page==='tracking')return tracking();if(page==='comparison')return comparison();}).catch(err=>{const main=document.querySelector('main');const box=document.createElement('p');box.className='scope-note';box.textContent=`数据载入失败：${err.message}。请核对站点数据快照。`;main.prepend(box);});
 })();

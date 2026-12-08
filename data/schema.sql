@@ -179,6 +179,21 @@ CREATE TABLE IF NOT EXISTS checks (
   new_state TEXT
 );
 
+-- Visitor feedback copied from the hosted D1 table during each tracking run.
+-- Reports are allegations, not proof that the source is bad. Keep an audit trail.
+CREATE TABLE IF NOT EXISTS link_reports (
+  id TEXT PRIMARY KEY,
+  source_id TEXT NOT NULL REFERENCES sources(id),
+  reported_url TEXT NOT NULL,
+  reason TEXT NOT NULL CHECK(reason IN ('invalid','irrelevant')),
+  context TEXT NOT NULL DEFAULT '',
+  reported_at TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','verified','replaced','dismissed','removed')),
+  checked_at TEXT,
+  replacement_source_id TEXT REFERENCES sources(id),
+  resolution_note TEXT NOT NULL DEFAULT ''
+);
+
 CREATE INDEX IF NOT EXISTS idx_sources_due ON sources(active, priority, last_checked, frequency_days);
 CREATE INDEX IF NOT EXISTS idx_checks_source_date ON checks(source_id, checked_at DESC);
 CREATE INDEX IF NOT EXISTS idx_projects_region ON projects(region, country_code);
@@ -186,3 +201,4 @@ CREATE INDEX IF NOT EXISTS idx_company_locations_region ON company_locations(reg
 CREATE INDEX IF NOT EXISTS idx_company_metrics_company ON company_metrics(company_id, period);
 CREATE INDEX IF NOT EXISTS idx_corporate_events_date ON corporate_events(event_date);
 CREATE INDEX IF NOT EXISTS idx_tender_outcomes_date ON tender_outcomes(event_date DESC, region, iata);
+CREATE INDEX IF NOT EXISTS idx_link_reports_status ON link_reports(status, reported_at, source_id);
