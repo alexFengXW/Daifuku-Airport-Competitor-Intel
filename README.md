@@ -6,7 +6,7 @@
 2. [追踪大福](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/tracking.html)：机场业务控制与收购时间线、近两年新中标项目业绩、机场招标结果、资源链接与轮巡状态。
 3. [大福 × Pteris](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/comparison.html)：同一维度的双方证据与待验证的竞争判断。
 
-**2026-12-08 快照：120 条机场项目记录、102 座可定位机场、28 个项目国家和地区、212 条启用来源、20 个集团组织与控制权节点、26 条机场采购事件（其中 2025–2026 年 22 条）、8 条近两年新获标机场采购包。公司地图整理了 53 家集团公司档案、123 处办公室／工厂地点，涉及 25 个地图国家；其中总部 52 处、办公室／分支 60 处、工厂／装配厂 11 处。** 项目地图只含机场业务，同机场不同采购包各自保留项目资料。大福 Q3 披露集团共有 71 家并表子公司，公开资料并未提供完整逐家公司清单；53 家档案是已具名研究记录，不应与并表名单视为一一对应。地图地点不是全球所有办公室的官方总数。
+**2026-12-08 快照：122 条机场项目记录、102 座可定位机场、28 个项目国家和地区、216 条启用来源、20 个集团组织与控制权节点、28 条机场采购事件（其中 2025–2026 年 24 条）、31 条项目伙伴/供应关系记录、8 条近两年已确认的大福获标/获标团队机场采购包。** 新增的 MIA 项目仅证明总包获标且大福列在投标团队名单，MCO 是待核实的 OEM 备件采购线索；两者都不计为大福已确认获标。项目地图记录机场项目与采购包，不等于大福订单总数。公司地图整理了 53 家集团公司档案、123 处办公室／工厂地点，涉及 25 个地图国家；其中总部 52 处、办公室／分支 60 处、工厂／装配厂 11 处。大福 Q3 披露集团共有 71 家并表子公司，公开资料并未提供完整逐家公司清单；53 家档案是已具名研究记录，不应与并表名单视为一一对应。地图地点不是全球所有办公室的官方总数。
 
 **研究范围分两层：** 公司分公司／办公室／工厂地图涵盖大福全集团各业务板块的已具名实体；项目地图、招标线索和获标业绩只收机场业务（BHS、自助托运、旅客安检、机场软件、机场 O&M、PBB/GSE 维保及机场内采购）。获标当期纳入独立项目业绩，并标注业主授标、厂商公告或获标团队公告、项目阶段和验收状态。推荐授标、旧约延期和场地许可不算新中标。集团收购/更名时间线可涵盖全产业，以解释公司名录并标明机场关联。集团财务仍须保留集团口径，不能代表机场垂直利润。
 
@@ -27,7 +27,8 @@
 | 新核实的机场 | [ORD 美航 T3 设备](https://www.icminc.net/icm-and-daifuku-partner-to-upgrade-american-airlines-baggage-handling-system-at-chicago-ohare-airport/)、[PIT 业主合同议程](https://flypittsburgh.com/wp-content/uploads/2025/05/May-2025-Board-Agenda.pdf#page=3)、[KRK 承包商财报](https://www.pb.pl/static/att/emitent/2014-11/SKONSOLIDOWANE_SPRAWOZDANIE_FINANSOWE_QMK_2014Q3_20141106_005218_0864937980.pdf#page=69)、[CPT 现役设备表](https://www.etenders.gov.za/home/Download/?blobName=6681fc0b-e7d0-410e-bd90-777e753d8e69.pdf&downloadedFileName=Rev+1_APPENDIX+1+-+NEC3+TSC+Contract+Document.pdf.pdf#page=71)、[DUB T1 分包](https://conneelybuilders.com/terminal-1-6-bay-baggage-handling-sorter/)、[102 座机场地图](https://cimc-pteris-daifuku-airport-intel-202612.alexfwx.chatgpt.site/#map) | ORD 的 US$12m 属于 ICM 安装合同；CPT 仅证明 Daifuku Logan 分拣控制设备存在；DUB 同机场两个独立工程包。 |
 | 合同金额样本 | PIT 业主议程 **US$104.75m** <small>约 ¥16,869.9m</small> 拟变更 BHS 合同总额；KRK 已签分包按展示汇率约 **US$5.20m** <small>原始 €4.815m，约 ¥837.6m</small>；[SAV 市议会](https://agenda.savannahga.gov/publishing/october-22-2020-city-council-regular-meeting/minutes.html)批准 **US$0.209m** <small>约 ¥33.7m</small> | PIT 是 2025-05 委员会议程“请求批准”，最终决议仍待核；KRK 为 2014 年净分包价；SAV 为 2020 年批准额。均非当年收入确认，也非当前招标机会。 |
 | 供应链 | [CMH 分层授标名单](https://cmhterminal.henselphelps.com/wp-content/uploads/2024/05/Awarded-Firms-2025.pdf#page=1)列大福名下三笔：Davis Freight **US$0.75m** <small>约 ¥120.8m</small>、J & J United **US$2.8m** <small>约 ¥450.9m</small>、Jordin International **US$19.39m** <small>约 ¥3,122.2m</small> | 已授标的**分包额**，不是大福机场总合同额；[TPA 附件](https://www.tampaairport.com/sites/default/files/2026-02/2026-12%20Airside%20D%20SupC.pdf#page=100)另有六家**获标后拟签**分包，必须另行核实。 |
-| 部件与协作 | [SEW LAX 约 450 套电机](https://www.sew-eurodrive.co.nz/industries/references/american_airlines_gepaeckabfertigungsanlage_1/american_airlines_gepaeckabfertigungsanlage.html)、[SIS BHX 安装](https://sis.systems/case-study/birmingham-international-airport/)、[Conneely DUB 分包](https://conneelybuilders.com/terminal-1-6-bay-baggage-handling-sorter/)、[SAV 报价中的 INTELLIMODUS / TECC / MULTITECH](https://agenda.savannahga.gov/content/files/sav-cbis-upgrade-lti-scope-proposal.pdf#page=9) | 后三家列在报价计划中，旧系统合作可见，但新包的分包协议待核；均不可据此推断全球采购份额。 |
+| 部件与协作 | [NORD](https://www.nord.com/us/solutions/all-references/intralogistics-airport/logan-teleflex/baggage-handling.jsp)称一项美国机场项目使用 100 多台齿轮电机；[SEW](https://www.sew-eurodrive.it/company/newsroom_press/overview_of_news/overview_of_news_5312.html)称 LAX T4 使用约 450 套 MOVIGEAR/DRC 驱动，并列出 Daifuku、CAGE、Brock、Ludvik、SEW 项目团队；另有 [SIS BHX 安装](https://sis.systems/case-study/birmingham-international-airport/)、[Conneely DUB 分包](https://conneelybuilders.com/terminal-1-6-bay-baggage-handling-sorter/)、[SAV 报价中的 INTELLIMODUS / TECC / MULTITECH](https://agenda.savannahga.gov/content/files/sav-cbis-upgrade-lti-scope-proposal.pdf#page=9) | NORD 与 SEW 是有项目证据的部件供方；CAGE 属顾问/项目协作证据，未证实其与大福直接采购关系。SIS、Conneely 与 SAV 三家关系分别标作安装分包或报价计划；不推断全球采购份额。 |
+| 新增机场项目线索 | [MIA North Terminal CBIS](https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261443min.pdf#page=76)：OEC-Paradise JV 获总包，最高 **US$101.0475m** <small>约 ¥16,273.7m</small>，投标团队名单列大福；[MCO OEM 备件通知](https://procurement.opengov.com/portal/goaa/projects/271350)含 Daifuku BHS 原厂备件说明，批次预估 **US$2.473m** <small>约 ¥398.3m</small> | MIA 的总包金额属于 OEC-Paradise，未查到大福已签分包；MCO 金额是多 OEM 的 BHS/PBB 合并批次，第三方状态页显示 2026-11-03 获标，但未查到官方供应商级授标；均不计为大福确认订单。 |
 
 **新增机场获标样本：** [YYG 机场扩建页](https://flyyyg.com/corporate/expansion/)确认新 BHS 已安装，[大福公告](https://www.linkedin.com/posts/daifuku_airports-baggagehandlingsystem-yyg-activity-7351628040386359296-gDDv)说明获 YYG BHS 包；[TSA 单一来源公示](https://sam.gov/opp/9e5a703e48d54574ae8707785c5f83ce/view)列明 DEN 周转箱采购单与获标公司，[联邦采购数据转录](https://govtribe.com/award/federal-contract-award/purchase-order-70t05026p5903n023)列面值 US$0.0816m <small>约 ¥13.1m</small>。DEN 周转箱与 DEN Concourse A BHS 分开计。机场并购线上增加 [Scarabee 剩余 15% 收购公告](https://www.scarabee.com/news/daifuku-co-ltd-acquires-full-ownership-of-scarabee-aviation-group/)和[英国法人更名登记](https://find-and-update.company-information.service.gov.uk/company/03116545/filing-history)。
 
@@ -54,7 +55,7 @@ node scripts/build_site_worker.mjs  # 生成带 D1 反馈接口的 Worker
 
 直接用 `file://` 打开页面会阻止 `fetch()` 读取数据，请通过本地静态服务器或线上站点访问。第一次建库可运行 `python3 scripts/seed_initial.py`，但**该脚本检测到已有数据库就拒绝覆盖**。后续只在最新 SQLite 上执行增量变更，并用 `scripts/log_check.py SOURCE_ID outcome "检查摘要"` 追加检查记录；数据改变时还需在同一事务中更新关联项目与信号，然后重新导出。
 
-地图世界视图按区域显示聚合点，数字为该区域**项目条数**；点入区域后按机场显示城市、机场码及该机场项目条数，拖动地图平移、滚轮或按钮缩放，侧栏城市按钮可定位机场。120 条记录对应 102 座机场；同一机场的不同采购包各有项目卡。部分历史名录尚未找到业主合同，单独标为“阶段待核实”。不能把厂商自述的 500+ 座机场自动落到地图。
+地图世界视图按区域显示聚合点，数字为该区域**项目条数**；点入区域后按机场显示城市、机场码及该机场项目条数，拖动地图平移、滚轮或按钮缩放，侧栏城市按钮可定位机场。122 条记录对应 102 座机场；同一机场的不同采购包各有项目卡。MIA 的 OEC 总包团队名单和 MCO 的多 OEM 备件公告分别保留为“阶段待核实”项目卡，不混入大福获标业绩。部分历史名录尚未找到业主合同，单独标为“阶段待核实”。不能把厂商自述的 500+ 座机场自动落到地图。
 
 下一次轮巡的到期条件示例：
 
@@ -69,11 +70,11 @@ ORDER BY priority, COALESCE(last_checked, '0000-01-01'), id;
 
 ## 研究边界
 
-- 机场合同在正式授标或可信的厂商／获标团队公告时即可进入项目业绩，`award_date`／`award_status`／`award_note` 与交付阶段分别保存。8 条 2025–2026 年样本中，SNN、ELP、SEZ 有业主授标资料；SEA、BWI、YYG 是厂商获标公告；DEN BHS 是团队公告，DEN TSA 周转箱采购有联邦采购公示。DFW 董事会议案仍须核最终授标，不计入这 8 条。
+- 机场合同在正式授标或可信的厂商／获标团队公告时即可进入项目业绩，`award_date`／`award_status`／`award_note` 与交付阶段分别保存。8 条 2025–2026 年样本中，SNN、ELP、SEZ 有业主授标资料；SEA、BWI、YYG 是厂商获标公告；DEN BHS 是团队公告，DEN TSA 周转箱采购有联邦采购公示。MIA 仅能确认获标总包团队名单包含大福，MCO 仅能确认 OEM 备件单一来源意向及第三方的批次状态；都没有计入这 8 条。DFW 董事会议案仍须核最终授标，不计入这 8 条。
 - 项目“已交付”是历史业绩，“阶段待核实”不得解释为在建或可投标。业主公告优先于厂商案例；供应商自述的性能和装机量仍要独立验证。
 - `Airport` 行业收入和集团利润率来自不同披露维度，不能相除得出 Airport/BHS 利润率。合同总额、项目总投资和收入确认也须分别记录。
 - 旅客安检 CPSS 与托运行李安检 BHS 是不同采购包；PBB 制造与多品牌 PBB 运维是不同业务。
-- 供应商卡片区分“已授标直接分包”“报价计划”“已供货案例”“总包/同场承包商”。[TPA 业主附件](https://www.tampaairport.com/sites/default/files/2026-02/2026-12%20Airside%20D%20SupC.pdf#page=100)列 Daifuku **US$239.15m** <small>约 ¥38,515.5m</small> 估算及拟签分包，并写明附件不是合同文件；不能当作已确认大福合同、收入或采购支出。NORD 的单项目电机供货不等于全球供应份额。
+- 供应商卡片区分“已授标直接分包”“报价计划”“已供货案例”“总包/同场承包商”。[TPA 业主附件](https://www.tampaairport.com/sites/default/files/2026-02/2026-12%20Airside%20D%20SupC.pdf#page=100)列 Daifuku **US$239.15m** <small>约 ¥38,515.5m</small> 估算及拟签分包，并写明附件不是合同文件；不能当作已确认大福合同、收入或采购支出。NORD 的单项目电机供货不等于全球供应份额。CAGE、Brock、Ludvik 是 LAX T4 项目团队名单成员，不自动等同于大福直接供应商。
 - 更多字段、来源优先级和补查计划见 [`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md)。
 
 ## 文件
@@ -85,6 +86,7 @@ scripts/seed_initial.py        仅首次初始化，拒绝覆盖
 scripts/log_check.py           追加资源检查记录
 scripts/expand_airports_20261207.py  历史增量来源与项目（可重复执行）
 scripts/mark_recent_airport_awards_20261208.py 机场近期授标、机场范围和公司筛选迁移
+scripts/add_supplier_and_award_leads_20261208.py 外部机场项目及供应商证据增量（可重复执行）
 scripts/external_evidence_20261207.py  外部采购、供应商与战略线索增量（可重复执行）
 scripts/map_city_and_projects_20261207.py  城市字段、地图扩充与 BOP3 纠正（可重复执行）
 scripts/company_network_20261207.py  机场法人／地点／经营指标及来源增量（可重复执行）

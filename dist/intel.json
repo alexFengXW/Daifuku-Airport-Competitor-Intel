@@ -501,9 +501,9 @@
       "active": true,
       "access_status": "open",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "last_change": "2026-12-07",
-      "note": "供应商案例明确美国航空、Daifuku Webb、LAX；项目时间未注明。"
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "SEW 供应商案例：LAX T4 inline CBIS/CBRA 约 450 套 MOVIGEAR/DRC；Daifuku、CAGE、Brock、Ludvik 与 SEW 参加方案开发/安装。供应份额及参与方合同边界未披露。"
     },
     {
       "id": "S118",
@@ -2308,6 +2308,57 @@
       "note": "工商档案列示更名证书日期 2025-12-03；法人主体连续，无证据显示新设公司。"
     },
     {
+      "id": "S217",
+      "url": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261443min.pdf#page=76",
+      "title": "MIA AB040A 授标决议及获标团队分包名单",
+      "publisher": "Miami-Dade County Board of County Commissioners",
+      "kind": "机场业主正式授标文件",
+      "category": "CBIS / 总包授标与团队名录",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "R-801-26 于 2026-10-06 批准 OEC-Paradise JV 获 AB040A 总包，合同上限 US$101,047,487.47；投标团队分包/顾问名单列 Daifuku Airport America。未披露大福单独包件、合同或金额，不能记为大福中标。"
+    },
+    {
+      "id": "S218",
+      "url": "https://procurement.opengov.com/portal/goaa/projects/271350",
+      "title": "GOAA MCO 2026 BHS/PBB OEM 备件单一来源公告",
+      "publisher": "Greater Orlando Aviation Authority / OpenGov",
+      "kind": "机场采购公告",
+      "category": "BHS/PBB OEM 备件",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 14,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "项目编号 26-776-SGS / SG-00292。业主公告拟对多个 OEM 采购 BHS 与 PBB 原厂备件，并要求在 2026-07-08 前反馈是否有竞争供应商；门户页已从公开检索工具打开失败，授标文件待直接核对。批次总额包含多 OEM 与 PBB，不可归为 Daifuku。"
+    },
+    {
+      "id": "S219",
+      "url": "https://www.cleat.ai/government/contracts/notice-of-intent-to-award-a-single-source-procurement-for-various-original-equipment-manufacturer-oem-repair-parts-for-baggage-handling-system-and-passenger-boarding-bridges-s19k",
+      "title": "MCO OEM 备件采购第三方状态页（含授标时间线）",
+      "publisher": "CLEATUS（第三方采购信息聚合）",
+      "kind": "第三方招标状态聚合",
+      "category": "授标状态交叉核查",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "第三方页面把总批次标为 Awarded，并显示 2026-11-03；没有给出 Daifuku 单独采购单、份额或官方授标文件。只能作为复核线索，不能作为 Daifuku 已中标的确认依据。"
+    },
+    {
       "id": "S22",
       "url": "https://daifukuatec.com/case-study/miami-south-and-central-terminal",
       "title": "迈阿密 MIA 南/中航站楼案例",
@@ -2323,6 +2374,23 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
+    },
+    {
+      "id": "S220",
+      "url": "https://www.sew-eurodrive.it/company/newsroom_press/overview_of_news/overview_of_news_5312.html",
+      "title": "SEW：LAX T4 CBIS/CBRA 约 450 套机电驱动及项目团队",
+      "publisher": "SEW-EURODRIVE",
+      "kind": "机场设备供应商项目案例",
+      "category": "BHS 部件供应与项目协作",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "SEW 项目案例称 LAX T4 inline CBIS/CBRA 使用约 450 套 MOVIGEAR/DRC 机电驱动；Daifuku、CAGE、Brock、Ludvik、SEW 等参与开发/安装。SEW 供货关系可证，CAGE 与 Daifuku 的直接采购关系未证。"
     },
     {
       "id": "S23",
@@ -3544,9 +3612,9 @@
       "active": true,
       "access_status": "open",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "last_change": null,
-      "note": "供应商称美国一机场改造使用 100 多台；机场未披露，不能落图。"
+      "last_checked": "2026-12-08",
+      "last_change": "2026-12-08",
+      "note": "供应商案例给出具体指标：美国一座未具名机场翻新项目使用 100 多台 NORD 齿轮电机；Logan 受访负责人称几乎所有项目都会报价 NORD。不得推断机场名称或全球采购份额。"
     },
     {
       "id": "S96",
@@ -4618,6 +4686,73 @@
       "money_display": {
         "usd_m": 0.0816,
         "jpy_m": 13.15,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P121",
+      "name": "MIA · North Terminal Inline CBIS 改造",
+      "airport": "Miami International Airport",
+      "iata": "MIA",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 25.7954,
+      "longitude": -80.2901,
+      "category": "BHS",
+      "scope": "Miami-Dade 通过 AB040A，支持 North Terminal 25 台 CTX EDS 更换并维持 BHS 连续运行。获标总包为 OEC-Paradise JV；Daifuku Airport America 出现在总包投标团队的分包/顾问名单中。",
+      "stage": "阶段待核实",
+      "stage_asof": "2026-10-06",
+      "milestone": "2026-10-06 通过 Resolution R-801-26 授予 OEC-Paradise JV；追踪 Daifuku 是否签署独立下级合同。",
+      "metric": "25 台 CTX EDS 更换；总包工期为 1,699 天。",
+      "amount": "$101.0475m",
+      "amount_basis": "OEC-Paradise JV 获授总包合同金额上限 US$101,047,487.47；不是 Daifuku 合同额。",
+      "caveat": "该记录是机场项目/获标团队线索，不能算作大福独立中标。Daifuku 出现在投标团队名单，不等于已签分包；TSA 负责新 CTX 设备的移除、安装与调试。",
+      "source_ids": [
+        "S217"
+      ],
+      "city": "迈阿密",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
+      "money_display": {
+        "usd_m": 101.0475,
+        "jpy_m": 16273.69,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P122",
+      "name": "MCO · BHS/PBB OEM 备件单一来源采购",
+      "airport": "Orlando International Airport",
+      "iata": "MCO",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 28.4312,
+      "longitude": -81.3081,
+      "category": "综合",
+      "scope": "GOAA 项目 26-776-SGS / SG-00292 涉及 BHS 与 PBB 原厂维修备件，Daifuku Services America 为 Daifuku BHS 原厂备件提交单一来源说明。公开资料尚未拆分 Daifuku 独立采购单与金额。",
+      "stage": "阶段待核实",
+      "stage_asof": "2026-12-08",
+      "milestone": "2026-06-17 发布单一来源意向，7 月 8 日答复期结束；第三方状态页显示总批次 2026-11-03 获标，但未见官方供应商级授标记录。",
+      "metric": "采购周期计划至 2027-06-30；总批次估值 US$2.473m，涵盖多家 OEM 与 BHS/PBB。",
+      "amount": "$2.473m",
+      "amount_basis": "全体 OEM 的 BHS/PBB 备件采购批次总估值；不是 Daifuku 单独合同额。",
+      "caveat": "Daifuku 被列为拟单一来源 OEM，但官方授标/采购单仍待确认。不得把多家 OEM 总金额记为 Daifuku 订单或收入。",
+      "source_ids": [
+        "S218",
+        "S219"
+      ],
+      "city": "奥兰多",
+      "award_date": "",
+      "award_status": "",
+      "award_note": "",
+      "money_display": {
+        "usd_m": 2.473,
+        "jpy_m": 398.28,
         "qualifier": "",
         "original_currency": "USD"
       }
@@ -7454,14 +7589,14 @@
       "name": "NORD Drivesystems",
       "role": "部件供方 · 齿轮电机/分布式驱动",
       "project": "美国机场，未命名",
-      "relationship": "NORD 供应商案例称为 Logan Teleflex 的 BHS 提供 100 多台齿轮电机及分布式控制。",
-      "caveat": "仅能证明该项目部件供应；厂商未披露机场和采购总额。",
+      "relationship": "NORD 供应商案例称其为 Daifuku Logan/Daifuku Airport Technologies 的一项美国机场翻新项目供应 100 多台斜齿锥齿轮电机及带分布式控制的驱动。Daifuku 据此采用分布式控制方案；Logan 受访销售负责人称其项目几乎都报价 NORD。",
+      "caveat": "案例未披露机场名称或采购金额；Logan 的单一受访者表述不能推成集团全球供应份额。",
       "source_ids": [
         "S95"
       ],
       "amount": "",
       "amount_basis": "",
-      "evidence_level": "已供货 · 厂商案例",
+      "evidence_level": "已供货项目案例 · 部件级供应关系",
       "money_display": null
     },
     {
@@ -7576,14 +7711,15 @@
       "name": "SEW-EURODRIVE",
       "role": "部件供方 · MOVIGEAR 驱动与电机",
       "project": "LAX American Airlines T4",
-      "relationship": "设备商称 LAX T4 使用约 450 台其驱动及电机，大福 Webb 为 OEM。",
-      "caveat": "仅此 LAX 项目可核，不能推断大福其他机场的选型。",
+      "relationship": "SEW 项目案例称 LAX 美航 T4 inline CBIS/CBRA 的机电驱动方案使用约 450 套 MOVIGEAR/DRC 驱动；Daifuku 与 SEW 共同规划。CAGE、Brock、Ludvik 等也被列为开发/安装团队参与者。",
+      "caveat": "SEW 是该项目驱动部件供方；团队名单不证明所有参与者均为 Daifuku 的直接供应商，项目采购金额和供应份额未披露。",
       "source_ids": [
-        "S117"
+        "S117",
+        "S220"
       ],
       "amount": "",
       "amount_basis": "",
-      "evidence_level": "已供货 · 厂商案例",
+      "evidence_level": "已供货项目案例 · 部件级供应关系",
       "money_display": null
     },
     {
@@ -7660,6 +7796,41 @@
       "amount_basis": "",
       "evidence_level": "报价计划 · 旧系统合作可证",
       "money_display": null
+    },
+    {
+      "id": "R30",
+      "name": "CAGE Inc.",
+      "role": "BHS 顾问／项目驱动方案协作方",
+      "project": "LAX American Airlines T4 CBIS/CBRA",
+      "relationship": "SEW 项目案例把 CAGE、Daifuku、Brock、Ludvik 与 SEW 列为 LAX T4 inline CBIS 驱动方案开发/安装团队；CAGE 被描述为美国行李处理系统顾问。",
+      "caveat": "证据说明其参与该机场项目，不证明 CAGE 与 Daifuku 存在直接采购合同或全球供货关系。",
+      "source_ids": [
+        "S220"
+      ],
+      "amount": "",
+      "amount_basis": "",
+      "evidence_level": "已披露项目团队 · 采购关系待核",
+      "money_display": null
+    },
+    {
+      "id": "R31",
+      "name": "OEC-Paradise JV",
+      "role": "机场获标总包／潜在项目合作方",
+      "project": "MIA North Terminal Inline CBIS",
+      "relationship": "Miami-Dade 将 AB040A 授予 OEC-Paradise JV；其投标团队分包/顾问名单列 Daifuku Airport America。",
+      "caveat": "总包不是 Daifuku 的供应商；Daifuku 下级合同、职责和金额尚未确认。",
+      "source_ids": [
+        "S217"
+      ],
+      "amount": "$101.0475m",
+      "amount_basis": "OEC-Paradise JV 的总包金额上限，不是 Daifuku 合同额。",
+      "evidence_level": "业主正式总包授标 · 下级合同未确认",
+      "money_display": {
+        "usd_m": 101.0475,
+        "jpy_m": 16273.69,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
     }
   ],
   "facts": [
@@ -12540,6 +12711,61 @@
         "usd_m": 0.08162,
         "jpy_m": 13.145,
         "original_m": 0.08162323,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O27",
+      "event_date": "2026-10-06",
+      "updated_asof": "2026-12-08",
+      "airport": "Miami International Airport",
+      "iata": "MIA",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS / Inline CBIS",
+      "outcome": "总包已授标；Daifuku 下级合同未确认",
+      "summary": "Miami-Dade Resolution R-801-26 将 AB040A 授予 OEC-Paradise JV，合同上限 US$101,047,487.47。业主采购附件的投标团队分包/顾问名单列有 Daifuku Airport America；项目包含 North Terminal 25 台 CTX EDS 更换配套工程。",
+      "daifuku_role": "Daifuku 出现在 OEC-Paradise 投标团队名单；签署分包、工作包和合同金额均未证实。",
+      "confidence": "高：总包授标和团队名录为业主文件；中/低：大福是否取得下级合同待核。",
+      "next_action": "追 OEC-Paradise/业主签署的 Daifuku 分包合同、工作范围、NTP 和合同金额；总包上限不可归为大福。",
+      "source_ids": [
+        "S217"
+      ],
+      "amount_m": 101.04748747,
+      "currency": "USD",
+      "amount_basis": "OEC-Paradise JV 的总包合同上限；不是 Daifuku 合同额或收入。",
+      "money_display": {
+        "usd_m": 101.04749,
+        "jpy_m": 16273.688,
+        "original_m": 101.04748747,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O28",
+      "event_date": "2026-06-17",
+      "updated_asof": "2026-12-08",
+      "airport": "Orlando International Airport",
+      "iata": "MCO",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS/PBB OEM 备件",
+      "outcome": "意向单一来源通知已截止；Daifuku 供应商级授标待官方核验",
+      "summary": "GOAA 发布 BHS/PBB OEM 原厂备件单一来源意向，附件含 Daifuku Services America 的 Daifuku BHS 备件说明。第三方 CLEATUS 状态页把整个采购批次标为 2026-11-03 授标，但没有列出供应商级结果；官方单独采购单尚未找到。",
+      "daifuku_role": "Daifuku 是被列明的 BHS 原厂备件候选供应商；是否签约及其金额尚未由官方授标文件确认。",
+      "confidence": "高：范围、意向和截止时间有采购公告支持；低：最终 Daifuku 授标仅有第三方状态标注。",
+      "next_action": "从 GOAA/OpenGov、委员会纪要或采购订单核实供应商级结果、Daifuku 金额和合同期限。",
+      "source_ids": [
+        "S218",
+        "S219"
+      ],
+      "amount_m": 2.473,
+      "currency": "USD",
+      "amount_basis": "整批多 OEM 的 BHS/PBB 备件预估额；不能分配给 Daifuku。",
+      "money_display": {
+        "usd_m": 2.473,
+        "jpy_m": 398.276,
+        "original_m": 2.473,
         "original_currency": "USD"
       }
     }
