@@ -10,9 +10,9 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / 'data' / 'daifuku_intel.sqlite3'
 OUT = ROOT / 'dist' / 'intel.json'
-FX = {'asof': '2026-12-04', 'eur_usd': 1.0801, 'eur_jpy': 173.95, 'eur_gbp': 0.83413,
-      'usd_jpy': 173.95 / 1.0801, 'eur_cny': 7.2049,
-      'source_url': 'https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf#page=1',
+FX = {'asof': '2026-12-08', 'eur_usd': 1.0846, 'eur_jpy': 174.25, 'eur_gbp': 0.83490,
+      'usd_jpy': 174.25 / 1.0846, 'eur_cny': 7.2381,
+      'source_url': 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.cs.html',
       'method': '仅用于网页统一展示的当日参考汇率；历史项目原始币种及金额保留在 SQLite，不表示当年交易汇率。'}
 
 def converted_project(amount):

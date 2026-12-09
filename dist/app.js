@@ -17,7 +17,7 @@
   const compactMoney = value => Number(value).toLocaleString('en-US',{maximumFractionDigits:Number(value)<1?2:1});
   const fxNote = () => `按 ${esc(data.fx.asof)} 欧洲央行参考汇率换算：US$1 ≈ ¥${Number(data.fx.usd_jpy).toFixed(2)}；只作展示，不代表历史交易汇率。`;
   const money = p => p.money_display ? `<strong class="money-main">US$${compactMoney(p.money_display.usd_m)}m${p.money_display.qualifier}</strong><small class="money-secondary">≈ ¥${compactMoney(p.money_display.jpy_m)}m${p.money_display.qualifier} · ${esc(fxNote())}</small><p>${esc(p.amount_basis)}</p>` : '';
-  const partnerMoney = p => p.money_display ? `<div class="partner-amount"><strong>US$${compactMoney(p.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(p.money_display.jpy_m)}m · 2026-12-04 参考汇率约算</small><small>${esc(p.amount_basis)}</small></div>` : '';
+  const partnerMoney = p => p.money_display ? `<div class="partner-amount"><strong>US$${compactMoney(p.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(p.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(p.amount_basis)}</small></div>` : '';
 
   function reportMenu(id, anchor) {
     const s=source(id);if(!s)return;
@@ -386,6 +386,10 @@
     $('map-back').addEventListener('click',()=>selectRegion(market.region==='全部'?'全部':market.region));
     $('map-zoom-in').addEventListener('click',()=>setZoom(market.scale*1.35));
     $('map-zoom-out').addEventListener('click',()=>setZoom(market.scale/1.35));
+    $('partner-record-count').textContent=data.partners.length;
+    $('component-supplier-count').textContent=unique(data.partners.filter(p=>p.evidence_level?.includes('部件级供应')).map(p=>p.name)).length;
+    $('direct-subcontract-count').textContent=data.partners.filter(p=>p.evidence_level?.startsWith('已授标 · 直接分包')).length;
+    $('new-partner-count').textContent=data.partners.filter(p=>['R32','R33','R34','R35','R36','R37','R38'].includes(p.id)).length;
     const partners=$('partner-grid');
     const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
     [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});

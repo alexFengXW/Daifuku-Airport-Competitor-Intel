@@ -4,6 +4,8 @@
 
 请维护私有 GitHub 仓库 `alexFengXW/Daifuku-Airport-Competitor-Intel` 的 `main`，以及现有私有站点 `appgprj_6b15693df50c8191ac5e2f770b203efd`。首先读取 **main 最新** `README.md`、`data/schema.sql`、`data/daifuku_intel.sqlite3`、`scripts/export_snapshot.py`、`dist/intel.json`、三个 HTML 页面、`corporate_events` 与 `tender_outcomes`。检查提交版本、数据库完整性与上次检查记录。旧附件、`dist/data.json` 和 `scripts/seed_initial.py` 只能作为历史资料，不能覆盖较新的 SQLite。
 
+**每日覆盖量要求：** 每轮按上一日各类别有效记录数的 10% 向上取整、最少 1 条，分别更新供应链/伙伴关系、机场项目记录、集团分公司/办公室/工厂地点；例：10 条至少处理 1 条、100 条至少处理 10 条。这里的“更新”必须是新增有出处的记录，或对既有记录做有证据的实质更新（角色、地点、范围、合同状态、时间或经营指标等）；单纯重复打开链接、只新增 `checks` 行、重复复制无变化内容都不算达标。另需逐日确认 Daifuku 官方是否发布了新的财务披露、公司目录或战略信息；若没有新披露，记录已核对且无更新，不得为了凑数伪造财务或分支变化。统计每类基数、目标数、实际新增/实质更新数；如公开证据不足导致未达目标，明确短缺数及受限来源，保留原记录并继续补查，不编造。
+
 每轮执行前，先访问线上私有站点 `/api/link-reports/pending`（或读取站点 D1 的 `link_reports`）取得所有 `status=pending` 的用户反馈，将 JSON 保存后运行 `python3 scripts/reconcile_link_reports.py import 文件名`。优先核实“失效／无关”：访问原链接并核对其对应事实；失效时从机场/政府、采购平台和合同方找同一事实的有效替代 URL。找到则先在 `sources` 中新增有效来源，再用 `resolve 报告ID replaced --replacement-source-id 新ID --note 核查记录` 重写所有关联引用；找不到则用 `removed` 从页面移除旧来源，并删除仅靠该来源支持的线索/信息框。误报用 `dismissed`，尚待替换用 `verified`。核查结论与时间写入 SQLite，部署后对线上报告调用 `PATCH /api/link-reports/{id}` 同步状态；报告未核实前不能直接删除来源。统计本轮报告总数、失效、无关、替换、撤下、误报和仍待核查数。
 
 每轮执行：
