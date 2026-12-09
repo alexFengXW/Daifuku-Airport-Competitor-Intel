@@ -394,6 +394,49 @@
     const partners=$('partner-grid');
     const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
     [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
+    const supplyState={airport:'全部',hq:'全部',relation:'全部',evidence:'全部',q:''};
+    const supplyGroupRank=g=>['已授标·直接分包','报价计划·未核签约','下级分包·相对方待核','设备部件供方','总包/同场/顾问·非供方','采购角色待核'].indexOf(g);
+    function renderSupply(){
+      const all=data.supplier_links||[];
+      const q=supplyState.q.trim().toLowerCase();
+      const rows=all.filter(r=>(supplyState.airport==='全部'||r.airport===supplyState.airport)&&(supplyState.hq==='全部'||r.hq_country===supplyState.hq)&&(supplyState.relation==='全部'||r.relation_group===supplyState.relation)&&(supplyState.evidence==='全部'||r.evidence_level===supplyState.evidence)&&(!q||[r.name,r.role,r.project,r.summary,r.airport,r.location,r.hq].join(' ').toLowerCase().includes(q)))
+        .sort((a,b)=>a.airport.localeCompare(b.airport,'zh-CN')||supplyGroupRank(a.relation_group)-supplyGroupRank(b.relation_group)||a.name.localeCompare(b.name,'zh-CN'));
+      $('sc-count').textContent=`显示 ${rows.length} / ${all.length} 条 · ${unique(rows.map(r=>r.name)).length} 家供应商`;
+      const body=$('sc-body');
+      body.replaceChildren(...rows.map(r=>{
+        const tr=document.createElement('tr');tr.className='sc-row';
+        tr.innerHTML=`<td><b>${esc(r.name)}</b><small>${esc(r.hq)}</small></td><td><span class="sc-rel g${Math.max(supplyGroupRank(r.relation_group),0)}">${esc(r.relation_group)}</span></td><td>${esc(r.role)}</td><td><b>${esc(r.airport)}</b> · ${esc(r.project.replace(/^[A-Z]{3} · /,''))}</td><td>${esc(r.period)}</td><td>${esc(r.amount)}<small>${esc(r.amount_basis)}</small></td><td>${esc(r.hq_country)}</td><td>${esc(r.evidence_level)}</td>`;
+        tr.addEventListener('click',()=>{
+          const next=tr.nextElementSibling;
+          if(next&&next.classList.contains('sc-detail')){next.remove();tr.classList.remove('open');return;}
+          tr.classList.add('open');
+          const d=document.createElement('tr');d.className='sc-detail';
+          d.innerHTML=`<td colspan="8"><p>${esc(r.summary)}</p><div class="sc-meta"><span>金额口径：${esc(r.amount_basis)}</span><span>属地：${esc(r.hq)}</span>${r.todo?`<span class="sc-todo">待核实：${esc(r.todo)}</span>`:''}</div><a href="${safe(r.source_url)}" target="_blank" rel="noopener noreferrer">消息来源 ↗</a></td>`;
+          tr.after(d);
+        });
+        return tr;
+      }));
+      if(!rows.length) body.innerHTML='<tr><td colspan="8" class="sc-empty">没有符合条件的记录，调整筛选或点「重置」。</td></tr>';
+    }
+    if(data.supplier_links&&$('sc-body')){
+      const links=data.supplier_links;
+      $('sc-total').textContent=links.length;
+      $('sc-vendors').textContent=unique(links.map(r=>r.name)).length;
+      $('sc-airports').textContent=unique(links.map(r=>r.airport)).length;
+      options($('sc-airport'),['全部',...unique(links.map(r=>r.airport)).sort()]);
+      options($('sc-hq'),['全部',...unique(links.map(r=>r.hq_country))]);
+      options($('sc-relation'),['全部',...unique(links.map(r=>r.relation_group)).sort((a,b)=>supplyGroupRank(a)-supplyGroupRank(b))]);
+      options($('sc-evidence'),['全部',...unique(links.map(r=>r.evidence_level))]);
+      const bind=(id,key)=>{const el=$(id);if(el)el.addEventListener('change',e=>{supplyState[key]=e.target.value;renderSupply();});};
+      bind('sc-airport','airport');bind('sc-hq','hq');bind('sc-relation','relation');bind('sc-evidence','evidence');
+      $('sc-q').addEventListener('input',e=>{supplyState.q=e.target.value;renderSupply();});
+      $('sc-reset').addEventListener('click',()=>{
+        Object.assign(supplyState,{airport:'全部',hq:'全部',relation:'全部',evidence:'全部',q:''});
+        ['sc-airport','sc-hq','sc-relation','sc-evidence'].forEach(id=>{$(id).value='全部';});
+        $('sc-q').value='';renderSupply();
+      });
+      renderSupply();
+    }
     const companyCountries=unique(data.company_locations.map(l=>l.country_code)).length;
     $('company-summary').textContent=`${data.companies.length} 家集团公司档案、${data.company_locations.length} 处公开地点，覆盖 ${companyCountries} 个国家和地区；机场项目单独跟踪`;
     $('company-kpi-files').textContent=data.companies.length;

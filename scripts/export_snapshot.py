@@ -56,7 +56,7 @@ def main():
         raise SystemExit(f'SQLite integrity check failed: {errors}')
     tables = ('sources', 'projects', 'partners', 'facts', 'signals', 'comparisons',
               'companies', 'company_locations', 'company_metrics', 'corporate_events',
-              'tender_outcomes')
+              'tender_outcomes', 'supplier_links')
     rows = {name: [dict(r) for r in db.execute(f'SELECT * FROM {name}' + (" WHERE active=1" if name=='sources' else '') + ' ORDER BY id')] for name in tables}
     ids = {s['id'] for s in rows['sources']}
     for name in tables[1:]:

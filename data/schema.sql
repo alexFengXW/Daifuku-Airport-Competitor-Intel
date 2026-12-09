@@ -206,3 +206,26 @@ CREATE INDEX IF NOT EXISTS idx_company_metrics_company ON company_metrics(compan
 CREATE INDEX IF NOT EXISTS idx_corporate_events_date ON corporate_events(event_date);
 CREATE INDEX IF NOT EXISTS idx_tender_outcomes_date ON tender_outcomes(event_date DESC, region, iata);
 CREATE INDEX IF NOT EXISTS idx_link_reports_status ON link_reports(status, reported_at, source_id);
+
+-- 北美供应链明细：一行 = 一个供应商在一个项目里的角色（同一供应商跨项目会出现多行）
+CREATE TABLE IF NOT EXISTS supplier_links (
+  id            TEXT PRIMARY KEY,
+  name          TEXT NOT NULL,
+  role          TEXT,
+  summary       TEXT,
+  period        TEXT,
+  project       TEXT,
+  location      TEXT,
+  airport       TEXT,
+  amount        TEXT,
+  amount_basis  TEXT,
+  hq            TEXT,
+  hq_country    TEXT,
+  relation      TEXT,
+  relation_group TEXT,
+  evidence_level TEXT,
+  todo          TEXT,
+  source_url    TEXT,
+  source_id     TEXT,
+  source_ids    TEXT
+);
