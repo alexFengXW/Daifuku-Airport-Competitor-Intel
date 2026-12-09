@@ -2,7 +2,7 @@
 (() => {
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const safe = url => { try { const u = new URL(url); return u.protocol === 'https:' ? u.href : '#'; } catch { return '#'; } };
+  const safe = url => { const s=String(url==null?'':url).trim(); if(!s||/^(javascript|data|vbscript):/i.test(s)) return '#'; try { const u = new URL(s, location.href); return (u.protocol==='https:'||(u.protocol==='http:'&&u.origin===location.origin)) ? u.href : '#'; } catch { return '#'; } };
   const svgNS = 'http://www.w3.org/2000/svg';
   let data;
   const market = { code: '全部', region: '全部', airport: null, group: null, scale: 1, center: [480,240] };
@@ -269,7 +269,8 @@
     }).join('')}</div>`:'<p class="entity-empty">未找到该法人可复核的单独营收和利润表。</p>';
     const locations=data.company_locations.filter(x=>x.company_id===c.id);
     // A company photo or consolidated balance sheet is not evidence about each branch.
-    const photo=l.photo_url?`<figure class="entity-photo"><img src="${safe(l.photo_url)}" alt="${esc(l.photo_caption||l.city)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${esc(l.photo_caption||l.city)} · <a href="${safe(l.photo_source_url)}" target="_blank" rel="noopener noreferrer">地点影像出处 ↗</a></figcaption></figure>`:'<p class="entity-empty">该地点暂无可核实的建筑照片。</p>';
+    const own=l.photo_url, imgSrc=own||c.image_url, imgCap=own?(l.photo_caption||l.city):(c.image_caption||c.name), imgPage=own?l.photo_source_url:c.image_source_url;
+    const photo=imgSrc?`<figure class="entity-photo"><img src="${safe(imgSrc)}" alt="${esc(imgCap)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${own?'':'<b class="entity-photo-tag">所属公司图片 · 非本地办公室实景</b> '}${esc(imgCap)} · <a href="${safe(imgPage)}" target="_blank" rel="noopener noreferrer">${own?'地点影像出处':'公司图片出处'} ↗</a></figcaption></figure>`:'<p class="entity-empty">该地点及其所属公司暂无可核实的图片。</p>';
     const airportRole=c.airport_business?`<h3>机场业务关联</h3><p>${esc(c.airport_business)}</p>`:'<p class="entity-disclosure">该公司列入大福集团公司名录；本平台的项目线索只跟踪机场业务。</p>';
     $('detail-kind').textContent=`LOCAL DOSSIER · ${l.id}`;
     $('dialog-body').innerHTML=`<div class="detail-meta">${esc(l.country)} · ${esc(l.city)} · ${esc(l.location_type)} · 地点编号 ${esc(l.id)}</div><h2>${esc(l.city)} · ${esc(c.name)}</h2>${c.former_name?`<p>公司曾用名：${esc(c.former_name)}</p>`:''}${photo}<h3>此地点的业务与职责</h3><p>${esc(l.local_role)}</p><p><b>公开地址：</b>${esc(l.address||'未披露具体地址')}</p><p class="entity-disclosure">地点坐标是城市近似位置；仅将有此地点出处的信息写在本段。</p><h3>所属公司的主要业务</h3><p>${esc(c.business)}</p>${airportRole}<h3>所属公司经营情况（并非此办公室业绩）</h3><p>${esc(c.operations)}</p><p class="entity-disclosure">${esc(c.parent_note)}</p><h3>所属公司可查数字（非地点口径）</h3>${metricsHtml}<p class="entity-disclosure">此地点未披露单独营收或利润。${esc(c.disclosure_note)}</p><p class="entity-fx">${esc(fxNote())} 英国公司原始币种为英镑，日本公司为日元。</p><h3>同一法人其他地点（分别查看）</h3><div class="entity-location-chips">${locations.filter(x=>x.id!==l.id).map(x=>`<button type="button" data-location="${esc(x.id)}">${esc(x.city)} · ${esc(x.location_type)} · ${esc(x.id)}</button>`).join('')||'暂无其他地点'}</div><h3>该地点出处</h3>${links(l.source_ids)}<h3>公司信息出处</h3>${links(unique([...c.source_ids,...metrics.flatMap(m=>m.source_ids)]))}`;
