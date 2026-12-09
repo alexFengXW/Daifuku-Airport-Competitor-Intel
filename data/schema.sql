@@ -222,6 +222,7 @@ CREATE TABLE IF NOT EXISTS supplier_links (
   hq            TEXT,
   hq_country    TEXT,
   relation      TEXT,
+  role_group    TEXT,
   relation_group TEXT,
   evidence_level TEXT,
   todo          TEXT,

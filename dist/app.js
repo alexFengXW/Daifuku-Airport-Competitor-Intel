@@ -394,12 +394,12 @@
     const partners=$('partner-grid');
     const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
     [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
-    const supplyState={airport:'全部',hq:'全部',relation:'全部',evidence:'全部',q:''};
+    const supplyState={airport:'全部',role:'全部',hq:'全部',relation:'全部',evidence:'全部',q:''};
     const supplyGroupRank=g=>['已授标·直接分包','报价计划·未核签约','下级分包·相对方待核','设备部件供方','总包/同场/顾问·非供方','采购角色待核'].indexOf(g);
     function renderSupply(){
       const all=data.supplier_links||[];
       const q=supplyState.q.trim().toLowerCase();
-      const rows=all.filter(r=>(supplyState.airport==='全部'||r.airport===supplyState.airport)&&(supplyState.hq==='全部'||r.hq_country===supplyState.hq)&&(supplyState.relation==='全部'||r.relation_group===supplyState.relation)&&(supplyState.evidence==='全部'||r.evidence_level===supplyState.evidence)&&(!q||[r.name,r.role,r.project,r.summary,r.airport,r.location,r.hq].join(' ').toLowerCase().includes(q)))
+      const rows=all.filter(r=>(supplyState.airport==='全部'||r.airport===supplyState.airport)&&(supplyState.role==='全部'||r.role_group===supplyState.role)&&(supplyState.hq==='全部'||r.hq_country===supplyState.hq)&&(supplyState.relation==='全部'||r.relation_group===supplyState.relation)&&(supplyState.evidence==='全部'||r.evidence_level===supplyState.evidence)&&(!q||[r.name,r.role,r.project,r.summary,r.airport,r.location,r.hq].join(' ').toLowerCase().includes(q)))
         .sort((a,b)=>a.airport.localeCompare(b.airport,'zh-CN')||supplyGroupRank(a.relation_group)-supplyGroupRank(b.relation_group)||a.name.localeCompare(b.name,'zh-CN'));
       $('sc-count').textContent=`显示 ${rows.length} / ${all.length} 条 · ${unique(rows.map(r=>r.name)).length} 家供应商`;
       const body=$('sc-body');
@@ -424,15 +424,17 @@
       $('sc-vendors').textContent=unique(links.map(r=>r.name)).length;
       $('sc-airports').textContent=unique(links.map(r=>r.airport)).length;
       options($('sc-airport'),['全部',...unique(links.map(r=>r.airport)).sort()]);
+      const roleOrder=['安检 · 弱电专项','机电 · 电气','土建 · 结构','BHS · 输送集成','总包 · 施工管理','设计 · 工程咨询','现场 · 物流服务','现场 · 劳务运维','竞标 · 业主方'];
+      options($('sc-role'),['全部',...unique(links.map(r=>r.role_group)).sort((x,y)=>roleOrder.indexOf(x)-roleOrder.indexOf(y))]);
       options($('sc-hq'),['全部',...unique(links.map(r=>r.hq_country))]);
       options($('sc-relation'),['全部',...unique(links.map(r=>r.relation_group)).sort((a,b)=>supplyGroupRank(a)-supplyGroupRank(b))]);
       options($('sc-evidence'),['全部',...unique(links.map(r=>r.evidence_level))]);
       const bind=(id,key)=>{const el=$(id);if(el)el.addEventListener('change',e=>{supplyState[key]=e.target.value;renderSupply();});};
-      bind('sc-airport','airport');bind('sc-hq','hq');bind('sc-relation','relation');bind('sc-evidence','evidence');
+      bind('sc-airport','airport');bind('sc-role','role');bind('sc-hq','hq');bind('sc-relation','relation');bind('sc-evidence','evidence');
       $('sc-q').addEventListener('input',e=>{supplyState.q=e.target.value;renderSupply();});
       $('sc-reset').addEventListener('click',()=>{
-        Object.assign(supplyState,{airport:'全部',hq:'全部',relation:'全部',evidence:'全部',q:''});
-        ['sc-airport','sc-hq','sc-relation','sc-evidence'].forEach(id=>{$(id).value='全部';});
+        Object.assign(supplyState,{airport:'全部',role:'全部',hq:'全部',relation:'全部',evidence:'全部',q:''});
+        ['sc-airport','sc-role','sc-hq','sc-relation','sc-evidence'].forEach(id=>{$(id).value='全部';});
         $('sc-q').value='';renderSupply();
       });
       renderSupply();
