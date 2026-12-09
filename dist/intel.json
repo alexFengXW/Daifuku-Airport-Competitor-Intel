@@ -2393,6 +2393,159 @@
       "note": "SEW 项目案例称 LAX T4 inline CBIS/CBRA 使用约 450 套 MOVIGEAR/DRC 机电驱动；Daifuku、CAGE、Brock、Ludvik、SEW 等参与开发/安装。SEW 供货关系可证，CAGE 与 Daifuku 的直接采购关系未证。"
     },
     {
+      "id": "S221",
+      "url": "https://github.com/datasets/geo-boundaries-world-110m",
+      "title": "Natural Earth 1:110m 世界边界数据仓库",
+      "publisher": "datasets / Natural Earth",
+      "kind": "地图数据",
+      "category": "地图底图资源",
+      "country_code": null,
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "项目地图底图来源；PDDL 数据，不作为机场项目事实证据。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S222",
+      "url": "https://govtribe.com/opportunity/state-local-contract-opportunity/notice-of-intent-to-award-a-single-source-procurement-for-various-original-equipment-manufacturer-oem-repair-parts-for-baggage-handling-system-and-passenger-boarding-bridges-26776sgssg00292",
+      "title": "MCO 2026 OEM 备件采购第三方跟踪页",
+      "publisher": "GovTribe",
+      "kind": "第三方招标跟踪记录",
+      "category": "机场 OEM 备件招标状态",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "第三方状态页；当前没有供应商级官方授标证据，不可据此记作 Daifuku 获标。优先追原始业主公告。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S223",
+      "url": "https://ted.europa.eu/",
+      "title": "欧盟 TED 公共采购平台入口",
+      "publisher": "European Union TED",
+      "kind": "采购平台入口",
+      "category": "机场招标与授标发现",
+      "country_code": "EU",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "研究流程中的公共采购平台入口；具体项目须回到业主/采购方原始公告核实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S224",
+      "url": "https://www.contec.com/cn/news/2021/2021030040-contec-americas-intel-catalyst/",
+      "title": "公司/业务资料页：Contec Americas Inc.",
+      "publisher": "Contec Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S225",
+      "url": "https://www.contec.com/cn/news/2021/2021030040-contec-americas-intel-catalyst/-/media/contec/news/2019/20190131/contec-americas-hq.jpg",
+      "title": "公司资料卡配图：Contec Americas Inc.",
+      "publisher": "Contec Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "USA",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Contec Americas总部外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S226",
+      "url": "https://www.daifuku.com/cn/daifuku-square/article/001100/",
+      "title": "公司/业务资料页：Daifuku (Suzhou) Cleanroom Automation Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "CHN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S227",
+      "url": "https://www.daifuku.com/company/assets/250422_01.jpg",
+      "title": "公司资料卡配图：Daifuku Intralogistics India Private Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "IND",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：2025年投入运营的Hyderabad新工厂外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S228",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/canada-intralogistics/dmca.jpg",
+      "title": "公司资料卡配图：Daifuku Manufacturing Canada Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "CAN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Hamilton公司/生产据点外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S229",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/china-automotive/001.jpg",
+      "title": "公司资料卡配图：Daifuku (China) Automation Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "CHN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：常熟总部与主工厂外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
       "id": "S23",
       "url": "https://www.daifuku.com/jp/daifuku-square/article/002148/",
       "title": "关西机场 T1 改造 · 机场方访谈",
@@ -2408,6 +2561,176 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
+    },
+    {
+      "id": "S230",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/china-holding/001.jpg",
+      "title": "公司资料卡配图：Daifuku (China) Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "CHN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：上海大福中国总部办公楼。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S231",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/china-intralogistics/001.jpg",
+      "title": "公司资料卡配图：Daifuku (China) Manufacturing Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "CHN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：上海物流设备工厂外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S232",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/europe-airport/001.jpg",
+      "title": "公司资料卡配图：Daifuku Airport UK Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "GBR",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Hull 公司建筑外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S233",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/g18/001.jpg",
+      "title": "公司资料卡配图：Daifuku Automotive America Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "USA",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Reynoldsburg汽车业务公司外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S234",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/india-automotive/001.jpg",
+      "title": "公司资料卡配图：Daifuku India Private Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "IND",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Gurugram印度公司办公室外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S235",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/india-manufacturing/001.jpg",
+      "title": "公司资料卡配图：Daifuku Manufacturing India Private Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "IND",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Harohalli汽车零部件工厂。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S236",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/korea/001.jpg",
+      "title": "公司资料卡配图：Daifuku Korea Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "KOR",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：仁川韩国公司总部外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S237",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/malaysia/001.jpg",
+      "title": "公司资料卡配图：Daifuku (Malaysia) Sdn. Bhd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "MYS",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Daifuku Malaysia总部外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S238",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/north-america-holding/001.jpg",
+      "title": "公司资料卡配图：Daifuku North America, Inc.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "USA",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Daifuku North America Novi总部外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S239",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/oceania/001.jpg",
+      "title": "公司资料卡配图：Daifuku Oceania Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "NZL",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Auckland 公司建筑外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
     },
     {
       "id": "S24",
@@ -2427,6 +2750,176 @@
       "note": "上版已收录；本轮尚未逐项复查"
     },
     {
+      "id": "S240",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/taiwan/001.jpg",
+      "title": "公司资料卡配图：Taiwan Daifuku Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "TWN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：台南台湾大福工厂外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S241",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/thailand/001.jpg",
+      "title": "公司资料卡配图：Daifuku (Thailand) Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "THA",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：泰国公司春武里生产据点外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S242",
+      "url": "https://www.daifuku.com/company/assets/images/groupcompanies/vietnam-intralogistics/001.jpg",
+      "title": "公司资料卡配图：Daifuku Intralogistics Vietnam Company Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "VNM",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：胡志明市越南公司办公楼。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S243",
+      "url": "https://www.daifuku.com/company/assets/ogp/deg.jpg",
+      "title": "公司资料卡配图：Daifuku Europe GmbH",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "DEU",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方业务图：欧洲仓储自动化系统，不是德国办公楼照片。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S244",
+      "url": "https://www.daifuku.com/company/assets/ogp/ptdi.png",
+      "title": "公司资料卡配图：P.T. Daifuku Indonesia",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "IDN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方业务图：印尼公司展示的仓储和汽车系统，不是办公室外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S245",
+      "url": "https://www.daifuku.com/company/groupcompanies/canada-intralogistics/",
+      "title": "公司/业务资料页：Daifuku Manufacturing Canada Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "CAN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S246",
+      "url": "https://www.daifuku.com/company/groupcompanies/china-automotive/",
+      "title": "公司/业务资料页：Daifuku (China) Automation Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "CHN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S247",
+      "url": "https://www.daifuku.com/company/groupcompanies/china-intralogistics/",
+      "title": "公司/业务资料页：Daifuku (China) Manufacturing Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "CHN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S248",
+      "url": "https://www.daifuku.com/company/groupcompanies/g18/",
+      "title": "公司/业务资料页：Daifuku Automotive America Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S249",
+      "url": "https://www.daifuku.com/company/groupcompanies/india-automotive/",
+      "title": "公司/业务资料页：Daifuku India Private Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "IND",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
       "id": "S25",
       "url": "https://daifukuatec.com/news/scarabees-checkpoint-property-screening-system-to-be-deployed-at-den",
       "title": "丹佛机场 CPSS 通告",
@@ -2442,6 +2935,176 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
+    },
+    {
+      "id": "S250",
+      "url": "https://www.daifuku.com/company/groupcompanies/india-manufacturing/",
+      "title": "公司/业务资料页：Daifuku Manufacturing India Private Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "IND",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S251",
+      "url": "https://www.daifuku.com/company/groupcompanies/malaysia/",
+      "title": "公司/业务资料页：Daifuku (Malaysia) Sdn. Bhd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "MYS",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S252",
+      "url": "https://www.daifuku.com/company/groupcompanies/thailand/",
+      "title": "公司/业务资料页：Daifuku (Thailand) Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "THA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S253",
+      "url": "https://www.daifuku.com/company/groupcompanies/vietnam-intralogistics/",
+      "title": "公司/业务资料页：Daifuku Intralogistics Vietnam Company Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "VNM",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S254",
+      "url": "https://www.daifuku.com/daifuku-square/article/001944/",
+      "title": "公司/业务资料页：Daifuku Intralogistics America Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S255",
+      "url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img007.jpg",
+      "title": "公司资料卡配图：Daifuku Airport Technologies Japan Co., Ltd. 等 2 家实体",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": null,
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方业务照片：机场控制室，非东京办公楼。；官方业务照片：机场系统控制室，非上海办公楼；仅说明关联业务类型。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S256",
+      "url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img010.jpg",
+      "title": "公司资料卡配图：Daifuku Services America Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "USA",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方业务照片：机场行李输送机维护场景，非 Carrollton 办公室外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S257",
+      "url": "https://www.daifuku.com/daifuku-square/assets/images/article/000782/innovation05_img013.jpg",
+      "title": "公司资料卡配图：Daifuku Airport Malaysia Sdn. Bhd. 等 2 家实体",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": null,
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方产品照片：自助托运设备，非马来西亚办公室或工厂实景。；官方产品照片：旅客自助托运设备，非东京办公楼。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S258",
+      "url": "https://www.daifuku.com/daifuku-square/assets/images/article/001100/001100.jpg",
+      "title": "公司资料卡配图：Daifuku (Suzhou) Cleanroom Automation Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "CHN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：扩建后的苏州半导体系统生产设施。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S259",
+      "url": "https://www.daifuku.com/daifuku-square/assets/images/article/001944/img003.jpg",
+      "title": "公司资料卡配图：Daifuku Intralogistics America Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "USA",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Hobart仓储自动化工厂扩建现场。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
     },
     {
       "id": "S26",
@@ -2461,6 +3124,176 @@
       "note": "上版已收录；本轮尚未逐项复查"
     },
     {
+      "id": "S260",
+      "url": "https://www.daifuku.com/de/company/groupcompanies/europe-intralogistics/",
+      "title": "公司/业务资料页：Daifuku Europe GmbH",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "DEU",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S261",
+      "url": "https://www.daifuku.com/id/company/groupcompanies/korea/",
+      "title": "公司/业务资料页：Daifuku Korea Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "KOR",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S262",
+      "url": "https://www.daifuku.com/jp/company/groupcompanies/china-holding/",
+      "title": "公司/业务资料页：Daifuku (China) Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "CHN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S263",
+      "url": "https://www.daifuku.com/jp/company/groupcompanies/taiwan/",
+      "title": "公司/业务资料页：Taiwan Daifuku Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "TWN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S264",
+      "url": "https://www.daifuku.com/jp/company/news/2025/0422_01/",
+      "title": "公司/业务资料页：Daifuku Intralogistics India Private Limited",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "IND",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S265",
+      "url": "https://www.daifuku.com/jp/daifuku-square/article/000953/",
+      "title": "公司/业务资料页：Clean Factomation, Inc.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "KOR",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S266",
+      "url": "https://www.daifuku.com/jp/daifuku-square/assets/images/article/000953/innovation09_img004.jpg",
+      "title": "公司资料卡配图：Clean Factomation, Inc.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "KOR",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：韩国CFI生产园区。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S267",
+      "url": "https://www.daifuku.com/jp/ir/stock/notice/",
+      "title": "Daifuku 股东及股票相关公告索引",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司披露索引",
+      "category": "股东与证券公告",
+      "country_code": "JPN",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于跟踪股东、证券及相关公告；单项持股和控制权仍须核对具体披露文件。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S268",
+      "url": "https://www.daifuku.com/kr/company/groupcompanies/indonesia/",
+      "title": "公司/业务资料页：P.T. Daifuku Indonesia",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "IDN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S269",
+      "url": "https://www.daifuku.com/showroom/aaic/",
+      "title": "公司/业务资料页：Daifuku Airport America Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
       "id": "S27",
       "url": "https://www.daifuku.com/kr/company/groupcompanies/europe/",
       "title": "欧洲集团公司及土耳其分支业务范围",
@@ -2476,6 +3309,159 @@
       "last_checked": null,
       "last_change": null,
       "note": "上版已收录；本轮尚未逐项复查"
+    },
+    {
+      "id": "S270",
+      "url": "https://www.daifuku.com/showroom/assets/images/aaic/003.jpg",
+      "title": "公司资料卡配图：Daifuku Airport America Corporation",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "USA",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方照片：Novi 机场与 AGV 展示中心，不是各地工厂照片。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S271",
+      "url": "https://www.eisenmann.com/assets/images/f/head_1-2be5ec5a.jpg",
+      "title": "公司资料卡配图：Eisenmann GmbH 等 8 家实体",
+      "publisher": "Eisenmann GmbH",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": null,
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：Eisenmann官方服务照片，展示设备服务场景，非总部外观。；Eisenmann官方服务照片，非房地产公司办公楼或物业实景。；Eisenmann官方服务照片，不是Greer办公楼实景。；Eisenmann官方服务照片，不是Puebla办公点实景。；Eisenmann官方服务照片，不是意大利办公室实景。；Eisenmann官方服务照片，不是伊斯坦布尔办公室实景。；Eisenmann官方服务照片，不是吉达办公室实景。；Eisenmann官方服务照片，不是Rzeszów办公点实景。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S272",
+      "url": "https://www.eisenmann.com/en/",
+      "title": "公司/业务资料页：Eisenmann GmbH",
+      "publisher": "Eisenmann GmbH",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "DEU",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S273",
+      "url": "https://www.eisenmann.com/en/contact_en/eisenmann-poland-sp-z-o-o-pl",
+      "title": "公司/业务资料页：Eisenmann Poland Sp. z o.o.",
+      "publisher": "Eisenmann GmbH",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "POL",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S274",
+      "url": "https://www.etenders.gov.ie/epps/quickSearchAction.do?searchType=cftFTS",
+      "title": "Ireland eTenders 采购机会检索",
+      "publisher": "Ireland eTenders",
+      "kind": "采购平台检索页",
+      "category": "机场招标与授标发现",
+      "country_code": "IRL",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "保留 cftFTS 搜索口径；与已登记的 noticeFTS 页面是不同检索视图。具体机场项目须以正式公告为准。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S275",
+      "url": "https://www.mwaa.com/about-authority/board-directors/board-resolutions",
+      "title": "MWAA 董事会决议档案",
+      "publisher": "Metropolitan Washington Airports Authority",
+      "kind": "机场业主决议档案",
+      "category": "机场项目采购与决议",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于核对华盛顿地区机场项目决议、合同与采购动作；金额须按决议实际范围解释。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S276",
+      "url": "https://www.scarabee.com/wp-content/uploads/2024/05/Scarabee-240422_1_0847-1024x683.jpg",
+      "title": "公司资料卡配图：Daifuku Airport Netherlands Group B.V.",
+      "publisher": "Scarabee Aviation Group",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "NLD",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 页面图注：官方团队照片：荷兰机场业务团队，非办公室外观。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S277",
+      "url": "https://www.daifuku-carwash.jp/company/showroom/",
+      "title": "公司/业务资料页：Daifuku Plusmore Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司资料页或业务文章",
+      "category": "集团公司名录与业务出处",
+      "country_code": "JPN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "对应集团公司档案的图片出处或业务介绍页；应结合登记、财报或业主文件核实具体事实。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
+    },
+    {
+      "id": "S278",
+      "url": "https://www.daifuku-carwash.jp/media/company/showroom/images/showroom_main_fig01.jpg",
+      "title": "公司资料卡配图：Daifuku Plusmore Co., Ltd.",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司配图文件",
+      "category": "集团公司名录图片（不作为独立事实证据）",
+      "country_code": "JPN",
+      "priority": 3,
+      "frequency_days": 365,
+      "active": true,
+      "access_status": "review",
+      "first_seen": "2026-12-08",
+      "last_checked": null,
+      "last_change": null,
+      "note": "用于集团公司档案展示；图片本身不证明单独营收、办公地址、工厂状态或机场项目。 本轮为来源目录对账登记，未做连通性/内容核验；last_checked 留空，纳入下一轮待核查。"
     },
     {
       "id": "S28",
@@ -8337,7 +9323,9 @@
       "source_ids": [
         "S132",
         "S133",
-        "S146"
+        "S146",
+        "S269",
+        "S270"
       ],
       "airport_business": "北美机场 BHS 的设计、制造、系统集成与售后。"
     },
@@ -8354,7 +9342,8 @@
       "image_source_url": "https://www.daifuku.com/daifuku-square/article/000782/",
       "source_ids": [
         "S133",
-        "S145"
+        "S145",
+        "S256"
       ],
       "airport_business": "美国机场 BHS 与登机桥的运营维护。"
     },
@@ -8372,7 +9361,8 @@
       "source_ids": [
         "S134",
         "S135",
-        "S136"
+        "S136",
+        "S232"
       ],
       "airport_business": "欧洲与非洲机场 BHS 工程、制造、安装与售后。"
     },
@@ -8390,7 +9380,8 @@
       "source_ids": [
         "S137",
         "S138",
-        "S147"
+        "S147",
+        "S276"
       ],
       "airport_business": "机场行李软件、自助托运及智能安检。"
     },
@@ -8407,7 +9398,8 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/oceania/",
       "source_ids": [
         "S139",
-        "S146"
+        "S146",
+        "S239"
       ],
       "airport_business": "大洋洲机场 BHS、自助托运工程与售后；公司也经营非机场业务，此处只追机场合同。"
     },
@@ -8425,7 +9417,9 @@
       "source_ids": [
         "S139",
         "S140",
-        "S148"
+        "S148",
+        "S145",
+        "S257"
       ],
       "airport_business": "马来西亚机场 BHS 的工程、制造与服务；具体机场设备产能待核。"
     },
@@ -8443,7 +9437,8 @@
       "source_ids": [
         "S141",
         "S142",
-        "S145"
+        "S145",
+        "S255"
       ],
       "airport_business": "日本机场 BHS 的设计、制造、销售及维护。"
     },
@@ -8461,7 +9456,8 @@
       "source_ids": [
         "S141",
         "S143",
-        "S145"
+        "S145",
+        "S257"
       ],
       "airport_business": "日本旅客自助托运与智能安检设备。"
     },
@@ -8478,7 +9474,9 @@
       "image_source_url": "https://www.daifuku.com/daifuku-square/article/000782/",
       "source_ids": [
         "S144",
-        "S149"
+        "S149",
+        "S145",
+        "S255"
       ],
       "airport_business": "中国机场信息系统的开发、销售、安装和售后。"
     },
@@ -8496,7 +9494,9 @@
       "source_ids": [
         "S150",
         "S151",
-        "S146"
+        "S146",
+        "S167",
+        "S238"
       ],
       "airport_business": ""
     },
@@ -8513,7 +9513,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/g18/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S248",
+        "S233"
       ],
       "airport_business": ""
     },
@@ -8530,7 +9532,8 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/americas/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S133"
       ],
       "airport_business": ""
     },
@@ -8547,7 +9550,9 @@
       "image_source_url": "https://www.daifuku.com/daifuku-square/article/001944/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S254",
+        "S259"
       ],
       "airport_business": ""
     },
@@ -8564,7 +9569,9 @@
       "image_source_url": "https://www.contec.com/cn/news/2021/2021030040-contec-americas-intel-catalyst/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S224",
+        "S225"
       ],
       "airport_business": ""
     },
@@ -8598,7 +9605,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/canada-intralogistics/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S245",
+        "S228"
       ],
       "airport_business": ""
     },
@@ -8632,7 +9641,9 @@
       "image_source_url": "https://www.daifuku.com/de/company/groupcompanies/europe-intralogistics/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S260",
+        "S243"
       ],
       "airport_business": ""
     },
@@ -8700,7 +9711,9 @@
       "image_source_url": "https://www.daifuku.com/jp/company/groupcompanies/china-holding/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S262",
+        "S230"
       ],
       "airport_business": ""
     },
@@ -8717,7 +9730,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/china-automotive/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S246",
+        "S229"
       ],
       "airport_business": ""
     },
@@ -8734,7 +9749,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/china-intralogistics/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S247",
+        "S231"
       ],
       "airport_business": ""
     },
@@ -8752,7 +9769,9 @@
       "source_ids": [
         "S150",
         "S151",
-        "S146"
+        "S146",
+        "S226",
+        "S258"
       ],
       "airport_business": ""
     },
@@ -8786,7 +9805,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/india-automotive/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S249",
+        "S234"
       ],
       "airport_business": ""
     },
@@ -8803,7 +9824,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/india-manufacturing/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S250",
+        "S235"
       ],
       "airport_business": ""
     },
@@ -8820,7 +9843,9 @@
       "image_source_url": "https://www.daifuku.com/jp/company/news/2025/0422_01/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S264",
+        "S227"
       ],
       "airport_business": ""
     },
@@ -8837,7 +9862,9 @@
       "image_source_url": "https://www.daifuku.com/kr/company/groupcompanies/indonesia/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S268",
+        "S244"
       ],
       "airport_business": ""
     },
@@ -8854,7 +9881,9 @@
       "image_source_url": "https://www.daifuku.com/id/company/groupcompanies/korea/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S261",
+        "S236"
       ],
       "airport_business": ""
     },
@@ -8872,7 +9901,9 @@
       "source_ids": [
         "S150",
         "S151",
-        "S146"
+        "S146",
+        "S265",
+        "S266"
       ],
       "airport_business": ""
     },
@@ -8906,7 +9937,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/malaysia/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S251",
+        "S237"
       ],
       "airport_business": ""
     },
@@ -8957,7 +9990,9 @@
       "image_source_url": "https://www.daifuku.com/jp/company/groupcompanies/taiwan/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S263",
+        "S240"
       ],
       "airport_business": ""
     },
@@ -8991,7 +10026,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/thailand/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S252",
+        "S241"
       ],
       "airport_business": ""
     },
@@ -9008,7 +10045,9 @@
       "image_source_url": "https://www.daifuku.com/company/groupcompanies/vietnam-intralogistics/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S253",
+        "S242"
       ],
       "airport_business": ""
     },
@@ -9036,13 +10075,15 @@
       "parent_note": "大福日本子公司；三季报称其经营洗车机及相关服务。",
       "business": "提供洗车机销售、安装和相关服务，属于Auto Wash业务。",
       "operations": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
-      "disclosure_note": "https://www.daifuku-carwash.jp/media/company/showroom/images/showroom_main_fig01.jpg",
-      "image_url": "官方照片：大福Plusmore洗车机展示区，不是办公室外观。",
-      "image_caption": "https://www.daifuku-carwash.jp/company/showroom/",
-      "image_source_url": "",
+      "disclosure_note": "未找到该法人可复核的独立营收和利润表；不要套用集团利润率。",
+      "image_url": "https://www.daifuku-carwash.jp/media/company/showroom/images/showroom_main_fig01.jpg",
+      "image_caption": "官方照片：大福Plusmore洗车机展示区，不是办公室外观。",
+      "image_source_url": "https://www.daifuku-carwash.jp/company/showroom/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S277",
+        "S278"
       ],
       "airport_business": ""
     },
@@ -9110,7 +10151,9 @@
       "image_source_url": "https://www.eisenmann.com/en/",
       "source_ids": [
         "S150",
-        "S146"
+        "S146",
+        "S272",
+        "S271"
       ],
       "airport_business": ""
     },
@@ -9129,7 +10172,8 @@
         "S151",
         "S152",
         "S153",
-        "S154"
+        "S154",
+        "S271"
       ],
       "airport_business": ""
     },
@@ -9147,7 +10191,8 @@
       "source_ids": [
         "S153",
         "S154",
-        "S158"
+        "S158",
+        "S271"
       ],
       "airport_business": ""
     },
@@ -9165,7 +10210,8 @@
       "source_ids": [
         "S153",
         "S154",
-        "S159"
+        "S159",
+        "S271"
       ],
       "airport_business": ""
     },
@@ -9183,7 +10229,8 @@
       "source_ids": [
         "S153",
         "S154",
-        "S160"
+        "S160",
+        "S271"
       ],
       "airport_business": ""
     },
@@ -9201,7 +10248,8 @@
       "source_ids": [
         "S153",
         "S154",
-        "S161"
+        "S161",
+        "S271"
       ],
       "airport_business": ""
     },
@@ -9219,7 +10267,8 @@
       "source_ids": [
         "S153",
         "S154",
-        "S162"
+        "S162",
+        "S271"
       ],
       "airport_business": ""
     },
@@ -9237,7 +10286,9 @@
       "source_ids": [
         "S153",
         "S154",
-        "S157"
+        "S157",
+        "S273",
+        "S271"
       ],
       "airport_business": ""
     }

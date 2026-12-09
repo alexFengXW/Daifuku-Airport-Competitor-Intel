@@ -450,7 +450,7 @@
 
     const renderSources=()=>{
       const q=$('source-search').value.trim().toLocaleLowerCase(),status=$('source-filter').value;
-      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.kind,s.country_code,s.note].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='外部'?['一手外部资料','法定申报','工商登记','机场/政府公告','政府采购平台','机场采购平台','财报'].includes(s.kind):status==='待复查'?due(s):!!s.last_checked)));
+      const filtered=data.sources.filter(s=>[s.id,s.title,s.publisher,s.category,s.kind,s.country_code,s.note].join(' ').toLocaleLowerCase().includes(q)&&(status==='全部'||(status==='外部'?/^https:\/\//.test(s.url):status==='待复查'?due(s):!!s.last_checked)));
       filtered.sort((a,b)=>a.priority-b.priority||a.id.localeCompare(b.id));
       $('source-result').textContent=`显示 ${filtered.length} / ${data.sources.length} 条；“待复查”依据快照日期和 frequency_days 计算。`;
       const root=$('source-list');root.replaceChildren();
