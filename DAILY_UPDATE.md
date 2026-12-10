@@ -65,3 +65,18 @@ python scripts/export_snapshot.py           # 导出 dist/intel.json
 - 供应商明细新增 ≥ 10，其中北美/中东 ≥ 6；同场设计方、总包、顾问不计入供方口径。
 - 每条新增记录都有 `source_ids`，来源 URL 可打开；403 / 付费墙要在 note 注明。
 - 若某天确实没有 10 条可核实的新足迹，**如实报缺口并说明卡在哪一步**，不得用未核实内容填充。
+
+## 网络可达性（2026-12-10 实测，美国节点）
+本机 VPN 换成美国节点（AS31898，San Jose）后，下列站点状态变化，检索前直接按此判断该不该硬啃：
+
+| 站点 | 状态 | 说明 |
+|---|---|---|
+| `phoenix.gov` / `skyharbor.com` | 200 | 可抓，但站内搜索路径已改版，`/search?` 全 404 |
+| `solicitations.phoenix.gov` | 200 | 旧采购系统（2025-04-14 前的正式招标），Awards 页服务端渲染，可直接解析状态 |
+| `meetings.portseattle.org` | 200 | 西雅图港委员会材料放开 |
+| `phoenix.legistar.com` / `webapi.legistar.com` | 403 | Akamai 封机房 IP 段，换美国节点仍不通；只能靠人工下载 |
+| `miamidade.gov` | 403 | Cloudflare 挑战，自动化过不去 |
+| `procurement.opengov.com` | TLS 握手被断 | 凤凰城 2025-04-14 后新招标全在此门户，暂无法直连 |
+| `metrorailss` 等城市 Legistar | 403 | 同 Akamai 段封 |
+
+规则：Legistar 一律视为不可抓（改用人工 PDF 或市府自有站点）；OpenGov 门户先测 TLS，不通就记缺口，不要反复重试。

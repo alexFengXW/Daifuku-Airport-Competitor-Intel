@@ -1538,9 +1538,9 @@
       "active": true,
       "access_status": "open",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-10",
       "last_change": "2026-12-07",
-      "note": "搜索AVN RFP 24-0156及 baggage handling、controls、maintenance；留意更正、撤销、重新招标、最终合同。"
+      "note": "2026-12-10 复核：AVN RFP 24-0156 仍列 Pending Council Approval，无签约/取消记录；旧系统保留 2025-04-14 前的正式招标。"
     },
     {
       "id": "S176",
@@ -5132,7 +5132,7 @@
     {
       "id": "S84",
       "url": "https://jpr.azcourts.gov/Portals/1/OpinionFiles/Div1/2026/1%20CA-CV%2025-0886%20-%20DAIFUKU%20v.%20CITY%20OF%20PHOENIX.pdf?ver=COYzA7gqdIzwbj4_KRgzQQ%3D%3D#page=2",
-      "title": "PHX 维保再招标上诉法院裁定",
+      "title": "PHX 1 CA-CV 25-0886 判决书全文（Daifuku v. City of Phoenix，2026-08-31）",
       "publisher": "Arizona Court of Appeals",
       "kind": "一手外部资料",
       "category": "法院文件",
@@ -5142,9 +5142,9 @@
       "active": true,
       "access_status": "open",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-10",
       "last_change": null,
-      "note": "JSM 为 2024 建议中标方，大福为不成功的在役承包商；未完成新合同授标。"
+      "note": "11 页备忘录裁定，含评审分数、取消资格事由、发回指令；已按全文校正 O01 摘要。"
     },
     {
       "id": "S85",
@@ -10472,6 +10472,17 @@
       "source_ids": [
         "S320"
       ]
+    },
+    {
+      "id": "F22",
+      "group_key": "投标行为",
+      "label": "PHX 失标原因",
+      "value": "违反投标期沟通禁令被取消资格（非价格因素）",
+      "context": "2024-08-15 大福现场经理 Jeff Triphahn 就授标推荐与凤凰城航空局人员通话，违反 Solicitation Transparency Policy，市府据此取消大福资格；评审总分 JSM 850 / 大福 781，报价差约 US$0.3m，现场经理分项 157.5 / 122.5。上诉法院 2026-08-31 维持取消资格。",
+      "asof": "2026-12-10",
+      "source_ids": [
+        "S84"
+      ]
     }
   ],
   "signals": [
@@ -10661,6 +10672,19 @@
       "next_action": "把该价格梯度作为 PBB 维保类标的报价基准，用于后续北美服务标判断。",
       "source_ids": [
         "S193"
+      ]
+    },
+    {
+      "id": "T15",
+      "event_date": "2026-08-31",
+      "priority": "高",
+      "status": "跟进中",
+      "topic": "投标行为",
+      "title": "PHX 失标主因是合规取消资格，不是价格：上诉法院维持",
+      "summary": "判决书披露了大福在凤凰城失标的真实原因：其现场经理 Jeff Triphahn 在授标推荐公布后直接找航空局人员理论（「JSM 根本运营不了这套系统」「我们要抗议」），被市府认定为违反招标期沟通禁令并取消资格；价格与总分并非决定性因素（781 对 850，报价仅差 US$0.3m，其中现场经理分项就差了 35 分）。大福随即抗议 JSM 拟任经理 Andy Neil 不实，但两级行政抗议未开庭即被驳回，随后提起诉讼，2026-08-31 上诉法院维持取消资格。对大福而言，这是「本地人员合规纪律」直接导致五年运维合同失手，且诉讼只换来程序性救济。",
+      "next_action": "把这套「投标期沟通禁令」纳入竞品行为库：大福在美运维项目由本地现场经理主导，失标后倾向走抗议+诉讼，可作为其在其他机场同类 RFP 的行为预判",
+      "source_ids": [
+        "S84"
       ]
     }
   ],
@@ -15625,17 +15649,17 @@
     {
       "id": "O01",
       "event_date": "2024-08",
-      "updated_asof": "2026-10-07",
+      "updated_asof": "2026-12-10",
       "airport": "Phoenix Sky Harbor International Airport",
       "iata": "PHX",
       "country": "美国",
       "region": "北美",
       "category": "BHS运维/控制系统",
       "outcome": "授标议案撤回/推荐被撤销并发回；新合同未决",
-      "summary": "RFP 24-0156曾推荐JSM（850分）而非Daifuku（781分，JSM报价约低US$0.3m）；市议会2025年6月的授标议案后撤回。2026年上诉法院维持Daifuku被取消资格，但撤销下级法院对采购流程的部分救济，并要求市府继续调查JSM项目经理资格后再判断。2026-10市府仍称新标建议处于法律审查。Daifuku旧合同另获不超过18个月过渡延长，这不是新标中标。",
+      "summary": "2024 年凤凰城航空局发布五年期 BHS 运维服务 RFP，实质响应仅 Daifuku Services America 与 JSM 两家。评审总分 JSM 850、大福 781；其中「拟任现场经理」分项大福 122.5、JSM 157.5（JSM 报 Andy Neil），JSM 报价低约 US$0.3m。2024-08-15 大福现场经理 Jeff Triphahn 就授标推荐与航空局人员通话，被市府认定违反招标期沟通禁令（Solicitation Transparency Policy），据此取消大福资格。大福两次抗议（指 JSM 拟任经理不实：JSM 当时仍在招聘，并曾联系大福员工 Heather Brown 面试），市府未开庭即驳回。高等法院特别程序三天听证后：认定市府未调查 JSM 经理人选属滥用裁量，但认定取消大福资格合法，并把整个采购程序判为无效。2026-08-31 上诉法院 1 CA-CV 25-0886 维持前两项认定，撤销「程序无效」救济，发回要求撤销对 JSM 的推荐并责成市府调查后重新判断；因大福已被取消资格，JSM 仍是唯一合格报价人，实际结果对大福不利，双方律师费请求均被驳回。截至 2026-12-10，市府旧采购系统 Awards 页仍把 AVN RFP 24-0156 列为「Pending Council Approval」，既未出现签约记录也未标注取消（采购联系人 Annie Sleeper，NIGP 909-11 Aviation）；市府自 2025-04-14 起已把新招标迁至 OpenGov 门户，此单仍留在旧系统。",
       "daifuku_role": "JSM曾获评委推荐；Daifuku未获推荐并抗议/诉讼",
-      "confidence": "高（市府议案、法院意见和2026续约文件互相印证）；新合同最终签署方待核",
-      "next_action": "继续查市府Award页面、发回后的调查决定、新合同签署或采购明确取消公告；当前不标为正式流标。",
+      "confidence": "高（上诉法院判决书全文 11 页；评分为评审总分，金额为报价差而非合同额）",
+      "next_action": "跟踪发回后市府对 JSM 拟任经理的调查结论、新合同签署或重新招标公告；在此之前 O01 维持「未中」，不因判决书撤销程序而改判为大福机会",
       "source_ids": [
         "S83",
         "S84",
@@ -19794,11 +19818,11 @@
       "category": "BHS运维/控制系统",
       "result": "未中",
       "title": "授标议案撤回/推荐被撤销并发回；新合同未决",
-      "summary": "RFP 24-0156曾推荐JSM（850分）而非Daifuku（781分，JSM报价约低US$0.3m）；市议会2025年6月的授标议案后撤回。2026年上诉法院维持Daifuku被取消资格，但撤销下级法院对采购流程的部分救济，并要求市府继续调查JSM项目经理资格后再判断。2026-10市府仍称新标建议处于法律审查。Daifuku旧合同另获不超过18个月过渡延长，这不是新标中标。",
+      "summary": "2024 年凤凰城航空局发布五年期 BHS 运维服务 RFP，实质响应仅 Daifuku Services America 与 JSM 两家。评审总分 JSM 850、大福 781；其中「拟任现场经理」分项大福 122.5、JSM 157.5（JSM 报 Andy Neil），JSM 报价低约 US$0.3m。2024-08-15 大福现场经理 Jeff Triphahn 就授标推荐与航空局人员通话，被市府认定违反招标期沟通禁令（Solicitation Transparency Policy），据此取消大福资格。大福两次抗议（指 JSM 拟任经理不实：JSM 当时仍在招聘，并曾联系大福员工 Heather Brown 面试），市府未开庭即驳回。高等法院特别程序三天听证后：认定市府未调查 JSM 经理人选属滥用裁量，但认定取消大福资格合法，并把整个采购程序判为无效。2026-08-31 上诉法院 1 CA-CV 25-0886 维持前两项认定，撤销「程序无效」救济，发回要求撤销对 JSM 的推荐并责成市府调查后重新判断；因大福已被取消资格，JSM 仍是唯一合格报价人，实际结果对大福不利，双方律师费请求均被驳回。截至 2026-12-10，市府旧采购系统 Awards 页仍把 AVN RFP 24-0156 列为「Pending Council Approval」，既未出现签约记录也未标注取消（采购联系人 Annie Sleeper，NIGP 909-11 Aviation）；市府自 2025-04-14 起已把新招标迁至 OpenGov 门户，此单仍留在旧系统。",
       "role": "JSM曾获评委推荐；Daifuku未获推荐并抗议/诉讼",
       "amount_m": null,
       "amount_basis": "授标议案撤回/推荐被撤销并发回；新合同未决",
-      "confidence": "高（市府议案、法院意见和2026续约文件互相印证）；新合同最终签署方待核",
+      "confidence": "高（上诉法院判决书全文 11 页；评分为评审总分，金额为报价差而非合同额）",
       "source_ids": [
         "S83",
         "S84",
