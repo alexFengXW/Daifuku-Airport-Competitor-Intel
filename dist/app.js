@@ -5,11 +5,13 @@
   const safe = url => { const s=String(url==null?'':url).trim(); if(!s||/^(javascript|data|vbscript):/i.test(s)) return '#'; try { const u = new URL(s, location.href); return (u.protocol==='https:'||(u.protocol==='http:'&&u.origin===location.origin)) ? u.href : '#'; } catch { return '#'; } };
   const svgNS = 'http://www.w3.org/2000/svg';
   let data;
+  // 地图只展示大福已拿下的项目（已授标 / 实施中 / 已交付）；未定标线索保留在项目总台账的「在招」里。
+  const mapProjects = () => data.projects.filter(p => p.stage !== '阶段待核实');
   const market = { code: '全部', region: '全部', airport: null, group: null, scale: 1, center: [480,240] };
   let geography = null;
   let dragStart = null;
   let dragEndedAt = 0;
-  const countries = () => [...new Map(data.projects.map(p => [p.country_code,p.country])).entries()].sort((a,b)=>a[1].localeCompare(b[1],'zh-CN'));
+  const countries = () => [...new Map(mapProjects().map(p => [p.country_code,p.country])).entries()].sort((a,b)=>a[1].localeCompare(b[1],'zh-CN'));
   const source = id => data.sources.find(s => s.id === id);
   const links = ids => `<div class="source-links">${ids.map(id => {const s=source(id);return s ? `<span class="source-pair"><a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer" data-source-id="${esc(id)}">${esc(id)} · ${esc(s.publisher)}</a><button type="button" class="report-link" data-report-source="${esc(id)}" aria-label="报告 ${esc(id)} 链接失效或内容无关">报告问题</button></span>` : '';}).join('')}</div>`;
   const options = (el, values) => values.forEach(x => {const o=document.createElement('option');o.value=x;o.textContent=x;el.append(o);});
@@ -83,8 +85,8 @@
 
   const position = ([lon,lat]) => [(lon+180)/360*960,(90-lat)/180*480];
   const airportKey = p => `${p.country_code}:${p.iata || `${p.latitude},${p.longitude}`}`;
-  const airports = () => [...new Map(data.projects.map(p => [airportKey(p),{key:airportKey(p),iata:p.iata,name:p.airport,city:p.city,code:p.country_code,region:p.region,point:position([p.longitude,p.latitude])}])).values()];
-  const projectsAt = a => data.projects.filter(p=>airportKey(p)===a.key);
+  const airports = () => [...new Map(mapProjects().map(p => [airportKey(p),{key:airportKey(p),iata:p.iata,name:p.airport,city:p.city,code:p.country_code,region:p.region,point:position([p.longitude,p.latitude])}])).values()];
+  const projectsAt = a => mapProjects().filter(p=>airportKey(p)===a.key);
   const svg = (tag,attrs={}) => {const e=document.createElementNS(svgNS,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,String(v)));return e;};
   const clamp = (n,low,high) => Math.max(low,Math.min(high,n));
   function clampCenter() {
@@ -135,7 +137,7 @@
     const root=$('world-map');root.replaceChildren(svg('title'));
     root.firstChild.textContent='大福机场公开项目样本分布：世界区域聚合，可深入到机场';
     geography=svg('g');geography.id='map-geography';root.append(geography);
-    const present=new Set(data.projects.map(p=>p.country_code));
+    const present=new Set(mapProjects().map(p=>p.country_code));
     const shape=poly=>poly.map(ring=>ring.map((pt,i)=>{const [x,y]=position(pt);return `${i?'L':'M'}${x.toFixed(1)},${y.toFixed(1)}`;}).join('')+'Z').join('');
     geo.features.forEach(f=>{
       const code=f.properties.iso_a3;
@@ -158,7 +160,7 @@
     $('map-region').value=region;updateMap();
   }
   function selectMarket(code) {
-    const item=data.projects.find(p=>p.country_code===code);if(!item)return;
+    const item=mapProjects().find(p=>p.country_code===code);if(!item)return;
     market.region=item.region;market.code=code;market.airport=null;market.group=null;
     zoomTo(airports().filter(a=>a.code===code).map(a=>a.point));
     $('map-region').value=market.region;updateMap();
@@ -188,16 +190,16 @@
     if(!geography)return;
     const s=market.scale,[cx,cy]=market.center;
     geography.setAttribute('transform',`translate(480 240) scale(${s}) translate(${-cx} ${-cy})`);
-    const regionProjects=data.projects.filter(p=>market.region==='全部'||p.region===market.region);
+    const regionProjects=mapProjects().filter(p=>market.region==='全部'||p.region===market.region);
     const available=new Set(regionProjects.map(p=>p.country_code));
     geography.querySelectorAll('.map-country.present').forEach(p=>{p.classList.toggle('selected',p.dataset.country===market.code);p.style.opacity=available.has(p.dataset.country)?'1':'.3';});
     const layer=$('map-markers');layer.replaceChildren();
     const screen=([x,y])=>[480+s*(x-cx),240+s*(y-cy)];
     if(market.region==='全部'){
-      unique(data.projects.map(p=>p.region)).forEach(region=>{
+      unique(mapProjects().map(p=>p.region)).forEach(region=>{
         const group=airports().filter(a=>a.region===region);
         const avg=[group.reduce((sum,a)=>sum+a.point[0],0)/group.length,group.reduce((sum,a)=>sum+a.point[1],0)/group.length];
-        const [x,y]=screen(avg);layer.append(marker(x,y,region,data.projects.filter(p=>p.region===region).length,'region',()=>selectRegion(region)));
+        const [x,y]=screen(avg);layer.append(marker(x,y,region,mapProjects().filter(p=>p.region===region).length,'region',()=>selectRegion(region)));
       });
     } else {
       const cell=s<4?84:s<7?66:48,buckets=new Map();
@@ -378,10 +380,13 @@
     renderCompanyMap();
   }
   async function about() {
-    $('hero-count').textContent=data.projects.length;
+    if(data.project_ledger){const L=data.project_ledger;const n=r=>L.filter(x=>x.result===r).length;
+      const put=(id,v)=>{const el=$(id);if(el)el.textContent=v;};
+      put('strip-won',n('中标'));put('strip-done',n('完成'));put('strip-lost',n('丢标'));put('strip-open',n('在招'));}
+    $('hero-count').textContent=mapProjects().length;
     $('hero-markets').textContent=countries().length;
     $('hero-links').textContent=data.sources.length;
-    options($('map-region'),unique(data.projects.map(p=>p.region)));
+    options($('map-region'),unique(mapProjects().map(p=>p.region)));
     $('map-region').addEventListener('change',e=>selectRegion(e.target.value));
     $('map-reset').addEventListener('click',()=>selectRegion('全部'));
     $('map-back').addEventListener('click',()=>selectRegion(market.region==='全部'?'全部':market.region));
@@ -459,44 +464,33 @@
     return Number.isFinite(last)&&now-last>=s.frequency_days*86400000;
   }
   function tracking() {
-    const awards=[...data.projects].filter(p=>p.award_status&&/^(2025|2026)/.test(p.award_date)).sort((a,b)=>b.award_date.localeCompare(a.award_date)||a.id.localeCompare(b.id));
-    $('awarded-project-count').textContent=`${awards.length} 条独立机场采购包 · ${unique(awards.map(p=>p.iata)).length} 座机场`;
-    $('awarded-project-list').replaceChildren(...awards.map(p=>{
-      const card=document.createElement('article');card.className='award-card';
-      card.innerHTML=`<div class="award-card-top"><span>${esc(p.country)} · ${esc(p.city)} · ${esc(p.iata)}</span><time>${esc(p.award_date)}</time></div><span class="award-status">${esc(p.award_status)}</span><h3>${esc(p.name)}</h3><p>${esc(p.scope)}</p><p class="award-boundary">项目阶段：${esc(p.stage)}。${esc(p.award_note)}</p>${p.money_display?`<div class="award-money">${money(p)}</div>`:''}${links(p.source_ids)}`;
-      const button=document.createElement('button');button.type='button';button.className='award-detail-button';button.textContent='打开项目独立资料卡';button.addEventListener('click',()=>showProject(p));card.append(button);return card;
-    }));
-    const recentOutcomes=data.tender_outcomes.filter(x=>/^(2025|2026)/.test(x.event_date));
-    $('track-outcome-count').textContent=recentOutcomes.length;
-    $('track-airport-count').textContent=unique(recentOutcomes.map(x=>x.iata)).length;
-    $('track-source-count').textContent=data.sources.length;
-    $('track-due-count').textContent=data.sources.filter(s=>s.active&&due(s)).length;
-
-    const timeline=$('corporate-timeline');
-    const events=[...data.corporate_events].sort((a,b)=>a.event_date.localeCompare(b.event_date)||a.id.localeCompare(b.id));
-    $('corporate-summary').textContent=`${events.length} 个集团组织与控制权节点；用于解释公司名录变化，并标注其与机场业务的关系。机场项目线索仍单独限于机场业务。`;
-    timeline.replaceChildren(...events.map(e=>{
-      const card=document.createElement('article');card.className='timeline-event';
-      const moneyBlock=e.money_display?`<div class="evidence-money"><strong>US$${compactMoney(e.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(e.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(e.amount_basis)}</small></div>`:'';
-      card.innerHTML=`<time>${esc(e.event_date)}</time><div class="timeline-event-body"><span class="timeline-type">${esc(e.event_type)}</span><h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p><p class="timeline-control"><b>控制权 / 组织变化：</b>${esc(e.ownership_change)}</p><p class="timeline-airport"><b>与机场业务的关系：</b>${esc(e.airport_relevance)}</p>${moneyBlock}${links(e.source_ids)}</div>`;
-      return card;
-    }));
-
-    options($('outcome-region'),unique(data.tender_outcomes.map(x=>x.region)).sort((a,b)=>a.localeCompare(b,'zh-CN')));
-    options($('outcome-status'),unique(data.tender_outcomes.map(x=>x.outcome)).sort((a,b)=>a.localeCompare(b,'zh-CN')));
-    const renderOutcomes=()=>{
-      const region=$('outcome-region').value,status=$('outcome-status').value,period=$('outcome-period').value,q=$('outcome-search').value.trim().toLocaleLowerCase();
-      const filtered=[...data.tender_outcomes].filter(o=>(period==='全部'||/^(2025|2026)/.test(o.event_date))&&(region==='全部'||o.region===region)&&(status==='全部'||o.outcome===status)&&[o.iata,o.airport,o.country,o.region,o.category,o.outcome,o.summary,o.daifuku_role,o.next_action].join(' ').toLocaleLowerCase().includes(q)).sort((a,b)=>b.event_date.localeCompare(a.event_date)||a.iata.localeCompare(b.iata));
-      $('outcome-result').textContent=`显示 ${filtered.length} 条；2025–2026 可追溯样本 ${recentOutcomes.length} 条，含正式授标、续约、报价及参会等不同阶段；历史 ${data.tender_outcomes.length-recentOutcomes.length} 条另可切换查看。不是大福全球全部投标。`;
-      $('outcome-list').replaceChildren(...filtered.map(o=>{
+    const ledger=data.project_ledger||[];
+    const countResult=r=>ledger.filter(x=>x.result===r).length;
+    $('ledger-won').textContent=countResult('中标');
+    $('ledger-done').textContent=countResult('完成');
+    $('ledger-lost').textContent=countResult('丢标');
+    $('ledger-open').textContent=countResult('在招');
+    options($('ledger-result'),['全部','中标','完成','丢标','在招']);
+    options($('ledger-region'),['全部',...unique(ledger.map(x=>x.region)).sort((a,b)=>a.localeCompare(b,'zh-CN'))]);
+    const renderLedger=()=>{
+      const res=$('ledger-result').value, region=$('ledger-region').value, period=$('ledger-period').value, q=$('ledger-search').value.trim().toLowerCase();
+      const inPeriod=y=>period==='全部'||(period==='近两年'?y>=2025:period==='2020s'?(y>=2020&&y<2025):(y>0&&y<2020));
+      const rows=ledger.filter(x=>(res==='全部'||x.result===res)&&(region==='全部'||x.region===region)&&inPeriod(x.year||0)&&[x.iata,x.airport,x.country,x.region,x.category,x.title,x.summary,x.role,x.result].join(' ').toLowerCase().includes(q))
+        .sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||String(a.iata||'').localeCompare(String(b.iata||'')));
+      const tally=r=>rows.filter(x=>x.result===r).length;
+      $('ledger-summary').textContent=`显示 ${rows.length} / ${ledger.length} 条 · 中标 ${tally('中标')} · 完成 ${tally('完成')} · 丢标 ${tally('丢标')} · 在招 ${tally('在招')}；一个采购包只记一条，已中标与已完工分列。`;
+      $('ledger-list').replaceChildren(...rows.map(o=>{
         const card=document.createElement('article');card.className='tender-card';
-        const statusClass=/争议|未决|未获|待决/.test(o.outcome)?'disputed':/正式授标|获标|续约|签约/.test(o.outcome)?'confirmed':'observed';
-        const moneyBlock=o.money_display?`<div class="tender-money"><strong>US$${compactMoney(o.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(o.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(o.amount_basis)}</small></div>`:'';
-        card.innerHTML=`<div class="tender-meta"><span>${esc(o.region)} · ${esc(o.country)} · ${esc(o.category)}</span><time>事件 ${esc(o.event_date)} · 更新 ${esc(o.updated_asof)}</time></div><div class="tender-heading"><span class="outcome-badge ${statusClass}">${esc(o.outcome)}</span><span class="airport-code">${esc(o.iata)}</span></div><h3>${esc(o.airport)}</h3><p>${esc(o.summary)}</p><div class="tender-role"><b>大福角色</b><span>${esc(o.daifuku_role)}</span></div>${moneyBlock}<div class="tender-next"><b>下一步</b><span>${esc(o.next_action)}</span></div><div class="tender-confidence">证据把握：${esc(o.confidence)}</div>${links(o.source_ids)}`;
+        const cls=o.result==='丢标'?'disputed':o.result==='完成'?'done':o.result==='中标'?'confirmed':'observed';
+        const moneyBlock=o.amount_m?`<div class="tender-money"><strong>US$${compactMoney(o.amount_m)}m</strong><small>原表口径：${esc(o.amount_basis||'未披露')}</small></div>`:'';
+        card.innerHTML=`<div class="tender-meta"><span>${esc(o.region||'')} · ${esc(o.country||'')} · ${esc(o.category||'')}</span><time>${esc(o.date||'日期未披露')}</time></div><div class="tender-heading"><span class="outcome-badge ${cls}">${esc(o.result)}</span><span class="airport-code">${esc(o.iata||'—')}</span></div><h3>${esc(o.airport||'')}</h3><p class="ledger-title">${esc(o.title||'')}</p><p>${esc(o.summary||'')}</p>${o.role?`<div class="tender-role"><b>大福角色 / 说明</b><span>${esc(o.role)}</span></div>`:''}${moneyBlock}${o.confidence?`<div class="tender-confidence">证据把握：${esc(o.confidence)}</div>`:''}${links(o.source_ids)}`;
+        if(o.project_id){const pr=data.projects.find(x=>x.id===o.project_id);if(pr){const b=document.createElement('button');b.type='button';b.className='award-detail-button';b.textContent='打开项目独立资料卡';b.addEventListener('click',()=>showProject(pr));card.append(b);}}
         return card;
       }));
     };
-    ['outcome-region','outcome-status','outcome-period'].forEach(id=>$(id).addEventListener('change',renderOutcomes));$('outcome-search').addEventListener('input',renderOutcomes);renderOutcomes();
+    ['ledger-result','ledger-region','ledger-period'].forEach(id=>$(id).addEventListener('change',renderLedger));
+    $('ledger-search').addEventListener('input',renderLedger);
+    renderLedger();
 
     const renderSources=()=>{
       const q=$('source-search').value.trim().toLocaleLowerCase(),status=$('source-filter').value;
