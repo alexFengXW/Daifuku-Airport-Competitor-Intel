@@ -44,6 +44,38 @@ TENDER = ("参与", "意向", "待核", "未决", "待补", "已截止", "待决
 AWARD = ("授标", "获标", "授予", "签约", "续约", "增拨", "批准", "中标", "选定")
 
 
+# 结果六分类：中标 / 完成 / 丢标 / 在招 / 待定标 / 存量在位。
+# 「在招」只留真在跑采购流程的包；「待定标」是已推荐、已开标、变更令待批或分包待核；
+# 「存量在位」是历史名录/档案证明大福曾在此机场，不构成机会。
+RESULT_ORDER = ["中标", "完成", "丢标", "在招", "待定标", "存量在位"]
+
+# 关键词规则会把「已推荐」「变更令待批」「总包已获标」误判成在招，按事件逐条裁定。
+OUTCOME_FIX = {
+    "O07": "待定标",   # MAC 委员会推荐授标，全委会决议未出
+    "O13": "重复",     # 与 O29 同为 PA1705，合并保留 O29
+    "O14": "待定标",   # 会议纪要草稿，变更令未批
+    "O16": "待定标",   # 2025 招标说明会已开，结果未见，按结果待补处理
+    "O19": "中标",     # ICM 安装合同已签，大福供设备
+    "O20": "待定标",   # 第 21 次变更令待委员会批准
+    "O22": "中标",     # Hensel Phelps 已获标，大福为 BHS 设计协助
+    "O23": "中标",     # Elliott 已获标，用大福倾斜式提取设备
+    "O24": "待定标",   # 市议会议案拟授予 Rapiscan，集成待定
+    "O28": "待定标",   # 单一来源意向已截止，等待授标
+    "O29": "中标",     # 董事会授权执行 PA1705，大福为最低标
+}
+
+# 阶段待核实项目的人工裁定：历史档案与在执行项目归「存量在位」，不占机会额度。
+PROJECT_FIX = {
+    "存量在位": [
+        "P10", "P17", "P47", "P48", "P49", "P51", "P52", "P63", "P74", "P107",
+        "P116", "P117", "P133", "P134", "P135",
+        "P79", "P80", "P81", "P82", "P83", "P84", "P85", "P90", "P91", "P93", "P94", "P95",
+    ],
+    "待定标": ["P59", "P71", "P106", "P121", "P122", "P124"],
+    "在招": [],
+}
+
+
 def outcome_result(text: str) -> str:
     if any(k in text for k in LOSS):
         return "丢标"
@@ -102,7 +134,12 @@ def main() -> None:
         kw.setdefault("outcome_id", "")
         rows.append({"id": f"L{seq:03d}", **kw})
 
+    dropped = 0
     for o in sorted(outcomes, key=lambda x: x["event_date"], reverse=True):
+        fixed = OUTCOME_FIX.get(o["id"])
+        if fixed == "重复":
+            dropped += 1
+            continue
         add(
             date=o["event_date"],
             year=year_of(o["event_date"]),
@@ -111,7 +148,7 @@ def main() -> None:
             country=o["country"],
             region=o["region"],
             category=o["category"],
-            result=outcome_result(o["outcome"]),
+            result=fixed or outcome_result(o["outcome"]),
             title=o["outcome"],
             summary=o["summary"],
             role=o["daifuku_role"],
@@ -151,11 +188,16 @@ def main() -> None:
             project_id=p["id"],
         )
 
-    # 未定标的线索仍保留在台账里，归入「在招」，保证不丢线索。
+    # 未定标的线索保留，但按证据强度分「在招」「待定标」「存量在位」，避免把历史档案当机会。
+    project_fix = {pid: bucket for bucket, ids in PROJECT_FIX.items() for pid in ids}
     leads = 0
     for p in projects:
         if p["stage"] != "阶段待核实":
             continue
+        bucket = project_fix.get(p["id"])
+        if not bucket:
+            print("  未裁定，按在招处理:", p["id"], p["iata"])
+            bucket = "在招"
         y = year_of(p["stage_asof"])
         near = covered.get(p["iata"], set())
         if y and any(abs(y - c) <= 1 for c in near):
@@ -170,8 +212,8 @@ def main() -> None:
             country=p["country"],
             region=p["region"],
             category=p["category"],
-            result="在招",
-            title="线索 · 阶段待核实",
+            result=bucket,
+            title={"在招": "线索 · 在招", "待定标": "线索 · 待定标", "存量在位": "在册 · 非机会"}[bucket],
             summary=p["scope"] or p["milestone"],
             role=p["caveat"] or "",
             amount_m=money_of(p["amount"]),
@@ -195,7 +237,7 @@ def main() -> None:
     )
     db.commit()
 
-    print(f"台账 {len(rows)} 条（outcome {len(outcomes)} + 项目 {len(rows)-len(outcomes)-leads} + 线索 {leads}），去重跳过 {skipped}")
+    print(f"台账 {len(rows)} 条（outcome {len(outcomes)-dropped} + 项目 {len(rows)-len(outcomes)+dropped-leads} + 线索 {leads}），去重跳过 {skipped}，合并重复 {dropped}")
     for r in db.execute("SELECT result, COUNT(*) FROM project_ledger GROUP BY 1 ORDER BY 2 DESC"):
         print("  ", r[0], r[1])
     # 再次入库前校验来源引用

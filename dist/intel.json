@@ -15859,33 +15859,6 @@
       "money_display": null
     },
     {
-      "id": "O13",
-      "event_date": "2025-06-05",
-      "updated_asof": "2026-12-07",
-      "airport": "Dallas Fort Worth International Airport",
-      "iata": "DFW",
-      "country": "美国",
-      "region": "北美",
-      "category": "PBB/GSE",
-      "outcome": "机场董事会拟批准授标；履约文本待核",
-      "summary": "DFW 董事会 PA1705 议案拟授权与 Daifuku Services America 签署五年 71 座登机桥及附属 GSE 维保合同；采购收七家报价，大福报价低于另六家。原文件的 CEO 批签及最终签署仍须追档。",
-      "daifuku_role": "Daifuku Services America：拟直接维保承包商",
-      "confidence": "中高（业主官方决议档案，最终合同待核）",
-      "next_action": "追正式会议纪要、合同生效和分包 ABBA Staffing。",
-      "source_ids": [
-        "S193"
-      ],
-      "amount_m": 29.991663,
-      "currency": "USD",
-      "amount_basis": "五年不超过额；不是年收入。",
-      "money_display": {
-        "usd_m": 29.99166,
-        "jpy_m": 4818.41,
-        "original_m": 29.991663,
-        "original_currency": "USD"
-      }
-    },
-    {
       "id": "O14",
       "event_date": "2026-10-28",
       "updated_asof": "2026-12-07",
@@ -16269,7 +16242,7 @@
       "region": "北美",
       "category": "PBB / GSE维护",
       "outcome": "业主董事会批准授权执行；签署合同待核",
-      "summary": "董事会资料支持PA1705由Daifuku Services America执行，五年、71座PBB及相关GSE，NTE US$29,991,663；未取到签署合同/NTP。",
+      "summary": "董事会资料支持PA1705由Daifuku Services America执行，五年、71座PBB及相关GSE，NTE US$29,991,663；未取到签署合同/NTP。 投标表 7 家报价：大福 $29,991,663 最低，Vanderlande $42,352,000 高出 41.2%，JSM $30,629,334 高 2.1%。",
       "daifuku_role": "业主董事会批准采购对象，不能据此推定签约、履约或收入。",
       "confidence": "高：授权对象与金额上限明确；中：签署与起算日期未知。",
       "next_action": "追DFW签署合同、NTP、选项期与付款记录。",
@@ -18983,7 +18956,7 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
+      "result": "待定标",
       "title": "机场董事会批准既有合同变更（纪要草稿）",
       "summary": "WCAA 2026-10-28 会议纪要草稿列决议 26-123：Daifuku Airport America 合同 2300444 的第 2 次修订和变更令 2、3，关联行李安检设备换装；原合同 2024 年已获批准。",
       "role": "Daifuku Airport America：既有设备换装合同承包方",
@@ -19143,7 +19116,7 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS/PBB OEM 备件",
-      "result": "在招",
+      "result": "待定标",
       "title": "意向单一来源通知已截止；Daifuku 供应商级授标待官方核验",
       "summary": "GOAA 发布 BHS/PBB OEM 原厂备件单一来源意向，附件含 Daifuku Services America 的 Daifuku BHS 备件说明。第三方 CLEATUS 状态页把整个采购批次标为 2026-11-03 授标，但没有列出供应商级结果；官方单独采购单尚未找到。",
       "role": "Daifuku 是被列明的 BHS 原厂备件候选供应商；是否签约及其金额尚未由官方授标文件确认。",
@@ -19234,7 +19207,7 @@
       "country": "爱尔兰",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
+      "result": "中标",
       "title": "总包披露大福设备用于行李提取更新",
       "summary": "Elliott 承包都柏林 T1 八阶段行李提取改造，2026-03 开始、预计 2029-01 完工；需安装八台 Daifuku 倾斜式提取转盘。Elliott 项目价值 €21.8m，不得当作 Daifuku 供货额。",
       "role": "Daifuku：转盘系统供货；Elliott：工程总包",
@@ -19256,7 +19229,7 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
+      "result": "中标",
       "title": "总包商获标清单列大福BHS设计协助；分包合同待核",
       "summary": "Hensel Phelps 2026-01 Airside D Bid Package 2 获标工作清单将 BHS Design Assist 列为 Daifuku Co. Ltd.。HCAA 2026-02 最终 GMP 合同对象仍是 Hensel Phelps。业主附件中的 Daifuku GMP 报价不是合同文件，不能当作获标金额。",
       "role": "Daifuku：被总包商获标工作清单列作BHS设计协助；直接分包文本、完整范围和价款未公开。Hensel Phelps：业主主合同总包。",
@@ -19304,7 +19277,7 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
+      "result": "待定标",
       "title": "参与采购说明会；未核投标或授标结果",
       "summary": "STL 行李系统运维招标首份答疑附件的 2025-10-15 说明会签到表列出 Daifuku 人员，同场另有 Vanderlande、Oshkosh AeroTech 等。到场不等于递交投标，更不等于中标。",
       "role": "Daifuku：到场参会，后续投标状态未知",
@@ -19348,7 +19321,7 @@
       "country": "澳大利亚",
       "region": "大洋洲",
       "category": "BHS",
-      "result": "在招",
+      "result": "待定标",
       "title": "市议会议案列明整合分包角色",
       "summary": "Geraldton 2025-08-26 议程为托运行李安检设备换装提议授予 Rapiscan，文件明确新安检设备与 BHS 集成必须由 Daifuku 实施，纳入主承包范围。Rapisc​an 整包 AUD1.94m 不能归给大福。",
       "role": "Daifuku：BHS 系统集成参与者；Rapiscan：招标主承包拟获方",
@@ -19462,32 +19435,10 @@
       "airport": "Dallas Fort Worth International Airport",
       "country": "美国",
       "region": "北美",
-      "category": "PBB/GSE",
-      "result": "在招",
-      "title": "机场董事会拟批准授标；履约文本待核",
-      "summary": "DFW 董事会 PA1705 议案拟授权与 Daifuku Services America 签署五年 71 座登机桥及附属 GSE 维保合同；采购收七家报价，大福报价低于另六家。原文件的 CEO 批签及最终签署仍须追档。",
-      "role": "Daifuku Services America：拟直接维保承包商",
-      "amount_m": 29.991663,
-      "amount_basis": "五年不超过额；不是年收入。",
-      "confidence": "中高（业主官方决议档案，最终合同待核）",
-      "source_ids": [
-        "S193"
-      ],
-      "project_id": "",
-      "outcome_id": "O13"
-    },
-    {
-      "id": "L023",
-      "date": "2025-06-05",
-      "year": 2025,
-      "iata": "DFW",
-      "airport": "Dallas Fort Worth International Airport",
-      "country": "美国",
-      "region": "北美",
       "category": "PBB / GSE维护",
-      "result": "在招",
+      "result": "中标",
       "title": "业主董事会批准授权执行；签署合同待核",
-      "summary": "董事会资料支持PA1705由Daifuku Services America执行，五年、71座PBB及相关GSE，NTE US$29,991,663；未取到签署合同/NTP。",
+      "summary": "董事会资料支持PA1705由Daifuku Services America执行，五年、71座PBB及相关GSE，NTE US$29,991,663；未取到签署合同/NTP。 投标表 7 家报价：大福 $29,991,663 最低，Vanderlande $42,352,000 高出 41.2%，JSM $30,629,334 高 2.1%。",
       "role": "业主董事会批准采购对象，不能据此推定签约、履约或收入。",
       "amount_m": 29.991663,
       "amount_basis": "五年PBB/GSE采购包NTE上限，非Daifuku确认收入。",
@@ -19499,7 +19450,7 @@
       "outcome_id": "O29"
     },
     {
-      "id": "L024",
+      "id": "L023",
       "date": "2025-05-20",
       "year": 2025,
       "iata": "SFO",
@@ -19521,7 +19472,7 @@
       "outcome_id": "O12"
     },
     {
-      "id": "L025",
+      "id": "L024",
       "date": "2025-05-16",
       "year": 2025,
       "iata": "PIT",
@@ -19529,7 +19480,7 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
+      "result": "待定标",
       "title": "业主委员会提出既有合同变更",
       "summary": "机场 2025-05-16 委员会议程要求批准 Daifuku 合同 4842 的第 21 次变更令，增 US$0.712m 后合同累计至 US$104.750m；当前仅见议程，最终会议通过与签章待核。",
       "role": "Daifuku：既有新航站楼 BHS 合同方",
@@ -19543,7 +19494,7 @@
       "outcome_id": "O20"
     },
     {
-      "id": "L026",
+      "id": "L025",
       "date": "2025-04-23",
       "year": 2025,
       "iata": "SNN",
@@ -19567,7 +19518,7 @@
       "outcome_id": "O06"
     },
     {
-      "id": "L027",
+      "id": "L026",
       "date": "2025-03-19",
       "year": 2025,
       "iata": "ORD",
@@ -19575,7 +19526,7 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
+      "result": "中标",
       "title": "安装承包商披露设备供应关系",
       "summary": "ICM 披露美航 T3 BHS 扩容安装合同约 US$12m，由 ICM 承包安装，Daifuku 提供新设备，包括输送机和行李提取设备。ICM 合同额不属于大福订单。",
       "role": "Daifuku：设备供应商；ICM：安装承包商",
@@ -19589,7 +19540,7 @@
       "outcome_id": "O19"
     },
     {
-      "id": "L028",
+      "id": "L027",
       "date": "2025-02-25",
       "year": 2025,
       "iata": "ELP",
@@ -19611,7 +19562,7 @@
       "outcome_id": "O09"
     },
     {
-      "id": "L029",
+      "id": "L028",
       "date": "2025",
       "year": 2025,
       "iata": "CMH",
@@ -19633,7 +19584,7 @@
       "outcome_id": "O21"
     },
     {
-      "id": "L030",
+      "id": "L029",
       "date": "2024-11",
       "year": 2024,
       "iata": "OOL",
@@ -19655,7 +19606,7 @@
       "outcome_id": "O10"
     },
     {
-      "id": "L031",
+      "id": "L030",
       "date": "2024-10-07",
       "year": 2024,
       "iata": "MSP",
@@ -19663,7 +19614,7 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS与公用PBB运维支持",
-      "result": "在招",
+      "result": "待定标",
       "title": "委员会推荐授标；全委会决议待补",
       "summary": "MAC运营、财务与行政委员会一致建议全委会将三年BHS/PBB维护与运营支持合同授予Daifuku，期限拟为2024-12至2027-11。当前记录是委员会推荐，不等同于本轮已取得最终全委会签署决议。 本条引用文件未列出大福合同总额。",
       "role": "Daifuku列为委员会推荐供应商",
@@ -19678,7 +19629,7 @@
       "outcome_id": "O07"
     },
     {
-      "id": "L032",
+      "id": "L031",
       "date": "2024-09-30",
       "year": 2024,
       "iata": "TSA",
@@ -19700,7 +19651,7 @@
       "outcome_id": "O31"
     },
     {
-      "id": "L033",
+      "id": "L032",
       "date": "2024-09-30",
       "year": 2024,
       "iata": "TSA",
@@ -19722,7 +19673,7 @@
       "outcome_id": "O36"
     },
     {
-      "id": "L034",
+      "id": "L033",
       "date": "2024-08",
       "year": 2024,
       "iata": "PHX",
@@ -19748,7 +19699,7 @@
       "outcome_id": "O01"
     },
     {
-      "id": "L035",
+      "id": "L034",
       "date": "2024-02",
       "year": 2024,
       "iata": "DCA",
@@ -19770,7 +19721,7 @@
       "outcome_id": "O08"
     },
     {
-      "id": "L036",
+      "id": "L035",
       "date": "2022-12-07",
       "year": 2022,
       "iata": "TSA",
@@ -19792,7 +19743,7 @@
       "outcome_id": "O32"
     },
     {
-      "id": "L037",
+      "id": "L036",
       "date": "2022-09-23",
       "year": 2022,
       "iata": "TSA",
@@ -19814,7 +19765,7 @@
       "outcome_id": "O40"
     },
     {
-      "id": "L038",
+      "id": "L037",
       "date": "2022-01-21",
       "year": 2022,
       "iata": "TSA",
@@ -19836,7 +19787,7 @@
       "outcome_id": "O33"
     },
     {
-      "id": "L039",
+      "id": "L038",
       "date": "2020-09-30",
       "year": 2020,
       "iata": "TSA",
@@ -19858,7 +19809,7 @@
       "outcome_id": "O34"
     },
     {
-      "id": "L040",
+      "id": "L039",
       "date": "2019-09-24",
       "year": 2019,
       "iata": "TSA",
@@ -19880,7 +19831,7 @@
       "outcome_id": "O35"
     },
     {
-      "id": "L041",
+      "id": "L040",
       "date": "2023-10",
       "year": 2023,
       "iata": "IAH",
@@ -19902,7 +19853,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L042",
+      "id": "L041",
       "date": "2020",
       "year": 2020,
       "iata": "MIA",
@@ -19924,7 +19875,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L043",
+      "id": "L042",
       "date": "2020",
       "year": 2020,
       "iata": "LGA",
@@ -19946,7 +19897,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L044",
+      "id": "L043",
       "date": "2023-10",
       "year": 2023,
       "iata": "DEN",
@@ -19969,7 +19920,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L045",
+      "id": "L044",
       "date": "2019",
       "year": 2019,
       "iata": "YYZ",
@@ -19991,7 +19942,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L046",
+      "id": "L045",
       "date": "2024",
       "year": 2024,
       "iata": "MEL",
@@ -20013,7 +19964,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L047",
+      "id": "L046",
       "date": "2018",
       "year": 2018,
       "iata": "BNE",
@@ -20035,7 +19986,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L048",
+      "id": "L047",
       "date": "2026-04",
       "year": 2026,
       "iata": "KIX",
@@ -20057,7 +20008,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L049",
+      "id": "L048",
       "date": "2018-11",
       "year": 2018,
       "iata": "CTS",
@@ -20079,7 +20030,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L050",
+      "id": "L049",
       "date": "2020",
       "year": 2020,
       "iata": "HND",
@@ -20102,7 +20053,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L051",
+      "id": "L050",
       "date": "2017",
       "year": 2017,
       "iata": "WUH",
@@ -20124,7 +20075,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L052",
+      "id": "L051",
       "date": "2019",
       "year": 2019,
       "iata": "KUL",
@@ -20146,7 +20097,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L053",
+      "id": "L052",
       "date": "2019",
       "year": 2019,
       "iata": "BRS",
@@ -20168,7 +20119,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L054",
+      "id": "L053",
       "date": "2021",
       "year": 2021,
       "iata": "ORY",
@@ -20190,7 +20141,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L055",
+      "id": "L054",
       "date": "2023-10",
       "year": 2023,
       "iata": "ATH",
@@ -20212,7 +20163,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L056",
+      "id": "L055",
       "date": "2023-09",
       "year": 2023,
       "iata": "MUC",
@@ -20234,7 +20185,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L057",
+      "id": "L056",
       "date": "2023-09",
       "year": 2023,
       "iata": "TPE",
@@ -20256,7 +20207,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L058",
+      "id": "L057",
       "date": "2022-11",
       "year": 2022,
       "iata": "EWR",
@@ -20278,7 +20229,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L059",
+      "id": "L058",
       "date": "2018",
       "year": 2018,
       "iata": "DAL",
@@ -20300,7 +20251,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L060",
+      "id": "L059",
       "date": "2018",
       "year": 2018,
       "iata": "MCO",
@@ -20322,7 +20273,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L061",
+      "id": "L060",
       "date": "2018",
       "year": 2018,
       "iata": "CLE",
@@ -20344,7 +20295,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L062",
+      "id": "L061",
       "date": "2020",
       "year": 2020,
       "iata": "DTW",
@@ -20366,7 +20317,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L063",
+      "id": "L062",
       "date": "2022",
       "year": 2022,
       "iata": "LGA",
@@ -20388,7 +20339,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L064",
+      "id": "L063",
       "date": "2019",
       "year": 2019,
       "iata": "MRS",
@@ -20410,7 +20361,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L065",
+      "id": "L064",
       "date": "2020",
       "year": 2020,
       "iata": "BES",
@@ -20432,7 +20383,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L066",
+      "id": "L065",
       "date": "2020",
       "year": 2020,
       "iata": "UIP",
@@ -20454,7 +20405,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L067",
+      "id": "L066",
       "date": "2017",
       "year": 2017,
       "iata": "CDG",
@@ -20476,7 +20427,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L068",
+      "id": "L067",
       "date": "2026-03",
       "year": 2026,
       "iata": "BSL",
@@ -20498,7 +20449,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L069",
+      "id": "L068",
       "date": "2022",
       "year": 2022,
       "iata": "TAO",
@@ -20520,7 +20471,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L070",
+      "id": "L069",
       "date": "2026-03",
       "year": 2026,
       "iata": "TFU",
@@ -20543,7 +20494,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L071",
+      "id": "L070",
       "date": "2022",
       "year": 2022,
       "iata": "CAN",
@@ -20565,7 +20516,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L072",
+      "id": "L071",
       "date": "2022",
       "year": 2022,
       "iata": "KMG",
@@ -20587,7 +20538,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L073",
+      "id": "L072",
       "date": "2026-11",
       "year": 2026,
       "iata": "OKA",
@@ -20609,7 +20560,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L074",
+      "id": "L073",
       "date": "2026-11",
       "year": 2026,
       "iata": "ITM",
@@ -20631,7 +20582,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L075",
+      "id": "L074",
       "date": "2026-11",
       "year": 2026,
       "iata": "FUK",
@@ -20653,7 +20604,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L076",
+      "id": "L075",
       "date": "2026-11",
       "year": 2026,
       "iata": "CTS",
@@ -20675,7 +20626,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L077",
+      "id": "L076",
       "date": "2020-01",
       "year": 2020,
       "iata": "PPP",
@@ -20697,7 +20648,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L078",
+      "id": "L077",
       "date": "2024",
       "year": 2024,
       "iata": "PDX",
@@ -20719,7 +20670,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L079",
+      "id": "L078",
       "date": "2019-01",
       "year": 2019,
       "iata": "GMP",
@@ -20741,7 +20692,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L080",
+      "id": "L079",
       "date": "2024",
       "year": 2024,
       "iata": "BRS",
@@ -20763,7 +20714,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L081",
+      "id": "L080",
       "date": "2020-07",
       "year": 2020,
       "iata": "ITM",
@@ -20785,7 +20736,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L082",
+      "id": "L081",
       "date": "2024-04",
       "year": 2024,
       "iata": "DTW",
@@ -20808,7 +20759,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L083",
+      "id": "L082",
       "date": "2017",
       "year": 2017,
       "iata": "MSP",
@@ -20831,7 +20782,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L084",
+      "id": "L083",
       "date": "2008",
       "year": 2008,
       "iata": "BNE",
@@ -20853,7 +20804,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L085",
+      "id": "L084",
       "date": "2014",
       "year": 2014,
       "iata": "RDU",
@@ -20875,7 +20826,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L086",
+      "id": "L085",
       "date": "2015",
       "year": 2015,
       "iata": "MKE",
@@ -20897,7 +20848,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L087",
+      "id": "L086",
       "date": "2013-11",
       "year": 2013,
       "iata": "RAK",
@@ -20919,7 +20870,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L088",
+      "id": "L087",
       "date": "2015-05",
       "year": 2015,
       "iata": "STN",
@@ -20941,7 +20892,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L089",
+      "id": "L088",
       "date": "2023",
       "year": 2023,
       "iata": "BHX",
@@ -20963,7 +20914,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L090",
+      "id": "L089",
       "date": "2016",
       "year": 2016,
       "iata": "LAX",
@@ -20986,7 +20937,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L091",
+      "id": "L090",
       "date": "2010-10",
       "year": 2010,
       "iata": "NBO",
@@ -21009,7 +20960,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L092",
+      "id": "L091",
       "date": "2014-02",
       "year": 2014,
       "iata": "ADD",
@@ -21032,7 +20983,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L093",
+      "id": "L092",
       "date": "2013-12",
       "year": 2013,
       "iata": "WAW",
@@ -21055,7 +21006,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L094",
+      "id": "L093",
       "date": "2014-09",
       "year": 2014,
       "iata": "KRK",
@@ -21078,7 +21029,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L095",
+      "id": "L094",
       "date": "2019",
       "year": 2019,
       "iata": "CMN",
@@ -21102,7 +21053,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L096",
+      "id": "L095",
       "date": "2011-07",
       "year": 2011,
       "iata": "HRG",
@@ -21125,7 +21076,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L097",
+      "id": "L096",
       "date": "2011-08",
       "year": 2011,
       "iata": "VVO",
@@ -21147,7 +21098,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L098",
+      "id": "L097",
       "date": "2012-10",
       "year": 2012,
       "iata": "AHA",
@@ -21169,7 +21120,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L099",
+      "id": "L098",
       "date": "2012-06",
       "year": 2012,
       "iata": "KMG",
@@ -21191,7 +21142,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L100",
+      "id": "L099",
       "date": "2014-09",
       "year": 2014,
       "iata": "ANC",
@@ -21214,7 +21165,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L101",
+      "id": "L100",
       "date": "2020-10",
       "year": 2020,
       "iata": "SAV",
@@ -21237,7 +21188,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L102",
+      "id": "L101",
       "date": "2013-10",
       "year": 2013,
       "iata": "TSN",
@@ -21259,7 +21210,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L103",
+      "id": "L102",
       "date": "2016-02",
       "year": 2016,
       "iata": "MOT",
@@ -21282,7 +21233,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L104",
+      "id": "L103",
       "date": "2020-06",
       "year": 2020,
       "iata": "RIX",
@@ -21304,7 +21255,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L105",
+      "id": "L104",
       "date": "2020-03",
       "year": 2020,
       "iata": "PUF",
@@ -21326,7 +21277,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L106",
+      "id": "L105",
       "date": "2024-08",
       "year": 2024,
       "iata": "PUF",
@@ -21348,7 +21299,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L107",
+      "id": "L106",
       "date": "2024-05",
       "year": 2024,
       "iata": "RNO",
@@ -21370,7 +21321,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L108",
+      "id": "L107",
       "date": "2018-01",
       "year": 2018,
       "iata": "PNS",
@@ -21393,7 +21344,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L109",
+      "id": "L108",
       "date": "2010-03-29",
       "year": 2010,
       "iata": "LGW",
@@ -21417,7 +21368,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L110",
+      "id": "L109",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "FRA",
@@ -21441,7 +21392,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L111",
+      "id": "L110",
       "date": "2009-12",
       "year": 2009,
       "iata": "KBP",
@@ -21464,7 +21415,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L112",
+      "id": "L111",
       "date": "2010-03-17",
       "year": 2010,
       "iata": "VOL",
@@ -21487,7 +21438,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L113",
+      "id": "L112",
       "date": "2010-10-20",
       "year": 2010,
       "iata": "DAR",
@@ -21510,7 +21461,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L114",
+      "id": "L113",
       "date": "2010-08-24",
       "year": 2010,
       "iata": "GVA",
@@ -21533,7 +21484,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L115",
+      "id": "L114",
       "date": "2018",
       "year": 2018,
       "iata": "MCO",
@@ -21555,7 +21506,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L116",
+      "id": "L115",
       "date": "日期未披露",
       "year": 0,
       "iata": "DTW",
@@ -21578,7 +21529,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L117",
+      "id": "L116",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "AKL",
@@ -21586,8 +21537,8 @@
       "country": "新西兰",
       "region": "大洋洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "顾问 Babbage 为大福的机场行李系统更新提供结构、机电、扫描与设计支持。",
       "role": "顾问网页不能代替业主验收或大福合同公告。",
       "amount_m": null,
@@ -21601,7 +21552,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L118",
+      "id": "L117",
       "date": "2020-02",
       "year": 2020,
       "iata": "LSI",
@@ -21609,8 +21560,8 @@
       "country": "英国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Standard 3 BHS 升级、集成 Smiths CTX9800Si，并提供维护支持。",
       "role": "本轮未核实实际完成和维保续约。",
       "amount_m": null,
@@ -21623,7 +21574,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L119",
+      "id": "L118",
       "date": "2026-08",
       "year": 2026,
       "iata": "CGN",
@@ -21631,8 +21582,8 @@
       "country": "德国",
       "region": "欧洲",
       "category": "旅客安检",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Scarabee 智慧安检通道部署。",
       "role": "具体航站楼与竣工数量待核实。",
       "amount_m": null,
@@ -21645,7 +21596,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L120",
+      "id": "L119",
       "date": "2026-08",
       "year": 2026,
       "iata": "NUE",
@@ -21653,8 +21604,8 @@
       "country": "德国",
       "region": "欧洲",
       "category": "旅客安检",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Scarabee 智慧安检通道部署。",
       "role": "具体航站楼与竣工数量待核实。",
       "amount_m": null,
@@ -21667,7 +21618,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L121",
+      "id": "L120",
       "date": "2026-08",
       "year": 2026,
       "iata": "FRA",
@@ -21675,8 +21626,8 @@
       "country": "德国",
       "region": "欧洲",
       "category": "旅客安检",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Scarabee 智慧安检通道参与项目。",
       "role": "具体航站楼与竣工数量待核实。",
       "amount_m": null,
@@ -21689,7 +21640,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L122",
+      "id": "L121",
       "date": "2024",
       "year": 2024,
       "iata": "LGW",
@@ -21697,8 +21648,8 @@
       "country": "英国",
       "region": "欧洲",
       "category": "旅客安检",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Scarabee 智慧安检通道安装项目。",
       "role": "27 条是两机场合计，不可全部算到 Gatwick；当前完成量待核实。",
       "amount_m": null,
@@ -21711,7 +21662,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L123",
+      "id": "L122",
       "date": "2024",
       "year": 2024,
       "iata": "EDI",
@@ -21719,8 +21670,8 @@
       "country": "英国",
       "region": "欧洲",
       "category": "旅客安检",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Scarabee 智慧安检通道安装项目。",
       "role": "27 条是两机场合计，不可全部算到 Edinburgh；当前完成量待核实。",
       "amount_m": null,
@@ -21733,7 +21684,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L124",
+      "id": "L123",
       "date": "2025-01",
       "year": 2025,
       "iata": "SMF",
@@ -21741,8 +21692,8 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "机场经理访谈确认大福为 T-B 行李系统 O&M 承包商，且有十年升级与维保协议；2024 现代化工程由 Brock 主承包、Redwood 电气施工。",
       "role": "升级总投资不是大福合同额；公开访谈未写十年协议起止日期。",
       "amount_m": null,
@@ -21755,7 +21706,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L125",
+      "id": "L124",
       "date": "2024",
       "year": 2024,
       "iata": "CPT",
@@ -21763,8 +21714,8 @@
       "country": "南非",
       "region": "非洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "待定标",
+      "title": "线索 · 待定标",
       "summary": "ACSA 2024 BHS 控制维保招标的设备表列 Daifuku Logan 与其他本地供应商的分拣控制。",
       "role": "采购招标对象是控制系统维修商，不能由设备表推定大福是该维保标中标者。",
       "amount_m": null,
@@ -21777,7 +21728,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L126",
+      "id": "L125",
       "date": "2018",
       "year": 2018,
       "iata": "NTE",
@@ -21785,8 +21736,8 @@
       "country": "法国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列南特。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21799,7 +21750,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L127",
+      "id": "L126",
       "date": "2018",
       "year": 2018,
       "iata": "MPL",
@@ -21807,8 +21758,8 @@
       "country": "法国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列蒙彼利埃。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21821,7 +21772,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L128",
+      "id": "L127",
       "date": "2018",
       "year": 2018,
       "iata": "TLS",
@@ -21829,8 +21780,8 @@
       "country": "法国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列图卢兹。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21843,7 +21794,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L129",
+      "id": "L128",
       "date": "2018",
       "year": 2018,
       "iata": "NCE",
@@ -21851,8 +21802,8 @@
       "country": "法国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列尼斯。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21865,7 +21816,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L130",
+      "id": "L129",
       "date": "2018",
       "year": 2018,
       "iata": "BOD",
@@ -21873,8 +21824,8 @@
       "country": "法国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列波尔多。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21887,7 +21838,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L131",
+      "id": "L130",
       "date": "2018",
       "year": 2018,
       "iata": "BVA",
@@ -21895,8 +21846,8 @@
       "country": "法国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列博韦。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21909,7 +21860,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L132",
+      "id": "L131",
       "date": "2018",
       "year": 2018,
       "iata": "SSH",
@@ -21917,8 +21868,8 @@
       "country": "埃及",
       "region": "非洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列沙姆沙伊赫。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21931,7 +21882,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L133",
+      "id": "L132",
       "date": "2018",
       "year": 2018,
       "iata": "CRL",
@@ -21939,8 +21890,8 @@
       "country": "比利时",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列沙勒罗瓦。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21953,7 +21904,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L134",
+      "id": "L133",
       "date": "2018",
       "year": 2018,
       "iata": "GVA",
@@ -21961,8 +21912,8 @@
       "country": "瑞士",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列日内瓦。",
       "role": "仅有企业提交的机场名，未见合同包、系统范围、验收日期。",
       "amount_m": null,
@@ -21975,7 +21926,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L135",
+      "id": "L134",
       "date": "2018",
       "year": 2018,
       "iata": "LHR",
@@ -21983,8 +21934,8 @@
       "country": "英国",
       "region": "欧洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列 Heathrow。",
       "role": "未见具体航站楼或合同包；不能把机场全部 BHS 算成大福。",
       "amount_m": null,
@@ -21997,7 +21948,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L136",
+      "id": "L135",
       "date": "2018",
       "year": 2018,
       "iata": "ATL",
@@ -22005,8 +21956,8 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 2018 主参考名单列 Atlanta。",
       "role": "名录只写城市；以 ATL 为近似机场定位，待项目合同复核。",
       "amount_m": null,
@@ -22019,7 +21970,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L137",
+      "id": "L136",
       "date": "2018",
       "year": 2018,
       "iata": "YUL",
@@ -22027,8 +21978,8 @@
       "country": "加拿大",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "PROAVIA 历史名录列 Montreal；Logan 律师事务所案例具体确认 Montréal-Trudeau 自动化行李系统项目。",
       "role": "法律代理案例未披露合同起止时间和当前维保；历史名录不等于目前在建。",
       "amount_m": null,
@@ -22042,7 +21993,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L138",
+      "id": "L137",
       "date": "2025-07",
       "year": 2025,
       "iata": "HNL",
@@ -22050,8 +22001,8 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "夏威夷州批准 Daifuku Services America 在机场设办公室、仓库与控制室，供机场 Inline BHS 运营维护。",
       "role": "地点和用途证据来自场地许可；它不披露运维服务合同金额，也不是新的 BHS 设备采购。",
       "amount_m": null,
@@ -22064,7 +22015,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L139",
+      "id": "L138",
       "date": "2025-07",
       "year": 2025,
       "iata": "ITO",
@@ -22072,8 +22023,8 @@
       "country": "美国",
       "region": "北美",
       "category": "综合",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "夏威夷州批准 Daifuku Services America 在机场使用航站楼空间，服务登机桥和行李处理系统维护。",
       "role": "许可支持其维护业务存在，但没有披露行李系统建设或服务合同总价。",
       "amount_m": null,
@@ -22086,7 +22037,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L140",
+      "id": "L139",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "FLL",
@@ -22094,8 +22045,8 @@
       "country": "美国",
       "region": "北美",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "待定标",
+      "title": "线索 · 待定标",
       "summary": "Big Dog县级投标附件自述为Daifuku America下级分包，负责T4 BHS采购安装；承包商项目页另载其协调TSA BHIS并与Whiting-Turner建设CBIS。",
       "role": "历史线索，不是近期获标。不同材料对CBIS与BHS合同链说法不一；金额是下级包上限而非Daifuku收入。",
       "amount_m": null,
@@ -22109,7 +22060,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L141",
+      "id": "L140",
       "date": "日期未披露",
       "year": 0,
       "iata": "ATZ",
@@ -22117,8 +22068,8 @@
       "country": "埃及",
       "region": "非洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Kemet项目档案称机场BHS来自Logan Teleflex；档案另列El Nasr for General Contractor (Allam Sons & partners)为主承包商、Egyptian Airports Company为业主。",
       "role": "Kemet自述资料证明当地项目线索，但其分工、金额与Logan/Daifuku的采购关系未有业主文件交叉核实。",
       "amount_m": null,
@@ -22132,7 +22083,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L142",
+      "id": "L141",
       "date": "日期未披露",
       "year": 0,
       "iata": "HBE",
@@ -22140,8 +22091,8 @@
       "country": "埃及",
       "region": "非洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Kemet项目档案列Logan Teleflex为行李处理系统来源；档案列Orascom Trading为主承包商、Egyptian Airports Company为业主。",
       "role": "Kemet资料只支持项目参与线索；Daifuku/Logan精确供货分工、合同边界和金额未由业主文件确认。",
       "amount_m": null,
@@ -22155,7 +22106,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L143",
+      "id": "L142",
       "date": "日期未披露",
       "year": 0,
       "iata": "HRG",
@@ -22163,8 +22114,8 @@
       "country": "埃及",
       "region": "非洲",
       "category": "BHS",
-      "result": "在招",
-      "title": "线索 · 阶段待核实",
+      "result": "存量在位",
+      "title": "在册 · 非机会",
       "summary": "Kemet资料列既有航站楼完整出港BHS（10个值机位）来自Logan Teleflex；还记载旧到达输送线移至Taba并在HRG安装替代线。",
       "role": "当地分包及主承包边界、日期与验收待机场/业主文件确认。",
       "amount_m": null,
