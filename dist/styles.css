@@ -107,6 +107,9 @@
 .sc-field select,.sc-field input{height:32px;padding:0 8px;border:1px solid #cfe0e5;border-radius:7px;background:#fff;font:inherit;font-size:.8rem;color:#123c4a;min-width:132px}
 .sc-search input{min-width:200px}
 .sc-field select:focus,.sc-field input:focus{outline:2px solid #b4e0e6;border-color:#7fc3cd}
+.sc-toggle .sc-check{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 12px;border:1px solid #cfe0e5;border-radius:7px;background:#fff;font-size:.8rem;color:#123c4a;cursor:pointer;white-space:nowrap}
+.sc-toggle .sc-check input{width:15px;height:15px;min-width:0;margin:0;accent-color:#007d8b;cursor:pointer}
+.sc-toggle .sc-check:hover{border-color:#7fc3cd;background:#f4fbfc}
 .sc-reset{height:32px;padding:0 14px;border:1px solid #cfe0e5;border-radius:7px;background:#eef7f9;color:#0b5a68;font-size:.8rem;cursor:pointer}
 .sc-reset:hover{background:#e2f0f4}
 .sc-bar{display:flex;justify-content:space-between;gap:12px;padding:9px 20px;font-size:.75rem;color:#41606d;background:#f7fbfc}
