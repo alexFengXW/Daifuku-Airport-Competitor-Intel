@@ -5764,13 +5764,13 @@
       "longitude": -97.0403,
       "category": "综合",
       "scope": "业主董事会资料将五年、71座PBB及相关GSE维保采购包授权Daifuku Services America执行。",
-      "stage": "阶段待核实",
-      "stage_asof": "2026-12-09",
-      "milestone": "2025-06-05业主董事会授权执行PA1705；未见最终签署合同文本。",
+      "stage": "已授标",
+      "stage_asof": "2025-06",
+      "milestone": "2025-06-05 董事会通过执行 PA1705（7 家投标中大福最低标）",
       "metric": "五年；71座PBB及相关GSE；采购上限NTE US$29.991663m。",
       "amount": "$29.991663m",
       "amount_basis": "DFW Board授权上限；不是Daifuku确认收入。",
-      "caveat": "董事会授权不能替代签署合同、NTP或收入确认。",
+      "caveat": "2025-06-05 董事会决议已授权执行 PA1705 且大福为最低标（$29,991,663 NTE），但公开资料无独立签署页或 NTP，金额仍为合同上限、不是收入确认；7 家投标报价见信号 T14。",
       "source_ids": [
         "S193"
       ],
@@ -10586,6 +10586,19 @@
       "next_action": "跟踪 ACSA 此次控制维修招标结果与 Daifuku Logan 原设备供应/维护协议。",
       "source_ids": [
         "S102"
+      ]
+    },
+    {
+      "id": "T14",
+      "event_date": "2026-12-10",
+      "priority": "中",
+      "status": "已确认",
+      "topic": "竞争格局",
+      "title": "DFW PA1705：7 家报价，大福最低，Vanderlande 高 41%",
+      "summary": "DFW PA1705 旅客登机桥维保（71 座 PBB + GSE，五年）共 7 家投标：Daifuku Services America $29,991,663（最低）；JSM Airport Services $30,629,334（+2.1%）；Oxford Airport Technical Services $33,959,523（+13.2%）；Oshkosh AeroTech $34,859,277（+16.2%）；PBP Services $35,132,398（+17.1%）；Real Network Services $38,998,054.87（+30.0%）；Vanderlande Industries $42,352,000（+41.2%）。价差结构说明 PBB 维保是价格敏感的服务标，不是设备标。",
+      "next_action": "把该价格梯度作为 PBB 维保类标的报价基准，用于后续北美服务标判断。",
+      "source_ids": [
+        "S193"
       ]
     }
   ],
