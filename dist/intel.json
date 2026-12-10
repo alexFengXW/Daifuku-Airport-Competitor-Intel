@@ -4229,6 +4229,23 @@
       "note": "本轮核对；后续按原公告更新 本轮复核2026-12-09：集团FY2025数据未更新；仍不可作为Airport/BHS利润率。"
     },
     {
+      "id": "S320",
+      "url": "https://apps.dfwairport.com/board/doc.php?docid=147537&date=Nov+14%2C+2024#page=3",
+      "title": "DFW 2024-11-14 董事会决议 2024-11-285（PBB 维保合同 7006844 变更令）",
+      "publisher": "DFW Airport Board",
+      "kind": "业主董事会文件",
+      "category": "机场项目",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "2024-11-14 董事会文件第 3 页，含决议与合同变更金额。"
+    },
+    {
       "id": "S33",
       "url": "https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6",
       "title": "FY2026 三季度业绩简报",
@@ -10410,6 +10427,17 @@
         "S281",
         "S282"
       ]
+    },
+    {
+      "id": "F21",
+      "group_key": "公司",
+      "label": "签约主体",
+      "value": "Elite Line Services, Inc. = Daifuku Services America",
+      "context": "DFW 董事会文件把 PBB 维保承包商记为「Elite Line Services, Inc., of Carrollton, Texas (Daifuku Services America Corporation)」，两者同一地址体系；对外合同署名可用 Elite Line Services。",
+      "asof": "2026-12-10",
+      "source_ids": [
+        "S320"
+      ]
     }
   ],
   "signals": [
@@ -16542,6 +16570,33 @@
         "original_m": 0.0122,
         "original_currency": "USD"
       }
+    },
+    {
+      "id": "O41",
+      "event_date": "2024-11-14",
+      "updated_asof": "2026-12-10",
+      "airport": "Dallas Fort Worth International Airport",
+      "iata": "DFW",
+      "country": "美国",
+      "region": "北美",
+      "category": "PBB/GSE 维保",
+      "outcome": "业主董事会批准既有维保合同变更令",
+      "summary": "批准把合同 7006844（旅客登机桥维保）增加不超过 US$5,527,803.60，修订后合同上限 US$31,215,709.86，完成日延至 2026-01-31；同次会议追认采购单 DFW6449（US$58,749.12）。承包商记为 Elite Line Services, Inc.（Carrollton, TX），括号注明 Daifuku Services America Corporation。该合同是 2025 年 PA1705（五年、NTE US$29,991,663）的前身。",
+      "daifuku_role": "Elite Line Services, Inc.（Daifuku Services America）：合同持有人",
+      "confidence": "高（业主董事会决议）",
+      "next_action": "核对 7006844 起算日与后续是否并入 PA1705",
+      "source_ids": [
+        "S320"
+      ],
+      "amount_m": 5.5278,
+      "currency": "USD",
+      "amount_basis": "本次增量上限；修订后合同上限 US$31.2157m",
+      "money_display": {
+        "usd_m": 5.5278,
+        "jpy_m": 888.087,
+        "original_m": 5.5278,
+        "original_currency": "USD"
+      }
     }
   ],
   "supplier_links": [
@@ -19585,6 +19640,28 @@
     },
     {
       "id": "L029",
+      "date": "2024-11-14",
+      "year": 2024,
+      "iata": "DFW",
+      "airport": "Dallas Fort Worth International Airport",
+      "country": "美国",
+      "region": "北美",
+      "category": "PBB/GSE 维保",
+      "result": "中标",
+      "title": "业主董事会批准既有维保合同变更令",
+      "summary": "批准把合同 7006844（旅客登机桥维保）增加不超过 US$5,527,803.60，修订后合同上限 US$31,215,709.86，完成日延至 2026-01-31；同次会议追认采购单 DFW6449（US$58,749.12）。承包商记为 Elite Line Services, Inc.（Carrollton, TX），括号注明 Daifuku Services America Corporation。该合同是 2025 年 PA1705（五年、NTE US$29,991,663）的前身。",
+      "role": "Elite Line Services, Inc.（Daifuku Services America）：合同持有人",
+      "amount_m": 5.5278,
+      "amount_basis": "本次增量上限；修订后合同上限 US$31.2157m",
+      "confidence": "高（业主董事会决议）",
+      "source_ids": [
+        "S320"
+      ],
+      "project_id": "",
+      "outcome_id": "O41"
+    },
+    {
+      "id": "L030",
       "date": "2024-11",
       "year": 2024,
       "iata": "OOL",
@@ -19606,7 +19683,7 @@
       "outcome_id": "O10"
     },
     {
-      "id": "L030",
+      "id": "L031",
       "date": "2024-10-07",
       "year": 2024,
       "iata": "MSP",
@@ -19629,7 +19706,7 @@
       "outcome_id": "O07"
     },
     {
-      "id": "L031",
+      "id": "L032",
       "date": "2024-09-30",
       "year": 2024,
       "iata": "TSA",
@@ -19651,7 +19728,7 @@
       "outcome_id": "O31"
     },
     {
-      "id": "L032",
+      "id": "L033",
       "date": "2024-09-30",
       "year": 2024,
       "iata": "TSA",
@@ -19673,7 +19750,7 @@
       "outcome_id": "O36"
     },
     {
-      "id": "L033",
+      "id": "L034",
       "date": "2024-08",
       "year": 2024,
       "iata": "PHX",
@@ -19699,7 +19776,7 @@
       "outcome_id": "O01"
     },
     {
-      "id": "L034",
+      "id": "L035",
       "date": "2024-02",
       "year": 2024,
       "iata": "DCA",
@@ -19721,7 +19798,7 @@
       "outcome_id": "O08"
     },
     {
-      "id": "L035",
+      "id": "L036",
       "date": "2022-12-07",
       "year": 2022,
       "iata": "TSA",
@@ -19743,7 +19820,7 @@
       "outcome_id": "O32"
     },
     {
-      "id": "L036",
+      "id": "L037",
       "date": "2022-09-23",
       "year": 2022,
       "iata": "TSA",
@@ -19765,7 +19842,7 @@
       "outcome_id": "O40"
     },
     {
-      "id": "L037",
+      "id": "L038",
       "date": "2022-01-21",
       "year": 2022,
       "iata": "TSA",
@@ -19787,7 +19864,7 @@
       "outcome_id": "O33"
     },
     {
-      "id": "L038",
+      "id": "L039",
       "date": "2020-09-30",
       "year": 2020,
       "iata": "TSA",
@@ -19809,7 +19886,7 @@
       "outcome_id": "O34"
     },
     {
-      "id": "L039",
+      "id": "L040",
       "date": "2019-09-24",
       "year": 2019,
       "iata": "TSA",
@@ -19831,7 +19908,7 @@
       "outcome_id": "O35"
     },
     {
-      "id": "L040",
+      "id": "L041",
       "date": "2023-10",
       "year": 2023,
       "iata": "IAH",
@@ -19853,7 +19930,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L041",
+      "id": "L042",
       "date": "2020",
       "year": 2020,
       "iata": "MIA",
@@ -19875,7 +19952,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L042",
+      "id": "L043",
       "date": "2020",
       "year": 2020,
       "iata": "LGA",
@@ -19897,7 +19974,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L043",
+      "id": "L044",
       "date": "2023-10",
       "year": 2023,
       "iata": "DEN",
@@ -19920,7 +19997,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L044",
+      "id": "L045",
       "date": "2019",
       "year": 2019,
       "iata": "YYZ",
@@ -19942,7 +20019,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L045",
+      "id": "L046",
       "date": "2024",
       "year": 2024,
       "iata": "MEL",
@@ -19964,7 +20041,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L046",
+      "id": "L047",
       "date": "2018",
       "year": 2018,
       "iata": "BNE",
@@ -19986,7 +20063,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L047",
+      "id": "L048",
       "date": "2026-04",
       "year": 2026,
       "iata": "KIX",
@@ -20008,7 +20085,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L048",
+      "id": "L049",
       "date": "2018-11",
       "year": 2018,
       "iata": "CTS",
@@ -20030,7 +20107,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L049",
+      "id": "L050",
       "date": "2020",
       "year": 2020,
       "iata": "HND",
@@ -20053,7 +20130,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L050",
+      "id": "L051",
       "date": "2017",
       "year": 2017,
       "iata": "WUH",
@@ -20075,7 +20152,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L051",
+      "id": "L052",
       "date": "2019",
       "year": 2019,
       "iata": "KUL",
@@ -20097,7 +20174,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L052",
+      "id": "L053",
       "date": "2019",
       "year": 2019,
       "iata": "BRS",
@@ -20119,7 +20196,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L053",
+      "id": "L054",
       "date": "2021",
       "year": 2021,
       "iata": "ORY",
@@ -20141,7 +20218,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L054",
+      "id": "L055",
       "date": "2023-10",
       "year": 2023,
       "iata": "ATH",
@@ -20163,7 +20240,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L055",
+      "id": "L056",
       "date": "2023-09",
       "year": 2023,
       "iata": "MUC",
@@ -20185,7 +20262,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L056",
+      "id": "L057",
       "date": "2023-09",
       "year": 2023,
       "iata": "TPE",
@@ -20207,7 +20284,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L057",
+      "id": "L058",
       "date": "2022-11",
       "year": 2022,
       "iata": "EWR",
@@ -20229,7 +20306,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L058",
+      "id": "L059",
       "date": "2018",
       "year": 2018,
       "iata": "DAL",
@@ -20251,7 +20328,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L059",
+      "id": "L060",
       "date": "2018",
       "year": 2018,
       "iata": "MCO",
@@ -20273,7 +20350,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L060",
+      "id": "L061",
       "date": "2018",
       "year": 2018,
       "iata": "CLE",
@@ -20295,7 +20372,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L061",
+      "id": "L062",
       "date": "2020",
       "year": 2020,
       "iata": "DTW",
@@ -20317,7 +20394,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L062",
+      "id": "L063",
       "date": "2022",
       "year": 2022,
       "iata": "LGA",
@@ -20339,7 +20416,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L063",
+      "id": "L064",
       "date": "2019",
       "year": 2019,
       "iata": "MRS",
@@ -20361,7 +20438,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L064",
+      "id": "L065",
       "date": "2020",
       "year": 2020,
       "iata": "BES",
@@ -20383,7 +20460,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L065",
+      "id": "L066",
       "date": "2020",
       "year": 2020,
       "iata": "UIP",
@@ -20405,7 +20482,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L066",
+      "id": "L067",
       "date": "2017",
       "year": 2017,
       "iata": "CDG",
@@ -20427,7 +20504,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L067",
+      "id": "L068",
       "date": "2026-03",
       "year": 2026,
       "iata": "BSL",
@@ -20449,7 +20526,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L068",
+      "id": "L069",
       "date": "2022",
       "year": 2022,
       "iata": "TAO",
@@ -20471,7 +20548,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L069",
+      "id": "L070",
       "date": "2026-03",
       "year": 2026,
       "iata": "TFU",
@@ -20494,7 +20571,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L070",
+      "id": "L071",
       "date": "2022",
       "year": 2022,
       "iata": "CAN",
@@ -20516,7 +20593,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L071",
+      "id": "L072",
       "date": "2022",
       "year": 2022,
       "iata": "KMG",
@@ -20538,7 +20615,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L072",
+      "id": "L073",
       "date": "2026-11",
       "year": 2026,
       "iata": "OKA",
@@ -20560,7 +20637,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L073",
+      "id": "L074",
       "date": "2026-11",
       "year": 2026,
       "iata": "ITM",
@@ -20582,7 +20659,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L074",
+      "id": "L075",
       "date": "2026-11",
       "year": 2026,
       "iata": "FUK",
@@ -20604,7 +20681,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L075",
+      "id": "L076",
       "date": "2026-11",
       "year": 2026,
       "iata": "CTS",
@@ -20626,7 +20703,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L076",
+      "id": "L077",
       "date": "2020-01",
       "year": 2020,
       "iata": "PPP",
@@ -20648,7 +20725,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L077",
+      "id": "L078",
       "date": "2024",
       "year": 2024,
       "iata": "PDX",
@@ -20670,7 +20747,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L078",
+      "id": "L079",
       "date": "2019-01",
       "year": 2019,
       "iata": "GMP",
@@ -20692,7 +20769,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L079",
+      "id": "L080",
       "date": "2024",
       "year": 2024,
       "iata": "BRS",
@@ -20714,7 +20791,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L080",
+      "id": "L081",
       "date": "2020-07",
       "year": 2020,
       "iata": "ITM",
@@ -20736,7 +20813,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L081",
+      "id": "L082",
       "date": "2024-04",
       "year": 2024,
       "iata": "DTW",
@@ -20759,7 +20836,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L082",
+      "id": "L083",
       "date": "2017",
       "year": 2017,
       "iata": "MSP",
@@ -20782,7 +20859,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L083",
+      "id": "L084",
       "date": "2008",
       "year": 2008,
       "iata": "BNE",
@@ -20804,7 +20881,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L084",
+      "id": "L085",
       "date": "2014",
       "year": 2014,
       "iata": "RDU",
@@ -20826,7 +20903,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L085",
+      "id": "L086",
       "date": "2015",
       "year": 2015,
       "iata": "MKE",
@@ -20848,7 +20925,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L086",
+      "id": "L087",
       "date": "2013-11",
       "year": 2013,
       "iata": "RAK",
@@ -20870,7 +20947,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L087",
+      "id": "L088",
       "date": "2015-05",
       "year": 2015,
       "iata": "STN",
@@ -20892,7 +20969,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L088",
+      "id": "L089",
       "date": "2023",
       "year": 2023,
       "iata": "BHX",
@@ -20914,7 +20991,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L089",
+      "id": "L090",
       "date": "2016",
       "year": 2016,
       "iata": "LAX",
@@ -20937,7 +21014,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L090",
+      "id": "L091",
       "date": "2010-10",
       "year": 2010,
       "iata": "NBO",
@@ -20960,7 +21037,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L091",
+      "id": "L092",
       "date": "2014-02",
       "year": 2014,
       "iata": "ADD",
@@ -20983,7 +21060,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L092",
+      "id": "L093",
       "date": "2013-12",
       "year": 2013,
       "iata": "WAW",
@@ -21006,7 +21083,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L093",
+      "id": "L094",
       "date": "2014-09",
       "year": 2014,
       "iata": "KRK",
@@ -21029,7 +21106,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L094",
+      "id": "L095",
       "date": "2019",
       "year": 2019,
       "iata": "CMN",
@@ -21053,7 +21130,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L095",
+      "id": "L096",
       "date": "2011-07",
       "year": 2011,
       "iata": "HRG",
@@ -21076,7 +21153,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L096",
+      "id": "L097",
       "date": "2011-08",
       "year": 2011,
       "iata": "VVO",
@@ -21098,7 +21175,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L097",
+      "id": "L098",
       "date": "2012-10",
       "year": 2012,
       "iata": "AHA",
@@ -21120,7 +21197,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L098",
+      "id": "L099",
       "date": "2012-06",
       "year": 2012,
       "iata": "KMG",
@@ -21142,7 +21219,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L099",
+      "id": "L100",
       "date": "2014-09",
       "year": 2014,
       "iata": "ANC",
@@ -21165,7 +21242,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L100",
+      "id": "L101",
       "date": "2020-10",
       "year": 2020,
       "iata": "SAV",
@@ -21188,7 +21265,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L101",
+      "id": "L102",
       "date": "2013-10",
       "year": 2013,
       "iata": "TSN",
@@ -21210,7 +21287,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L102",
+      "id": "L103",
       "date": "2016-02",
       "year": 2016,
       "iata": "MOT",
@@ -21233,7 +21310,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L103",
+      "id": "L104",
       "date": "2020-06",
       "year": 2020,
       "iata": "RIX",
@@ -21255,7 +21332,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L104",
+      "id": "L105",
       "date": "2020-03",
       "year": 2020,
       "iata": "PUF",
@@ -21277,7 +21354,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L105",
+      "id": "L106",
       "date": "2024-08",
       "year": 2024,
       "iata": "PUF",
@@ -21299,7 +21376,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L106",
+      "id": "L107",
       "date": "2024-05",
       "year": 2024,
       "iata": "RNO",
@@ -21321,7 +21398,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L107",
+      "id": "L108",
       "date": "2018-01",
       "year": 2018,
       "iata": "PNS",
@@ -21344,7 +21421,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L108",
+      "id": "L109",
       "date": "2010-03-29",
       "year": 2010,
       "iata": "LGW",
@@ -21368,7 +21445,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L109",
+      "id": "L110",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "FRA",
@@ -21392,7 +21469,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L110",
+      "id": "L111",
       "date": "2009-12",
       "year": 2009,
       "iata": "KBP",
@@ -21415,7 +21492,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L111",
+      "id": "L112",
       "date": "2010-03-17",
       "year": 2010,
       "iata": "VOL",
@@ -21438,7 +21515,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L112",
+      "id": "L113",
       "date": "2010-10-20",
       "year": 2010,
       "iata": "DAR",
@@ -21461,7 +21538,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L113",
+      "id": "L114",
       "date": "2010-08-24",
       "year": 2010,
       "iata": "GVA",
@@ -21484,7 +21561,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L114",
+      "id": "L115",
       "date": "2018",
       "year": 2018,
       "iata": "MCO",
@@ -21506,7 +21583,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L115",
+      "id": "L116",
       "date": "日期未披露",
       "year": 0,
       "iata": "DTW",
@@ -21529,7 +21606,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L116",
+      "id": "L117",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "AKL",
@@ -21552,7 +21629,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L117",
+      "id": "L118",
       "date": "2020-02",
       "year": 2020,
       "iata": "LSI",
@@ -21574,7 +21651,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L118",
+      "id": "L119",
       "date": "2026-08",
       "year": 2026,
       "iata": "CGN",
@@ -21596,7 +21673,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L119",
+      "id": "L120",
       "date": "2026-08",
       "year": 2026,
       "iata": "NUE",
@@ -21618,7 +21695,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L120",
+      "id": "L121",
       "date": "2026-08",
       "year": 2026,
       "iata": "FRA",
@@ -21640,7 +21717,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L121",
+      "id": "L122",
       "date": "2024",
       "year": 2024,
       "iata": "LGW",
@@ -21662,7 +21739,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L122",
+      "id": "L123",
       "date": "2024",
       "year": 2024,
       "iata": "EDI",
@@ -21684,7 +21761,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L123",
+      "id": "L124",
       "date": "2025-01",
       "year": 2025,
       "iata": "SMF",
@@ -21706,7 +21783,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L124",
+      "id": "L125",
       "date": "2024",
       "year": 2024,
       "iata": "CPT",
@@ -21728,7 +21805,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L125",
+      "id": "L126",
       "date": "2018",
       "year": 2018,
       "iata": "NTE",
@@ -21750,7 +21827,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L126",
+      "id": "L127",
       "date": "2018",
       "year": 2018,
       "iata": "MPL",
@@ -21772,7 +21849,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L127",
+      "id": "L128",
       "date": "2018",
       "year": 2018,
       "iata": "TLS",
@@ -21794,7 +21871,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L128",
+      "id": "L129",
       "date": "2018",
       "year": 2018,
       "iata": "NCE",
@@ -21816,7 +21893,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L129",
+      "id": "L130",
       "date": "2018",
       "year": 2018,
       "iata": "BOD",
@@ -21838,7 +21915,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L130",
+      "id": "L131",
       "date": "2018",
       "year": 2018,
       "iata": "BVA",
@@ -21860,7 +21937,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L131",
+      "id": "L132",
       "date": "2018",
       "year": 2018,
       "iata": "SSH",
@@ -21882,7 +21959,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L132",
+      "id": "L133",
       "date": "2018",
       "year": 2018,
       "iata": "CRL",
@@ -21904,7 +21981,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L133",
+      "id": "L134",
       "date": "2018",
       "year": 2018,
       "iata": "GVA",
@@ -21926,7 +22003,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L134",
+      "id": "L135",
       "date": "2018",
       "year": 2018,
       "iata": "LHR",
@@ -21948,7 +22025,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L135",
+      "id": "L136",
       "date": "2018",
       "year": 2018,
       "iata": "ATL",
@@ -21970,7 +22047,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L136",
+      "id": "L137",
       "date": "2018",
       "year": 2018,
       "iata": "YUL",
@@ -21993,7 +22070,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L137",
+      "id": "L138",
       "date": "2025-07",
       "year": 2025,
       "iata": "HNL",
@@ -22015,7 +22092,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L138",
+      "id": "L139",
       "date": "2025-07",
       "year": 2025,
       "iata": "ITO",
@@ -22037,7 +22114,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L139",
+      "id": "L140",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "FLL",
@@ -22060,7 +22137,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L140",
+      "id": "L141",
       "date": "日期未披露",
       "year": 0,
       "iata": "ATZ",
@@ -22083,7 +22160,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L141",
+      "id": "L142",
       "date": "日期未披露",
       "year": 0,
       "iata": "HBE",
@@ -22106,7 +22183,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L142",
+      "id": "L143",
       "date": "日期未披露",
       "year": 0,
       "iata": "HRG",
