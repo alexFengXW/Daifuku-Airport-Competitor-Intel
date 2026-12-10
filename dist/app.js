@@ -20,6 +20,15 @@
   const fxNote = () => `按 ${esc(data.fx.asof)} 欧洲央行参考汇率换算：US$1 ≈ ¥${Number(data.fx.usd_jpy).toFixed(2)}；只作展示，不代表历史交易汇率。`;
   const money = p => p.money_display ? `<strong class="money-main">US$${compactMoney(p.money_display.usd_m)}m${p.money_display.qualifier}</strong><small class="money-secondary">≈ ¥${compactMoney(p.money_display.jpy_m)}m${p.money_display.qualifier} · ${esc(fxNote())}</small><p>${esc(p.amount_basis)}</p>` : '';
   const partnerMoney = p => p.money_display ? `<div class="partner-amount"><strong>US$${compactMoney(p.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(p.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(p.amount_basis)}</small></div>` : '';
+  // 签约别名判定：供应商表与账本共用，必须定义在模块作用域，放到 tracking() 里会让首页渲染直接报 ReferenceError。
+  const isAlias = name => {
+    const v = String(name || '').toLowerCase();
+    if (!v) return false;
+    return (data.entity_aliases || []).some(a => {
+      const key = String(a.alias || '').toLowerCase();
+      return key && v.includes(key.slice(0, Math.max(4, key.length - 2)));
+    });
+  };
 
   function reportMenu(id, anchor) {
     const s=source(id);if(!s)return;
@@ -476,8 +485,6 @@
     if($('alias-block')){
       $('alias-block').innerHTML=aliases.length?`<h3>签约主体与别名</h3><p class="alias-intro">大福并不总用「Daifuku」签约。检索合同足迹时必须按下表扩词，否则会漏掉整段历史。</p><div class="alias-grid">${aliases.map(a=>`<article class="alias-card"><div class="alias-head"><b>${esc(a.alias)}</b><span class="alias-type">${esc(a.alias_type||'别名')}</span></div><p>${esc(a.canonical)}</p><small>${esc(a.jurisdiction||'')}${a.note?` · ${esc(a.note)}`:''}</small>${links(a.source_ids)}</article>`).join('')}</div>`:'';
     }
-    const aliasNames=aliases.map(a=>String(a.alias||'').toLowerCase());
-    const isAlias=n=>{const v=String(n||'').toLowerCase();return aliasNames.some(a=>a&&v.includes(a.slice(0,Math.max(4,a.length-2))));};
     const ledger=data.project_ledger||[];
     const countResult=r=>ledger.filter(x=>x.result===r).length;
     $('ledger-won').textContent=countResult('中标');
