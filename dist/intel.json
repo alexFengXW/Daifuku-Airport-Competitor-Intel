@@ -4280,6 +4280,74 @@
       "note": "用于核对大福系签约主体与品牌名。"
     },
     {
+      "id": "S324",
+      "url": "https://scctv-portals-pos.s3.us-west-2.amazonaws.com/attachments/2026/3558/2026_06_04_AM_04_Presentation_Fort-Hill.pdf",
+      "title": "SEA 2026-06-04 审计委员会：BOP 成本看板（SC/CM - Daifuku US$209.3m）",
+      "publisher": "Port of Seattle",
+      "kind": "审计委员会演示",
+      "category": "机场项目",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 60,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "Baggage Optimization Program 成本看板：SC/CM - Daifuku 已列值 US$209,318,708.05，占 MACC 总额 US$432,799,192.36 的 48.4%；同表 Hensel Phelps US$90,983,032.63、VECA US$97,445,008.36、Bid Subs US$9,606,353.00。"
+    },
+    {
+      "id": "S325",
+      "url": "https://scctv-portals-pos.s3.us-west-2.amazonaws.com/attachments/2019/1845/08%20Checked%20Baggage%20Optimization-Audit%20Report%202019-08.pdf",
+      "title": "SEA 2019-06 内部审计：Checked Baggage Optimization（Webb FAT 未达标）",
+      "publisher": "Port of Seattle",
+      "kind": "内部审计报告",
+      "category": "机场项目",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 60,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "PCL 分包 Jervis B. Webb（Daifuku 子公司）做 BHS 输送机设计与工程；2018-08-27 至 31 在 Webb 密歇根总部做工厂验收，多项设计/性能指标未达；港方拟按 US$3,243/日（实质性完工后）与 US$1,016/日（实体完工后）追索违约金，四到六个月延误对应 US$545,000–801,000。"
+    },
+    {
+      "id": "S326",
+      "url": "https://scctv-portals-pos.s3.us-west-2.amazonaws.com/attachments/2025/3169/2025_11_18_RM_8c_Attachment_Onsite-Daifuku-Baggage-Controls-Technician-01.pdf",
+      "title": "SEA CPO-6 竞争豁免备忘录 2025-010（Daifuku 驻场控制系统支持）",
+      "publisher": "Port of Seattle",
+      "kind": "采购豁免文件",
+      "category": "机场项目",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 60,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "请求单一来源豁免，授权港方与 Daifuku Services America Corporation 签约，派驻 Daifuku 控制系统工程师支持 BHS 改造、控制性能与航空维护团队；豁免有效期五年或上下层控制系统更换为止。背景写明 BOP 一期、二期的上下层控制均经竞争性招标选中大福。"
+    },
+    {
+      "id": "S327",
+      "url": "https://scctv-portals-pos.s3.us-west-2.amazonaws.com/attachments/2025/3169/2025_11_18_RM_8c_Attachment_Onsite-Daifuku-Baggage-Controls-Technician-02.pdf",
+      "title": "SEA 大福报价书 Proposal No. 24-04212（2025-09-15 Rev.2）",
+      "publisher": "Port of Seattle",
+      "kind": "供应商报价文件",
+      "category": "机场项目",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 60,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "抬头为 Daifuku Airport America Corporation（30100 Cabot Drive, Novi, MI），致港方机械系统经理 Doug Sinclair，主题 SEA BHS Operations Support；Rev.2 更新了人工费率与选项 4、5 的报价，原始报价提交于 2024 年 8 月。"
+    },
+    {
       "id": "S33",
       "url": "https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6",
       "title": "FY2026 三季度业绩简报",
@@ -10483,6 +10551,28 @@
       "source_ids": [
         "S84"
       ]
+    },
+    {
+      "id": "F23",
+      "group_key": "项目",
+      "label": "SEA 分包合同额",
+      "value": "BOP：SC/CM - Daifuku US$209.3m",
+      "context": "西雅图港 2026-06-04 审计委员会成本看板列示 SC/CM - Daifuku 已列值 US$209,318,708.05；同一 MACC 总额 US$432,799,192.36（Hensel Phelps US$90.98m、VECA US$97.45m、Bid Subs US$9.61m）。这是大福在 SEA 的分包合同额，不是项目总投资，也不能与 Hensel Phelps 总包额相加。",
+      "asof": "2026-12-10",
+      "source_ids": [
+        "S324"
+      ]
+    },
+    {
+      "id": "F24",
+      "group_key": "投标行为",
+      "label": "在美控制运维合同的获取方式",
+      "value": "多为单一来源竞争豁免，而非公开投标",
+      "context": "SEA 2025-11-18 以 RCW 39.04.280 竞争豁免（CPO-6 2025-010）授权与 Daifuku Services America 签 3+2 年驻场控制工程师协议（NTE US$3.4m）；PIT 的 BHS 合同 #4842（US$104.7m）亦未见公开竞价。因此大福在美国大机场的控制系统类合同，公开投标表本就稀少，检索应优先看委员会授权议案与审计成本表。",
+      "asof": "2026-12-10",
+      "source_ids": [
+        "S326"
+      ]
     }
   ],
   "signals": [
@@ -10685,6 +10775,19 @@
       "next_action": "把这套「投标期沟通禁令」纳入竞品行为库：大福在美运维项目由本地现场经理主导，失标后倾向走抗议+诉讼，可作为其在其他机场同类 RFP 的行为预判",
       "source_ids": [
         "S84"
+      ]
+    },
+    {
+      "id": "T16",
+      "event_date": "2019-06-28",
+      "priority": "中",
+      "status": "跟进中",
+      "topic": "履约风险",
+      "title": "SEA 2019 年 CBO 审计：Webb 工厂验收未达标，港方拟索赔 54.5–80.1 万美元",
+      "summary": "西雅图港 2019-06 内部审计披露：Checked Baggage Optimization 项目由 PCL 总包，PCL 把 BHS 输送机设计与工程分包给 Jervis B. Webb（大福子公司）。2018-08-27 至 31 在 Webb 密歇根总部做工厂验收（FAT），多项设计与性能指标未达，港方据此评估按 US$3,243/日、US$1,016/日追索违约金，四到六个月延误对应 US$545,000–801,000。这条说明大福在 SEA 的履约历史并非无瑕疵，可作为其交付能力的反向证据。",
+      "next_action": "查该违约金是否实际追索、后续 FAT 复测结果，以及 BOP3 是否沿用同一分包安排",
+      "source_ids": [
+        "S325"
       ]
     }
   ],
@@ -15675,7 +15778,7 @@
     {
       "id": "O02",
       "event_date": "2025-07",
-      "updated_asof": "2026-12-07",
+      "updated_asof": "2026-12-10",
       "airport": "Seattle-Tacoma International Airport",
       "iata": "SEA",
       "country": "美国",
@@ -15684,18 +15787,24 @@
       "outcome": "厂商公告获标；业主总包已确认",
       "summary": "Daifuku于2025年7月公告称获得BOP3 BHS合同。Port of Seattle公开的是Hensel Phelps GC/CM总包，现未见业主公开Daifuku分包合同和金额。 大福BHS合同额未公开；不能把Port of Seattle的GC/CM总包金额算给大福。",
       "daifuku_role": "Daifuku自述中标；Hensel Phelps为总包/GC-CM",
-      "confidence": "中（厂商直接公告，缺业主/总包签约文本）",
-      "next_action": "跟踪Port采购、董事会文件及Hensel Phelps分包披露，确认合同额、范围、进度和验收。",
+      "confidence": "高（业主审计演示列示 SOV；合同额来自业主成本表，非厂商口径）",
+      "next_action": "跟踪 BOP3 是否并入同一分包合同额、最终结算与验收；注意该额是分包合同额而非项目投资",
       "source_ids": [
         "S52",
         "S101",
         "S178",
-        "S179"
+        "S179",
+        "S324"
       ],
-      "amount_m": null,
-      "currency": null,
-      "amount_basis": "",
-      "money_display": null
+      "amount_m": 209.318708,
+      "currency": "USD",
+      "amount_basis": "Port 审计成本看板列示的分包合同额（SC/CM - Daifuku）；同项目 MACC 总额 US$432.8m，两者不可相加",
+      "money_display": {
+        "usd_m": 209.31871,
+        "jpy_m": 33628.789,
+        "original_m": 209.318708,
+        "original_currency": "USD"
+      }
     },
     {
       "id": "O03",
@@ -16041,7 +16150,7 @@
     {
       "id": "O18",
       "event_date": "2025-11-18",
-      "updated_asof": "2026-12-07",
+      "updated_asof": "2026-12-10",
       "airport": "Seattle–Tacoma International Airport",
       "iata": "SEA",
       "country": "美国",
@@ -16050,12 +16159,14 @@
       "outcome": "港口委员会批准驻场维保授权",
       "summary": "港口委员会已批准 8c 议程，允许执行主任在竞争豁免下与 Daifuku Services America 签驻场 BHS 控制工程师协议：三年并附两年选项、总额上限 US$3.4m。会议授权与最终已签合同仍需分开。",
       "daifuku_role": "Daifuku Services America：拟提供专有控制系统驻场服务",
-      "confidence": "高（已批准会议纪要与议案）",
-      "next_action": "追合同编号、签署日及现场驻场开始日。",
+      "confidence": "高（委员会授权议案、CPO-6 豁免 2025-010、大福报价书 24-04212 三件互证）",
+      "next_action": "追合同编号与签署额；豁免期为五年或上下层控制系统更换为止；核对 2026 年预算所列 US$670k 年度支出",
       "source_ids": [
         "S198",
         "S86",
-        "S87"
+        "S87",
+        "S326",
+        "S327"
       ],
       "amount_m": 3.4,
       "currency": "USD",
@@ -19372,11 +19483,13 @@
       "role": "Daifuku Services America：拟提供专有控制系统驻场服务",
       "amount_m": 3.4,
       "amount_basis": "委员会授权不超过额，含选项；不是已确认收入。",
-      "confidence": "高（已批准会议纪要与议案）",
+      "confidence": "高（委员会授权议案、CPO-6 豁免 2025-010、大福报价书 24-04212 三件互证）",
       "source_ids": [
         "S198",
         "S86",
-        "S87"
+        "S87",
+        "S326",
+        "S327"
       ],
       "project_id": "",
       "outcome_id": "O18"
@@ -19482,14 +19595,15 @@
       "title": "厂商公告获标；业主总包已确认",
       "summary": "Daifuku于2025年7月公告称获得BOP3 BHS合同。Port of Seattle公开的是Hensel Phelps GC/CM总包，现未见业主公开Daifuku分包合同和金额。 大福BHS合同额未公开；不能把Port of Seattle的GC/CM总包金额算给大福。",
       "role": "Daifuku自述中标；Hensel Phelps为总包/GC-CM",
-      "amount_m": null,
-      "amount_basis": "厂商公告获标；业主总包已确认",
-      "confidence": "中（厂商直接公告，缺业主/总包签约文本）",
+      "amount_m": 209.318708,
+      "amount_basis": "Port 审计成本看板列示的分包合同额（SC/CM - Daifuku）；同项目 MACC 总额 US$432.8m，两者不可相加",
+      "confidence": "高（业主审计演示列示 SOV；合同额来自业主成本表，非厂商口径）",
       "source_ids": [
         "S52",
         "S101",
         "S178",
-        "S179"
+        "S179",
+        "S324"
       ],
       "project_id": "",
       "outcome_id": "O02"

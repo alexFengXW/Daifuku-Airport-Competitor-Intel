@@ -80,3 +80,19 @@ python scripts/export_snapshot.py           # 导出 dist/intel.json
 | `metrorailss` 等城市 Legistar | 403 | 同 Akamai 段封 |
 
 规则：Legistar 一律视为不可抓（改用人工 PDF 或市府自有站点）；OpenGov 门户先测 TLS，不通就记缺口，不要反复重试。
+
+### 西雅图港：可直接全文检索（推荐入口）
+`meetings.portseattle.org` 的文档检索走公开 JSON 接口，无登录、无防护，命中即给 S3 直链 PDF：
+
+```bash
+python scripts/search_pos_meetings.py Daifuku --since 2024-01-01          # 列命中
+python scripts/search_pos_meetings.py Daifuku --since 2024-01-01 --scan   # 下载并定位正文
+```
+
+要点：
+1. 检索是**按词 OR 匹配**，不是短语匹配；查 "Jervis Webb" 会混入大量无关文件，先用单一大福特征词（Daifuku / Webb / Teleflex），再在 PDF 正文里二次过滤。
+2. 委员会授权议案（Agenda Memo + 竞争豁免 + 供应商报价书）是拿「合同额 + 范围 + 签约抬头」最可靠的地方，比机场采购门户整齐。
+3. 审计委员会演示里的成本看板会列分包商已列值（SOV），可据此拿到大福的分包合同额。
+
+### 凤凰城：市议会文件仍是死角
+`phoenix.gov` 已可访问，但市议会日程/议案全部挂在 Legistar（403），市府自有页面只是导航壳，`/search?` 全 404。结论：PHX 的议会议案只能人工下载后交回解析，不再在站内绕。
