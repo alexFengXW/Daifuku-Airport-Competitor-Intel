@@ -5,7 +5,7 @@
   const safe = url => { const s=String(url==null?'':url).trim(); if(!s||/^(javascript|data|vbscript):/i.test(s)) return '#'; try { const u = new URL(s, location.href); return (u.protocol==='https:'||(u.protocol==='http:'&&u.origin===location.origin)) ? u.href : '#'; } catch { return '#'; } };
   const svgNS = 'http://www.w3.org/2000/svg';
   let data;
-  // 地图只展示大福已拿下的项目（已授标 / 实施中 / 已交付）；未定标线索保留在项目总台账的「在招」里。
+  // 地图只展示大福已拿下的项目（已授标 / 实施中 / 已交付）；未定标的包保留在项目总台账的「在投」「待定标」「存量在位」里。
   const mapProjects = () => data.projects.filter(p => p.stage !== '阶段待核实');
   const market = { code: '全部', region: '全部', airport: null, group: null, scale: 1, center: [480,240] };
   let geography = null;
@@ -382,7 +382,7 @@
   async function about() {
     if(data.project_ledger){const L=data.project_ledger;const n=r=>L.filter(x=>x.result===r).length;
       const put=(id,v)=>{const el=$(id);if(el)el.textContent=v;};
-      put('strip-won',n('中标'));put('strip-done',n('完成'));put('strip-lost',n('丢标'));put('strip-open',n('在招'));put('strip-pending',n('待定标'));put('strip-legacy',n('存量在位'));}
+      put('strip-won',n('中标'));put('strip-done',n('完成'));put('strip-lost',n('未中'));put('strip-open',n('在投'));put('strip-pending',n('待定标'));put('strip-legacy',n('存量在位'));}
     $('hero-count').textContent=mapProjects().length;
     $('hero-markets').textContent=countries().length;
     $('hero-links').textContent=data.sources.length;
@@ -476,11 +476,11 @@
     const countResult=r=>ledger.filter(x=>x.result===r).length;
     $('ledger-won').textContent=countResult('中标');
     $('ledger-done').textContent=countResult('完成');
-    $('ledger-lost').textContent=countResult('丢标');
-    $('ledger-open').textContent=countResult('在招');
+    $('ledger-lost').textContent=countResult('未中');
+    $('ledger-open').textContent=countResult('在投');
     if($('ledger-pending'))$('ledger-pending').textContent=countResult('待定标');
     if($('ledger-legacy'))$('ledger-legacy').textContent=countResult('存量在位');
-    options($('ledger-result'),['全部','中标','完成','丢标','在招','待定标','存量在位']);
+    options($('ledger-result'),['全部','中标','完成','未中','在投','待定标','存量在位']);
     options($('ledger-region'),['全部',...unique(ledger.map(x=>x.region)).sort((a,b)=>a.localeCompare(b,'zh-CN'))]);
     const renderLedger=()=>{
       const res=$('ledger-result').value, region=$('ledger-region').value, period=$('ledger-period').value, q=$('ledger-search').value.trim().toLowerCase();
@@ -488,10 +488,10 @@
       const rows=ledger.filter(x=>(res==='全部'||x.result===res)&&(region==='全部'||x.region===region)&&inPeriod(x.year||0)&&[x.iata,x.airport,x.country,x.region,x.category,x.title,x.summary,x.role,x.result].join(' ').toLowerCase().includes(q))
         .sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||String(a.iata||'').localeCompare(String(b.iata||'')));
       const tally=r=>rows.filter(x=>x.result===r).length;
-      $('ledger-summary').textContent=`显示 ${rows.length} / ${ledger.length} 条 · 中标 ${tally('中标')} · 完成 ${tally('完成')} · 丢标 ${tally('丢标')} · 在招 ${tally('在招')} · 待定标 ${tally('待定标')} · 存量在位 ${tally('存量在位')}；一个采购包只记一条，存量在位不计入机会。`;
+      $('ledger-summary').textContent=`显示 ${rows.length} / ${ledger.length} 条 · 中标 ${tally('中标')} · 完成 ${tally('完成')} · 未中 ${tally('未中')} · 在投 ${tally('在投')} · 待定标 ${tally('待定标')} · 存量在位 ${tally('存量在位')}；一个采购包只记一条，存量在位不计入投标足迹。`;
       $('ledger-list').replaceChildren(...rows.map(o=>{
         const card=document.createElement('article');card.className='tender-card';
-        const cls=o.result==='丢标'?'disputed':o.result==='完成'?'done':o.result==='中标'?'confirmed':o.result==='待定标'?'pending':o.result==='存量在位'?'legacy':'observed';
+        const cls=o.result==='未中'?'disputed':o.result==='完成'?'done':o.result==='中标'?'confirmed':o.result==='待定标'?'pending':o.result==='存量在位'?'legacy':'observed';
         const moneyBlock=o.amount_m?`<div class="tender-money"><strong>US$${compactMoney(o.amount_m)}m</strong><small>原表口径：${esc(o.amount_basis||'未披露')}</small></div>`:'';
         card.innerHTML=`<div class="tender-meta"><span>${esc(o.region||'')} · ${esc(o.country||'')} · ${esc(o.category||'')}</span><time>${esc(o.date||'日期未披露')}</time></div><div class="tender-heading"><span class="outcome-badge ${cls}">${esc(o.result)}</span><span class="airport-code">${esc(o.iata||'—')}</span></div><h3>${esc(o.airport||'')}</h3><p class="ledger-title">${esc(o.title||'')}</p><p>${esc(o.summary||'')}</p>${o.role?`<div class="tender-role"><b>大福角色 / 说明</b><span>${esc(o.role)}</span></div>`:''}${moneyBlock}${o.confidence?`<div class="tender-confidence">证据把握：${esc(o.confidence)}</div>`:''}${links(o.source_ids)}`;
         if(o.project_id){const pr=data.projects.find(x=>x.id===o.project_id);if(pr){const b=document.createElement('button');b.type='button';b.className='award-detail-button';b.textContent='打开项目独立资料卡';b.addEventListener('click',()=>showProject(pr));card.append(b);}}

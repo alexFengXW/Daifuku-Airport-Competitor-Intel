@@ -47,10 +47,11 @@ AWARD = ("授标", "获标", "授予", "签约", "续约", "增拨", "批准", "
 # 结果六分类：中标 / 完成 / 丢标 / 在招 / 待定标 / 存量在位。
 # 「在招」只留真在跑采购流程的包；「待定标」是已推荐、已开标、变更令待批或分包待核；
 # 「存量在位」是历史名录/档案证明大福曾在此机场，不构成机会。
-RESULT_ORDER = ["中标", "完成", "丢标", "在招", "待定标", "存量在位"]
+RESULT_ORDER = ["中标", "完成", "未中", "在投", "待定标", "存量在位"]
 
 # 关键词规则会把「已推荐」「变更令待批」「总包已获标」误判成在招，按事件逐条裁定。
 OUTCOME_FIX = {
+    "O12": "中标",     # SFO 改为单一来源直接授予 Daifuku Services America，属中标
     "O07": "待定标",   # MAC 委员会推荐授标，全委会决议未出
     "O13": "重复",     # 与 O29 同为 PA1705，合并保留 O29
     "O14": "待定标",   # 会议纪要草稿，变更令未批
@@ -72,18 +73,19 @@ PROJECT_FIX = {
         "P79", "P80", "P81", "P82", "P83", "P84", "P85", "P90", "P91", "P93", "P94", "P95",
     ],
     "待定标": ["P59", "P71", "P106", "P121", "P122", "P124"],
-    "在招": [],
+    "在投": [],
 }
 
 
 def outcome_result(text: str) -> str:
+    """未中 = 大福投过但结果给了别人；在投 = 有投标行为、结果未出；其余默认待定标。"""
     if any(k in text for k in LOSS):
-        return "丢标"
-    if any(k in text for k in TENDER):
-        return "在招"
+        return "未中"
+    if any(k in text for k in ("参与", "投标", "报价", "说明会", "答疑", "踏勘")):
+        return "在投"
     if any(k in text for k in AWARD):
         return "中标"
-    return "在招"
+    return "待定标"
 
 
 def stage_result(stage: str) -> str:
@@ -196,8 +198,8 @@ def main() -> None:
             continue
         bucket = project_fix.get(p["id"])
         if not bucket:
-            print("  未裁定，按在招处理:", p["id"], p["iata"])
-            bucket = "在招"
+            print("  未裁定，按待定标处理:", p["id"], p["iata"])
+            bucket = "待定标"
         y = year_of(p["stage_asof"])
         near = covered.get(p["iata"], set())
         if y and any(abs(y - c) <= 1 for c in near):
@@ -213,7 +215,7 @@ def main() -> None:
             region=p["region"],
             category=p["category"],
             result=bucket,
-            title={"在招": "线索 · 在招", "待定标": "线索 · 待定标", "存量在位": "在册 · 非机会"}[bucket],
+            title={"在投": "线索 · 在投", "待定标": "线索 · 待定标", "存量在位": "在册 · 非机会"}[bucket],
             summary=p["scope"] or p["milestone"],
             role=p["caveat"] or "",
             amount_m=money_of(p["amount"]),
