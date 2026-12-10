@@ -4246,6 +4246,40 @@
       "note": "2024-11-14 董事会文件第 3 页，含决议与合同变更金额。"
     },
     {
+      "id": "S321",
+      "url": "https://www.daifuku.com/id/company/groupcompanies/americas/",
+      "title": "大福集团北美法人名录（含 Airport America / Services America）",
+      "publisher": "Daifuku Co., Ltd.",
+      "kind": "公司官网",
+      "category": "公司档案",
+      "country_code": "JP",
+      "priority": 3,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "用于核对大福系签约主体与品牌名。"
+    },
+    {
+      "id": "S323",
+      "url": "https://daifukuatec.com/about/",
+      "title": "Daifuku Airport Technologies 品牌页与业务沿革",
+      "publisher": "Daifuku Airport Technologies",
+      "kind": "公司官网",
+      "category": "公司档案",
+      "country_code": "JP",
+      "priority": 3,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "用于核对大福系签约主体与品牌名。"
+    },
+    {
       "id": "S33",
       "url": "https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6",
       "title": "FY2026 三季度业绩简报",
@@ -22203,6 +22237,122 @@
       ],
       "project_id": "P135",
       "outcome_id": ""
+    }
+  ],
+  "entity_aliases": [
+    {
+      "id": "A01",
+      "alias": "Elite Line Services, Inc.",
+      "canonical": "Daifuku Services America Corporation",
+      "alias_type": "签约主体",
+      "jurisdiction": "美国 德州 Carrollton",
+      "note": "DFW 董事会文件把登机桥维保承包商记为「Elite Line Services, Inc., of Carrollton, Texas (Daifuku Services America Corporation)」；同一地址体系，对外合同可用该名签署。检索 DFW、达拉斯地区合同时必须带上。",
+      "confidence": "高",
+      "source_ids": [
+        "S320"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "A02",
+      "alias": "Daifuku Logan Ltd",
+      "canonical": "Daifuku Airport UK Ltd",
+      "alias_type": "曾用名",
+      "jurisdiction": "英国",
+      "note": "英国公司登记（公司号 03116545）显示 2025-12-03 由 Daifuku Logan 更名为 Daifuku Airport UK；2025 年之前的合同仍用旧名。",
+      "confidence": "高",
+      "source_ids": [
+        "S216"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "A03",
+      "alias": "Logan Teleflex",
+      "canonical": "Daifuku Logan（后被大福收购）",
+      "alias_type": "曾用名",
+      "jurisdiction": "英国 / 爱尔兰",
+      "note": "2000–2010 年代欧洲、中东、非洲的 BHS 合同多以 Logan Teleflex 署名（法兰克福、拉各斯、伏尔加格勒、昆明等）。",
+      "confidence": "高",
+      "source_ids": [
+        "S120",
+        "S121"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "A04",
+      "alias": "Jervis B. Webb Company",
+      "canonical": "Daifuku（2007 年并入大福集团）",
+      "alias_type": "曾用名",
+      "jurisdiction": "美国 密歇根",
+      "note": "大福进入机场 BHS 业务的起点；MKE、LAX、DFW Terminal A 等早期北美合同以 Jervis B. Webb 署名。",
+      "confidence": "高",
+      "source_ids": [
+        "S165",
+        "S106"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "A05",
+      "alias": "Daifuku Webb",
+      "canonical": "Jervis B. Webb / Daifuku 北美",
+      "alias_type": "简称",
+      "jurisdiction": "美国",
+      "note": "北美 OEM 与集成文件里常见「Daifuku Webb」写法（如 LAX 美国航空 BHS）。",
+      "confidence": "中",
+      "source_ids": [
+        "S117"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "A06",
+      "alias": "Daifuku Airport Technologies",
+      "canonical": "Daifuku Airport America Corporation 的机场业务品牌",
+      "alias_type": "品牌",
+      "jurisdiction": "北美",
+      "note": "官网 daifukuatec.com 以该品牌运营，投标与案例页多用品牌名而非法人名。",
+      "confidence": "中",
+      "source_ids": [
+        "S323"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "A07",
+      "alias": "Daifuku Airport America Corporation",
+      "canonical": "大福北美机场 BHS 法人",
+      "alias_type": "法人",
+      "jurisdiction": "美国 密歇根 Novi",
+      "note": "集团法人名录列明，负责北美机场行李系统的销售、工程、制造、安装与售后。",
+      "confidence": "高",
+      "source_ids": [
+        "S321"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "A08",
+      "alias": "Daifuku Services America Corporation",
+      "canonical": "大福北美机场服务法人",
+      "alias_type": "法人",
+      "jurisdiction": "美国 德州 Carrollton",
+      "note": "负责美国 BHS 与登机桥的运维服务；DFW、PHX、MCO 等运维合同的主体。",
+      "confidence": "高",
+      "source_ids": [
+        "S321"
+      ],
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10"
     }
   ]
 }

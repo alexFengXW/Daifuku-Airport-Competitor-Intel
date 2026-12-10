@@ -416,7 +416,7 @@
       const body=$('sc-body');
       body.replaceChildren(...rows.map(r=>{
         const tr=document.createElement('tr');tr.className='sc-row';
-        tr.innerHTML=`<td><b>${esc(r.name)}</b><small>${esc(r.hq)}</small></td><td><span class="sc-rel g${Math.max(supplyGroupRank(r.relation_group),0)}">${esc(r.relation_group)}</span></td><td>${esc(r.role)}</td><td><b>${esc(r.airport)}</b> · ${esc(r.project.replace(/^[A-Z]{3} · /,''))}</td><td>${esc(r.period)}</td><td>${esc(r.amount)}<small>${esc(r.amount_basis)}</small></td><td>${esc(r.hq_country)}</td><td>${esc(r.evidence_level)}</td>`;
+        tr.innerHTML=`<td><b>${esc(r.name)}</b>${isAlias(r.name)?'<span class="alias-tag">签约别名</span>':''}<small>${esc(r.hq)}</small></td><td><span class="sc-rel g${Math.max(supplyGroupRank(r.relation_group),0)}">${esc(r.relation_group)}</span></td><td>${esc(r.role)}</td><td><b>${esc(r.airport)}</b> · ${esc(r.project.replace(/^[A-Z]{3} · /,''))}</td><td>${esc(r.period)}</td><td>${esc(r.amount)}<small>${esc(r.amount_basis)}</small></td><td>${esc(r.hq_country)}</td><td>${esc(r.evidence_level)}</td>`;
         tr.addEventListener('click',()=>{
           const next=tr.nextElementSibling;
           if(next&&next.classList.contains('sc-detail')){next.remove();tr.classList.remove('open');return;}
@@ -472,6 +472,12 @@
     return Number.isFinite(last)&&now-last>=s.frequency_days*86400000;
   }
   function tracking() {
+    const aliases=data.entity_aliases||[];
+    if($('alias-block')){
+      $('alias-block').innerHTML=aliases.length?`<h3>签约主体与别名</h3><p class="alias-intro">大福并不总用「Daifuku」签约。检索合同足迹时必须按下表扩词，否则会漏掉整段历史。</p><div class="alias-grid">${aliases.map(a=>`<article class="alias-card"><div class="alias-head"><b>${esc(a.alias)}</b><span class="alias-type">${esc(a.alias_type||'别名')}</span></div><p>${esc(a.canonical)}</p><small>${esc(a.jurisdiction||'')}${a.note?` · ${esc(a.note)}`:''}</small>${links(a.source_ids)}</article>`).join('')}</div>`:'';
+    }
+    const aliasNames=aliases.map(a=>String(a.alias||'').toLowerCase());
+    const isAlias=n=>{const v=String(n||'').toLowerCase();return aliasNames.some(a=>a&&v.includes(a.slice(0,Math.max(4,a.length-2))));};
     const ledger=data.project_ledger||[];
     const countResult=r=>ledger.filter(x=>x.result===r).length;
     $('ledger-won').textContent=countResult('中标');

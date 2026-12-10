@@ -230,3 +230,17 @@ CREATE TABLE IF NOT EXISTS supplier_links (
   source_id     TEXT,
   source_ids    TEXT
 );
+
+-- 大福系签约主体与别名：合同足迹检索必须扩展这些名字，否则会漏
+CREATE TABLE IF NOT EXISTS entity_aliases (
+  id            TEXT PRIMARY KEY,
+  alias         TEXT NOT NULL UNIQUE,   -- 合同/文件里出现的名字
+  canonical     TEXT NOT NULL,          -- 归一后的主体
+  alias_type    TEXT,                   -- 法人 / 曾用名 / 品牌 / 签约主体
+  jurisdiction  TEXT,
+  note          TEXT,
+  confidence    TEXT,
+  source_ids    TEXT,
+  first_seen    TEXT,
+  last_checked  TEXT
+);

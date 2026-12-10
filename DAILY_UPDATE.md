@@ -42,6 +42,23 @@ python scripts/import_supplier_links.py     # 供应商明细（含 role_group /
 python scripts/export_snapshot.py           # 导出 dist/intel.json
 ```
 
+
+## 别名扩词（强制）
+大福并不总用「Daifuku」签约，只搜这三个字会漏掉整段历史。检索一律按 `entity_aliases` 表扩词：
+
+| 别名 | 归一主体 | 为什么重要 |
+|---|---|---|
+| Elite Line Services, Inc. | Daifuku Services America | DFW 登机桥维保合同用此名签署 |
+| Daifuku Logan Ltd | Daifuku Airport UK（2025-12 更名） | 英国主体，2025 年前的合同用旧名 |
+| Logan Teleflex | 大福（后被收购） | 2000–2010 年代欧洲/中东/非洲 BHS 合同 |
+| Jervis B. Webb Company / Daifuku Webb | 大福北美 | 北美早期 BHS 合同（MKE、LAX、DFW T-A） |
+| Daifuku Airport Technologies | Daifuku Airport America | 对外品牌名 |
+
+规则：
+1. 每轮检索前先读 `python -c "import sqlite3;print(sqlite3.connect('data/daifuku_intel.sqlite3').execute('select alias from entity_aliases').fetchall())"`，把别名拼进关键词。
+2. 新发现的别名（含拼写变体、缩写、并购前名称）必须写入 `entity_aliases` 并注明来源；同一条线索若以别名出现，标题或说明里标「签约主体别名：X」。
+3. 别名不是新公司：命中的线索归并到同一主体，不得在供应商或项目统计里重复计数。
+
 ## 每日收尾自检
 - 台账条数 = 上日 + 新增 − 合并去重；新增 ≥ 10。
 - 其中「中标 / 未中 / 在投」合计新增 ≥ 6，且每条都写清证据类型（投标表 / 推荐报告 / 答疑 / 异议 / 董事会议案）。
