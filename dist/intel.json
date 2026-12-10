@@ -4042,6 +4042,176 @@
       "note": "本轮核对；后续按原公告更新"
     },
     {
+      "id": "S310",
+      "url": "https://www.usaspending.gov/award/CONT_IDV_70T04024D7672N004_7013",
+      "title": "TSA STSS 无限期交付/数量合同（IDIQ）",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_IDV_70T04024D7672N004_7013；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S311",
+      "url": "https://www.usaspending.gov/award/CONT_IDV_70T04023G7672N003_7013",
+      "title": "TSA CPSS 检查站财产筛查系统 IDIQ",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_IDV_70T04023G7672N003_7013；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S312",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T04022C7672N001_7013_-NONE-_-NONE-",
+      "title": "TSA 系统集成设施（SIF）合同",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T04022C7672N001_7013_-NONE-_-NONE-；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S313",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T04020C9CAP6617_7013_-NONE-_-NONE-",
+      "title": "TSA 托运行李检查系统合同",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T04020C9CAP6617_7013_-NONE-_-NONE-；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S314",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T04019P7NAP6605_7013_-NONE-_-NONE-",
+      "title": "TSA 系统集成设施托运行李检查采购单",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T04019P7NAP6605_7013_-NONE-_-NONE-；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S315",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T04024F7672N031_7013_70T04024D7672N004_7013",
+      "title": "STSS 系统管理与工程支持任务单（FY24）",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T04024F7672N031_7013_70T04024D7672N004_7013；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S316",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T04025F7672N014_7013_70T04024D7672N004_7013",
+      "title": "STSS 系统管理支持服务任务单（FY25）",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T04025F7672N014_7013_70T04024D7672N004_7013；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S317",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T04026F7573N010_7013_70T04024D7672N004_7013",
+      "title": "无障碍财产筛查 CT 能力开发任务单",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T04026F7573N010_7013_70T04024D7672N004_7013；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S318",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T04026F7672N015_7013_70T04024D7672N004_7013",
+      "title": "CT 系统 Image-on-Alarm 部署任务单",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T04026F7672N015_7013_70T04024D7672N004_7013；金额与日期取自 USAspending 公开数据。"
+    },
+    {
+      "id": "S319",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T05022P5903N007_7013_-NONE-_-NONE-",
+      "title": "TSA 安检托盘采购单（100 个）",
+      "publisher": "USAspending.gov",
+      "kind": "官方采购数据",
+      "category": "机场安检/行李",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "last_change": "2026-12-10",
+      "note": "联邦合同 CONT_AWD_70T05022P5903N007_7013_-NONE-_-NONE-；金额与日期取自 USAspending 公开数据。"
+    },
+    {
       "id": "S32",
       "url": "https://www.daifuku.com/ir/assets/FY2025Q4e.pdf#page=2",
       "title": "FY2025 财报（集团利润率）",
@@ -16126,6 +16296,266 @@
       "currency": null,
       "amount_basis": "第三方页面声称BDT31,499,000.002；该金额未在官方页面独立确认，数字字段留空。",
       "money_display": null
+    },
+    {
+      "id": "O31",
+      "event_date": "2024-09-30",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "TSA 授予 Daifuku Airport America 的 STSS（Screening Technology Support Services）IDIQ 主合同，后续 CT 能力、系统管理等任务单均挂在该合同下。联邦采购数据未公开上限金额。",
+      "daifuku_role": "Daifuku Airport America：IDIQ 主承包商",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S310"
+      ],
+      "amount_m": null,
+      "currency": "USD",
+      "amount_basis": "框架合同，金额未公开",
+      "money_display": null
+    },
+    {
+      "id": "O32",
+      "event_date": "2022-12-07",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "TSA 的 Checkpoint Property Screening Systems（CPSS）框架合同，范围含检查站筛查系统及配套服务与耗材；Daifuku Airport America 为持约方之一，具体任务单需逐笔核实。",
+      "daifuku_role": "Daifuku Airport America：框架持约方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S311"
+      ],
+      "amount_m": null,
+      "currency": "USD",
+      "amount_basis": "框架合同，金额未公开",
+      "money_display": null
+    },
+    {
+      "id": "O33",
+      "event_date": "2022-01-21",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 系统集成设施",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "固定价合同，为 TSA 提供系统集成设施相关的检查设备集成工作；合同金额 US$6.66m，属联邦采购而非机场 BHS 工程包。",
+      "daifuku_role": "Daifuku Airport America：系统集成承包方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S312"
+      ],
+      "amount_m": 6.6574,
+      "currency": "USD",
+      "amount_basis": "联邦合同总额",
+      "money_display": {
+        "usd_m": 6.6574,
+        "jpy_m": 1069.567,
+        "original_m": 6.6574,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O34",
+      "event_date": "2020-09-30",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "固定价合同，为 TSA 提供托运行李检查（Checked Baggage Inspection）相关系统；金额 US$1.80m。与机场 BHS 主线相关，但采购主体是 TSA。",
+      "daifuku_role": "Daifuku Airport America：承包方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S313"
+      ],
+      "amount_m": 1.7987,
+      "currency": "USD",
+      "amount_basis": "联邦合同总额",
+      "money_display": {
+        "usd_m": 1.7987,
+        "jpy_m": 288.976,
+        "original_m": 1.7987,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O35",
+      "event_date": "2019-09-24",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 系统集成设施",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "TSA 系统集成设施（TSIF）的托运行李检查设备采购单，金额 US$818,613.60。",
+      "daifuku_role": "Daifuku Airport America：供货与集成方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S314"
+      ],
+      "amount_m": 0.8186,
+      "currency": "USD",
+      "amount_basis": "采购单金额",
+      "money_display": {
+        "usd_m": 0.8186,
+        "jpy_m": 131.515,
+        "original_m": 0.8186,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O36",
+      "event_date": "2024-09-30",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下的系统管理与工程支持任务单，金额 US$283,105.50。",
+      "daifuku_role": "Daifuku Airport America：任务单承包方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S315"
+      ],
+      "amount_m": 0.2831,
+      "currency": "USD",
+      "amount_basis": "任务单金额",
+      "money_display": {
+        "usd_m": 0.2831,
+        "jpy_m": 45.482,
+        "original_m": 0.2831,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O37",
+      "event_date": "2025-09-27",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下的系统管理支持服务任务单，金额 US$521,126.82。",
+      "daifuku_role": "Daifuku Airport America：任务单承包方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S316"
+      ],
+      "amount_m": 0.5211,
+      "currency": "USD",
+      "amount_basis": "任务单金额",
+      "money_display": {
+        "usd_m": 0.5211,
+        "jpy_m": 83.719,
+        "original_m": 0.5211,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O38",
+      "event_date": "2026-09-30",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下为无障碍财产筛查开发 CT（计算机断层扫描）能力的任务单，金额 US$593,833.49；反映 TSA 检查站 CT 化的采购方向。",
+      "daifuku_role": "Daifuku Airport America：任务单承包方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S317"
+      ],
+      "amount_m": 0.5938,
+      "currency": "USD",
+      "amount_basis": "任务单金额",
+      "money_display": {
+        "usd_m": 0.5938,
+        "jpy_m": 95.399,
+        "original_m": 0.5938,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O39",
+      "event_date": "2026-09-30",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下把 Image on Alarm 功能部署到 CT 系统的任务单，金额 US$338,102.64。",
+      "daifuku_role": "Daifuku Airport America：任务单承包方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S318"
+      ],
+      "amount_m": 0.3381,
+      "currency": "USD",
+      "amount_basis": "任务单金额",
+      "money_display": {
+        "usd_m": 0.3381,
+        "jpy_m": 54.319,
+        "original_m": 0.3381,
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "O40",
+      "event_date": "2022-09-23",
+      "updated_asof": "2026-12-10",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "iata": "TSA",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "outcome": "TSA 联邦合同已授予",
+      "summary": "Daifuku Airport Netherlands B.V. 向 TSA 供应 100 个安检托盘/周转箱，金额 US$12,198；属耗材与备件级供货。",
+      "daifuku_role": "Daifuku Airport Netherlands：托盘供货方",
+      "confidence": "高（联邦采购数据）",
+      "next_action": "核对任务单明细与后续续约",
+      "source_ids": [
+        "S319"
+      ],
+      "amount_m": 0.0122,
+      "currency": "USD",
+      "amount_basis": "采购单金额",
+      "money_display": {
+        "usd_m": 0.0122,
+        "jpy_m": 1.96,
+        "original_m": 0.0122,
+        "original_currency": "USD"
+      }
     }
   ],
   "supplier_links": [
@@ -18626,6 +19056,50 @@
     },
     {
       "id": "L005",
+      "date": "2026-09-30",
+      "year": 2026,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下为无障碍财产筛查开发 CT（计算机断层扫描）能力的任务单，金额 US$593,833.49；反映 TSA 检查站 CT 化的采购方向。",
+      "role": "Daifuku Airport America：任务单承包方",
+      "amount_m": 0.5938,
+      "amount_basis": "任务单金额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S317"
+      ],
+      "project_id": "",
+      "outcome_id": "O38"
+    },
+    {
+      "id": "L006",
+      "date": "2026-09-30",
+      "year": 2026,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下把 Image on Alarm 功能部署到 CT 系统的任务单，金额 US$338,102.64。",
+      "role": "Daifuku Airport America：任务单承包方",
+      "amount_m": 0.3381,
+      "amount_basis": "任务单金额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S318"
+      ],
+      "project_id": "",
+      "outcome_id": "O39"
+    },
+    {
+      "id": "L007",
       "date": "2026-09-29",
       "year": 2026,
       "iata": "DEN",
@@ -18648,7 +19122,7 @@
       "outcome_id": "O26"
     },
     {
-      "id": "L006",
+      "id": "L008",
       "date": "2026-06-17",
       "year": 2026,
       "iata": "MCO",
@@ -18671,7 +19145,7 @@
       "outcome_id": "O28"
     },
     {
-      "id": "L007",
+      "id": "L009",
       "date": "2026-05—09",
       "year": 2026,
       "iata": "SEZ",
@@ -18693,7 +19167,7 @@
       "outcome_id": "O11"
     },
     {
-      "id": "L008",
+      "id": "L010",
       "date": "2026-05-13",
       "year": 2026,
       "iata": "IAH",
@@ -18715,7 +19189,7 @@
       "outcome_id": "O17"
     },
     {
-      "id": "L009",
+      "id": "L011",
       "date": "2026-03",
       "year": 2026,
       "iata": "DEN",
@@ -18739,7 +19213,7 @@
       "outcome_id": "O03"
     },
     {
-      "id": "L010",
+      "id": "L012",
       "date": "2026-03",
       "year": 2026,
       "iata": "DUB",
@@ -18761,7 +19235,7 @@
       "outcome_id": "O23"
     },
     {
-      "id": "L011",
+      "id": "L013",
       "date": "2026-01-12",
       "year": 2026,
       "iata": "TPA",
@@ -18785,7 +19259,7 @@
       "outcome_id": "O22"
     },
     {
-      "id": "L012",
+      "id": "L014",
       "date": "2025-11-18",
       "year": 2025,
       "iata": "SEA",
@@ -18809,7 +19283,7 @@
       "outcome_id": "O18"
     },
     {
-      "id": "L013",
+      "id": "L015",
       "date": "2025-10-15",
       "year": 2025,
       "iata": "STL",
@@ -18831,7 +19305,29 @@
       "outcome_id": "O16"
     },
     {
-      "id": "L014",
+      "id": "L016",
+      "date": "2025-09-27",
+      "year": 2025,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下的系统管理支持服务任务单，金额 US$521,126.82。",
+      "role": "Daifuku Airport America：任务单承包方",
+      "amount_m": 0.5211,
+      "amount_basis": "任务单金额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S316"
+      ],
+      "project_id": "",
+      "outcome_id": "O37"
+    },
+    {
+      "id": "L017",
       "date": "2025-08-26",
       "year": 2025,
       "iata": "GET",
@@ -18853,7 +19349,7 @@
       "outcome_id": "O24"
     },
     {
-      "id": "L015",
+      "id": "L018",
       "date": "2025-08-12",
       "year": 2025,
       "iata": "AMS",
@@ -18875,7 +19371,7 @@
       "outcome_id": "O15"
     },
     {
-      "id": "L016",
+      "id": "L019",
       "date": "2025-07",
       "year": 2025,
       "iata": "SEA",
@@ -18900,7 +19396,7 @@
       "outcome_id": "O02"
     },
     {
-      "id": "L017",
+      "id": "L020",
       "date": "2025-07",
       "year": 2025,
       "iata": "BWI",
@@ -18923,7 +19419,7 @@
       "outcome_id": "O04"
     },
     {
-      "id": "L018",
+      "id": "L021",
       "date": "2025-07",
       "year": 2025,
       "iata": "YYG",
@@ -18946,7 +19442,7 @@
       "outcome_id": "O05"
     },
     {
-      "id": "L019",
+      "id": "L022",
       "date": "2025-06-05",
       "year": 2025,
       "iata": "DFW",
@@ -18968,7 +19464,7 @@
       "outcome_id": "O13"
     },
     {
-      "id": "L020",
+      "id": "L023",
       "date": "2025-06-05",
       "year": 2025,
       "iata": "DFW",
@@ -18990,7 +19486,7 @@
       "outcome_id": "O29"
     },
     {
-      "id": "L021",
+      "id": "L024",
       "date": "2025-05-20",
       "year": 2025,
       "iata": "SFO",
@@ -19012,7 +19508,7 @@
       "outcome_id": "O12"
     },
     {
-      "id": "L022",
+      "id": "L025",
       "date": "2025-05-16",
       "year": 2025,
       "iata": "PIT",
@@ -19034,7 +19530,7 @@
       "outcome_id": "O20"
     },
     {
-      "id": "L023",
+      "id": "L026",
       "date": "2025-04-23",
       "year": 2025,
       "iata": "SNN",
@@ -19058,7 +19554,7 @@
       "outcome_id": "O06"
     },
     {
-      "id": "L024",
+      "id": "L027",
       "date": "2025-03-19",
       "year": 2025,
       "iata": "ORD",
@@ -19080,7 +19576,7 @@
       "outcome_id": "O19"
     },
     {
-      "id": "L025",
+      "id": "L028",
       "date": "2025-02-25",
       "year": 2025,
       "iata": "ELP",
@@ -19102,7 +19598,7 @@
       "outcome_id": "O09"
     },
     {
-      "id": "L026",
+      "id": "L029",
       "date": "2025",
       "year": 2025,
       "iata": "CMH",
@@ -19124,7 +19620,7 @@
       "outcome_id": "O21"
     },
     {
-      "id": "L027",
+      "id": "L030",
       "date": "2024-11",
       "year": 2024,
       "iata": "OOL",
@@ -19146,7 +19642,7 @@
       "outcome_id": "O10"
     },
     {
-      "id": "L028",
+      "id": "L031",
       "date": "2024-10-07",
       "year": 2024,
       "iata": "MSP",
@@ -19169,7 +19665,51 @@
       "outcome_id": "O07"
     },
     {
-      "id": "L029",
+      "id": "L032",
+      "date": "2024-09-30",
+      "year": 2024,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "TSA 授予 Daifuku Airport America 的 STSS（Screening Technology Support Services）IDIQ 主合同，后续 CT 能力、系统管理等任务单均挂在该合同下。联邦采购数据未公开上限金额。",
+      "role": "Daifuku Airport America：IDIQ 主承包商",
+      "amount_m": null,
+      "amount_basis": "框架合同，金额未公开",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S310"
+      ],
+      "project_id": "",
+      "outcome_id": "O31"
+    },
+    {
+      "id": "L033",
+      "date": "2024-09-30",
+      "year": 2024,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "STSS IDIQ 下的系统管理与工程支持任务单，金额 US$283,105.50。",
+      "role": "Daifuku Airport America：任务单承包方",
+      "amount_m": 0.2831,
+      "amount_basis": "任务单金额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S315"
+      ],
+      "project_id": "",
+      "outcome_id": "O36"
+    },
+    {
+      "id": "L034",
       "date": "2024-08",
       "year": 2024,
       "iata": "PHX",
@@ -19195,7 +19735,7 @@
       "outcome_id": "O01"
     },
     {
-      "id": "L030",
+      "id": "L035",
       "date": "2024-02",
       "year": 2024,
       "iata": "DCA",
@@ -19217,7 +19757,117 @@
       "outcome_id": "O08"
     },
     {
-      "id": "L031",
+      "id": "L036",
+      "date": "2022-12-07",
+      "year": 2022,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "TSA 的 Checkpoint Property Screening Systems（CPSS）框架合同，范围含检查站筛查系统及配套服务与耗材；Daifuku Airport America 为持约方之一，具体任务单需逐笔核实。",
+      "role": "Daifuku Airport America：框架持约方",
+      "amount_m": null,
+      "amount_basis": "框架合同，金额未公开",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S311"
+      ],
+      "project_id": "",
+      "outcome_id": "O32"
+    },
+    {
+      "id": "L037",
+      "date": "2022-09-23",
+      "year": 2022,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "Daifuku Airport Netherlands B.V. 向 TSA 供应 100 个安检托盘/周转箱，金额 US$12,198；属耗材与备件级供货。",
+      "role": "Daifuku Airport Netherlands：托盘供货方",
+      "amount_m": 0.0122,
+      "amount_basis": "采购单金额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S319"
+      ],
+      "project_id": "",
+      "outcome_id": "O40"
+    },
+    {
+      "id": "L038",
+      "date": "2022-01-21",
+      "year": 2022,
+      "iata": "TSA",
+      "airport": "TSA 系统集成设施",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "固定价合同，为 TSA 提供系统集成设施相关的检查设备集成工作；合同金额 US$6.66m，属联邦采购而非机场 BHS 工程包。",
+      "role": "Daifuku Airport America：系统集成承包方",
+      "amount_m": 6.6574,
+      "amount_basis": "联邦合同总额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S312"
+      ],
+      "project_id": "",
+      "outcome_id": "O33"
+    },
+    {
+      "id": "L039",
+      "date": "2020-09-30",
+      "year": 2020,
+      "iata": "TSA",
+      "airport": "TSA 联邦采购（非单一机场）",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "固定价合同，为 TSA 提供托运行李检查（Checked Baggage Inspection）相关系统；金额 US$1.80m。与机场 BHS 主线相关，但采购主体是 TSA。",
+      "role": "Daifuku Airport America：承包方",
+      "amount_m": 1.7987,
+      "amount_basis": "联邦合同总额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S313"
+      ],
+      "project_id": "",
+      "outcome_id": "O34"
+    },
+    {
+      "id": "L040",
+      "date": "2019-09-24",
+      "year": 2019,
+      "iata": "TSA",
+      "airport": "TSA 系统集成设施",
+      "country": "美国",
+      "region": "北美",
+      "category": "旅客安检",
+      "result": "中标",
+      "title": "TSA 联邦合同已授予",
+      "summary": "TSA 系统集成设施（TSIF）的托运行李检查设备采购单，金额 US$818,613.60。",
+      "role": "Daifuku Airport America：供货与集成方",
+      "amount_m": 0.8186,
+      "amount_basis": "采购单金额",
+      "confidence": "高（联邦采购数据）",
+      "source_ids": [
+        "S314"
+      ],
+      "project_id": "",
+      "outcome_id": "O35"
+    },
+    {
+      "id": "L041",
       "date": "2023-10",
       "year": 2023,
       "iata": "IAH",
@@ -19239,7 +19889,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L032",
+      "id": "L042",
       "date": "2020",
       "year": 2020,
       "iata": "MIA",
@@ -19261,7 +19911,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L033",
+      "id": "L043",
       "date": "2020",
       "year": 2020,
       "iata": "LGA",
@@ -19283,7 +19933,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L034",
+      "id": "L044",
       "date": "2023-10",
       "year": 2023,
       "iata": "DEN",
@@ -19306,7 +19956,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L035",
+      "id": "L045",
       "date": "2019",
       "year": 2019,
       "iata": "YYZ",
@@ -19328,7 +19978,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L036",
+      "id": "L046",
       "date": "2024",
       "year": 2024,
       "iata": "MEL",
@@ -19350,7 +20000,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L037",
+      "id": "L047",
       "date": "2018",
       "year": 2018,
       "iata": "BNE",
@@ -19372,7 +20022,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L038",
+      "id": "L048",
       "date": "2026-04",
       "year": 2026,
       "iata": "KIX",
@@ -19394,7 +20044,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L039",
+      "id": "L049",
       "date": "2018-11",
       "year": 2018,
       "iata": "CTS",
@@ -19416,7 +20066,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L040",
+      "id": "L050",
       "date": "2020",
       "year": 2020,
       "iata": "HND",
@@ -19439,7 +20089,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L041",
+      "id": "L051",
       "date": "2017",
       "year": 2017,
       "iata": "WUH",
@@ -19461,7 +20111,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L042",
+      "id": "L052",
       "date": "2019",
       "year": 2019,
       "iata": "KUL",
@@ -19483,7 +20133,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L043",
+      "id": "L053",
       "date": "2019",
       "year": 2019,
       "iata": "BRS",
@@ -19505,7 +20155,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L044",
+      "id": "L054",
       "date": "2021",
       "year": 2021,
       "iata": "ORY",
@@ -19527,7 +20177,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L045",
+      "id": "L055",
       "date": "2023-10",
       "year": 2023,
       "iata": "ATH",
@@ -19549,7 +20199,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L046",
+      "id": "L056",
       "date": "2023-09",
       "year": 2023,
       "iata": "MUC",
@@ -19571,7 +20221,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L047",
+      "id": "L057",
       "date": "2023-09",
       "year": 2023,
       "iata": "TPE",
@@ -19593,7 +20243,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L048",
+      "id": "L058",
       "date": "2022-11",
       "year": 2022,
       "iata": "EWR",
@@ -19615,7 +20265,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L049",
+      "id": "L059",
       "date": "2018",
       "year": 2018,
       "iata": "DAL",
@@ -19637,7 +20287,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L050",
+      "id": "L060",
       "date": "2018",
       "year": 2018,
       "iata": "MCO",
@@ -19659,7 +20309,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L051",
+      "id": "L061",
       "date": "2018",
       "year": 2018,
       "iata": "CLE",
@@ -19681,7 +20331,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L052",
+      "id": "L062",
       "date": "2020",
       "year": 2020,
       "iata": "DTW",
@@ -19703,7 +20353,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L053",
+      "id": "L063",
       "date": "2022",
       "year": 2022,
       "iata": "LGA",
@@ -19725,7 +20375,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L054",
+      "id": "L064",
       "date": "2019",
       "year": 2019,
       "iata": "MRS",
@@ -19747,7 +20397,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L055",
+      "id": "L065",
       "date": "2020",
       "year": 2020,
       "iata": "BES",
@@ -19769,7 +20419,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L056",
+      "id": "L066",
       "date": "2020",
       "year": 2020,
       "iata": "UIP",
@@ -19791,7 +20441,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L057",
+      "id": "L067",
       "date": "2017",
       "year": 2017,
       "iata": "CDG",
@@ -19813,7 +20463,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L058",
+      "id": "L068",
       "date": "2026-03",
       "year": 2026,
       "iata": "BSL",
@@ -19835,7 +20485,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L059",
+      "id": "L069",
       "date": "2022",
       "year": 2022,
       "iata": "TAO",
@@ -19857,7 +20507,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L060",
+      "id": "L070",
       "date": "2026-03",
       "year": 2026,
       "iata": "TFU",
@@ -19880,7 +20530,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L061",
+      "id": "L071",
       "date": "2022",
       "year": 2022,
       "iata": "CAN",
@@ -19902,7 +20552,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L062",
+      "id": "L072",
       "date": "2022",
       "year": 2022,
       "iata": "KMG",
@@ -19924,7 +20574,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L063",
+      "id": "L073",
       "date": "2026-11",
       "year": 2026,
       "iata": "OKA",
@@ -19946,7 +20596,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L064",
+      "id": "L074",
       "date": "2026-11",
       "year": 2026,
       "iata": "ITM",
@@ -19968,7 +20618,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L065",
+      "id": "L075",
       "date": "2026-11",
       "year": 2026,
       "iata": "FUK",
@@ -19990,7 +20640,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L066",
+      "id": "L076",
       "date": "2026-11",
       "year": 2026,
       "iata": "CTS",
@@ -20012,7 +20662,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L067",
+      "id": "L077",
       "date": "2020-01",
       "year": 2020,
       "iata": "PPP",
@@ -20034,7 +20684,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L068",
+      "id": "L078",
       "date": "2024",
       "year": 2024,
       "iata": "PDX",
@@ -20056,7 +20706,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L069",
+      "id": "L079",
       "date": "2019-01",
       "year": 2019,
       "iata": "GMP",
@@ -20078,7 +20728,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L070",
+      "id": "L080",
       "date": "2024",
       "year": 2024,
       "iata": "BRS",
@@ -20100,7 +20750,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L071",
+      "id": "L081",
       "date": "2020-07",
       "year": 2020,
       "iata": "ITM",
@@ -20122,7 +20772,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L072",
+      "id": "L082",
       "date": "2024-04",
       "year": 2024,
       "iata": "DTW",
@@ -20145,7 +20795,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L073",
+      "id": "L083",
       "date": "2017",
       "year": 2017,
       "iata": "MSP",
@@ -20168,7 +20818,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L074",
+      "id": "L084",
       "date": "2008",
       "year": 2008,
       "iata": "BNE",
@@ -20190,7 +20840,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L075",
+      "id": "L085",
       "date": "2014",
       "year": 2014,
       "iata": "RDU",
@@ -20212,7 +20862,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L076",
+      "id": "L086",
       "date": "2015",
       "year": 2015,
       "iata": "MKE",
@@ -20234,7 +20884,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L077",
+      "id": "L087",
       "date": "2013-11",
       "year": 2013,
       "iata": "RAK",
@@ -20256,7 +20906,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L078",
+      "id": "L088",
       "date": "2015-05",
       "year": 2015,
       "iata": "STN",
@@ -20278,7 +20928,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L079",
+      "id": "L089",
       "date": "2023",
       "year": 2023,
       "iata": "BHX",
@@ -20300,7 +20950,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L080",
+      "id": "L090",
       "date": "2016",
       "year": 2016,
       "iata": "LAX",
@@ -20323,7 +20973,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L081",
+      "id": "L091",
       "date": "2010-10",
       "year": 2010,
       "iata": "NBO",
@@ -20346,7 +20996,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L082",
+      "id": "L092",
       "date": "2014-02",
       "year": 2014,
       "iata": "ADD",
@@ -20369,7 +21019,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L083",
+      "id": "L093",
       "date": "2013-12",
       "year": 2013,
       "iata": "WAW",
@@ -20392,7 +21042,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L084",
+      "id": "L094",
       "date": "2014-09",
       "year": 2014,
       "iata": "KRK",
@@ -20415,7 +21065,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L085",
+      "id": "L095",
       "date": "2019",
       "year": 2019,
       "iata": "CMN",
@@ -20439,7 +21089,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L086",
+      "id": "L096",
       "date": "2011-07",
       "year": 2011,
       "iata": "HRG",
@@ -20462,7 +21112,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L087",
+      "id": "L097",
       "date": "2011-08",
       "year": 2011,
       "iata": "VVO",
@@ -20484,7 +21134,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L088",
+      "id": "L098",
       "date": "2012-10",
       "year": 2012,
       "iata": "AHA",
@@ -20506,7 +21156,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L089",
+      "id": "L099",
       "date": "2012-06",
       "year": 2012,
       "iata": "KMG",
@@ -20528,7 +21178,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L090",
+      "id": "L100",
       "date": "2014-09",
       "year": 2014,
       "iata": "ANC",
@@ -20551,7 +21201,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L091",
+      "id": "L101",
       "date": "2020-10",
       "year": 2020,
       "iata": "SAV",
@@ -20574,7 +21224,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L092",
+      "id": "L102",
       "date": "2013-10",
       "year": 2013,
       "iata": "TSN",
@@ -20596,7 +21246,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L093",
+      "id": "L103",
       "date": "2016-02",
       "year": 2016,
       "iata": "MOT",
@@ -20619,7 +21269,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L094",
+      "id": "L104",
       "date": "2020-06",
       "year": 2020,
       "iata": "RIX",
@@ -20641,7 +21291,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L095",
+      "id": "L105",
       "date": "2020-03",
       "year": 2020,
       "iata": "PUF",
@@ -20663,7 +21313,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L096",
+      "id": "L106",
       "date": "2024-08",
       "year": 2024,
       "iata": "PUF",
@@ -20685,7 +21335,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L097",
+      "id": "L107",
       "date": "2024-05",
       "year": 2024,
       "iata": "RNO",
@@ -20707,7 +21357,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L098",
+      "id": "L108",
       "date": "2018-01",
       "year": 2018,
       "iata": "PNS",
@@ -20730,7 +21380,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L099",
+      "id": "L109",
       "date": "2010-03-29",
       "year": 2010,
       "iata": "LGW",
@@ -20754,7 +21404,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L100",
+      "id": "L110",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "FRA",
@@ -20778,7 +21428,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L101",
+      "id": "L111",
       "date": "2009-12",
       "year": 2009,
       "iata": "KBP",
@@ -20801,7 +21451,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L102",
+      "id": "L112",
       "date": "2010-03-17",
       "year": 2010,
       "iata": "VOL",
@@ -20824,7 +21474,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L103",
+      "id": "L113",
       "date": "2010-10-20",
       "year": 2010,
       "iata": "DAR",
@@ -20847,7 +21497,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L104",
+      "id": "L114",
       "date": "2010-08-24",
       "year": 2010,
       "iata": "GVA",
@@ -20870,7 +21520,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L105",
+      "id": "L115",
       "date": "2018",
       "year": 2018,
       "iata": "MCO",
@@ -20892,7 +21542,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L106",
+      "id": "L116",
       "date": "日期未披露",
       "year": 0,
       "iata": "DTW",
@@ -20915,7 +21565,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L107",
+      "id": "L117",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "AKL",
@@ -20938,7 +21588,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L108",
+      "id": "L118",
       "date": "2020-02",
       "year": 2020,
       "iata": "LSI",
@@ -20960,7 +21610,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L109",
+      "id": "L119",
       "date": "2026-08",
       "year": 2026,
       "iata": "CGN",
@@ -20982,7 +21632,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L110",
+      "id": "L120",
       "date": "2026-08",
       "year": 2026,
       "iata": "NUE",
@@ -21004,7 +21654,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L111",
+      "id": "L121",
       "date": "2026-08",
       "year": 2026,
       "iata": "FRA",
@@ -21026,7 +21676,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L112",
+      "id": "L122",
       "date": "2024",
       "year": 2024,
       "iata": "LGW",
@@ -21048,7 +21698,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L113",
+      "id": "L123",
       "date": "2024",
       "year": 2024,
       "iata": "EDI",
@@ -21070,7 +21720,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L114",
+      "id": "L124",
       "date": "2025-01",
       "year": 2025,
       "iata": "SMF",
@@ -21092,7 +21742,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L115",
+      "id": "L125",
       "date": "2024",
       "year": 2024,
       "iata": "CPT",
@@ -21114,7 +21764,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L116",
+      "id": "L126",
       "date": "2018",
       "year": 2018,
       "iata": "NTE",
@@ -21136,7 +21786,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L117",
+      "id": "L127",
       "date": "2018",
       "year": 2018,
       "iata": "MPL",
@@ -21158,7 +21808,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L118",
+      "id": "L128",
       "date": "2018",
       "year": 2018,
       "iata": "TLS",
@@ -21180,7 +21830,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L119",
+      "id": "L129",
       "date": "2018",
       "year": 2018,
       "iata": "NCE",
@@ -21202,7 +21852,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L120",
+      "id": "L130",
       "date": "2018",
       "year": 2018,
       "iata": "BOD",
@@ -21224,7 +21874,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L121",
+      "id": "L131",
       "date": "2018",
       "year": 2018,
       "iata": "BVA",
@@ -21246,7 +21896,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L122",
+      "id": "L132",
       "date": "2018",
       "year": 2018,
       "iata": "SSH",
@@ -21268,7 +21918,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L123",
+      "id": "L133",
       "date": "2018",
       "year": 2018,
       "iata": "CRL",
@@ -21290,7 +21940,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L124",
+      "id": "L134",
       "date": "2018",
       "year": 2018,
       "iata": "GVA",
@@ -21312,7 +21962,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L125",
+      "id": "L135",
       "date": "2018",
       "year": 2018,
       "iata": "LHR",
@@ -21334,7 +21984,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L126",
+      "id": "L136",
       "date": "2018",
       "year": 2018,
       "iata": "ATL",
@@ -21356,7 +22006,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L127",
+      "id": "L137",
       "date": "2018",
       "year": 2018,
       "iata": "YUL",
@@ -21379,7 +22029,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L128",
+      "id": "L138",
       "date": "2025-07",
       "year": 2025,
       "iata": "HNL",
@@ -21401,7 +22051,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L129",
+      "id": "L139",
       "date": "2025-07",
       "year": 2025,
       "iata": "ITO",
@@ -21423,7 +22073,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L130",
+      "id": "L140",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "FLL",
@@ -21446,7 +22096,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L131",
+      "id": "L141",
       "date": "日期未披露",
       "year": 0,
       "iata": "ATZ",
@@ -21469,7 +22119,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L132",
+      "id": "L142",
       "date": "日期未披露",
       "year": 0,
       "iata": "HBE",
@@ -21492,7 +22142,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L133",
+      "id": "L143",
       "date": "日期未披露",
       "year": 0,
       "iata": "HRG",
