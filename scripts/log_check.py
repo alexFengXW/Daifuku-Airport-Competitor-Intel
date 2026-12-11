@@ -1,26 +1,52 @@
-#!/usr/bin/env python3
-"""Append an audited check and advance one source's next due date."""
-import argparse
+"""写入一条来源巡检记录（checks 表），并同步该来源的 last_checked。
+
+每日更新时，凡是「查过但没有新增」的来源，都应该留一条 unchanged 记录，
+否则下轮无法区分「没查」和「查了没有」。这条规则比补数据更重要：
+缺口要能被看见。
+
+用法：
+    python scripts/log_check.py S193 unchanged "扫描 DFW 2026-08~12 共 36 份董事会文件，无 daifuku/elite line 命中"
+    python scripts/log_check.py S175 blocked "Cloudflare 403，出口已切回国内节点"
+
+outcome 约定：unchanged / changed / blocked / error
+"""
+from __future__ import annotations
+
 import sqlite3
-from datetime import datetime, timezone
+import sys
+from datetime import datetime
 from pathlib import Path
 
-DB = Path(__file__).resolve().parents[1] / 'data' / 'daifuku_intel.sqlite3'
-parser = argparse.ArgumentParser()
-parser.add_argument('source_id')
-parser.add_argument('outcome', choices=['unchanged','changed','blocked','closed','error'])
-parser.add_argument('summary')
-parser.add_argument('--observed-date', help='YYYY-MM-DD date of the original announcement, if known')
-parser.add_argument('--previous-state')
-parser.add_argument('--new-state')
-args = parser.parse_args()
-now = datetime.now(timezone.utc).isoformat(timespec='seconds')
-with sqlite3.connect(DB) as db:
-    db.execute('PRAGMA foreign_keys=ON')
-    if not db.execute('SELECT 1 FROM sources WHERE id=?',(args.source_id,)).fetchone():
-        parser.error('unknown source_id')
-    db.execute('INSERT INTO checks(source_id,checked_at,outcome,observed_date,summary,previous_state,new_state) VALUES(?,?,?,?,?,?,?)',
-               (args.source_id,now,args.outcome,args.observed_date,args.summary,args.previous_state,args.new_state))
-    db.execute('UPDATE sources SET last_checked=?, last_change=CASE WHEN ?="changed" THEN ? ELSE last_change END, access_status=CASE WHEN ?="blocked" THEN "blocked" WHEN ? IN ("unchanged","changed") THEN "open" ELSE access_status END WHERE id=?',
-               (now,args.outcome,now,args.outcome,args.outcome,args.source_id))
-print(f'Logged {args.source_id}: {args.outcome} at {now}')
+ROOT = Path(__file__).resolve().parent.parent
+DB = ROOT / "data" / "daifuku_intel.sqlite3"
+
+
+def main() -> int:
+    if len(sys.argv) < 4:
+        print(__doc__)
+        return 2
+    source_id, outcome, summary = sys.argv[1], sys.argv[2], sys.argv[3]
+    now = datetime.now().astimezone().isoformat(timespec="seconds")
+    today = datetime.now().date().isoformat()
+
+    db = sqlite3.connect(DB)
+    cur = db.cursor()
+    row = cur.execute("SELECT id FROM sources WHERE id=?", (source_id,)).fetchone()
+    if not row:
+        print(f"来源 {source_id} 不存在")
+        return 1
+
+    cur.execute(
+        "INSERT INTO checks (source_id, checked_at, outcome, observed_date, summary)"
+        " VALUES (?,?,?,?,?)",
+        (source_id, now, outcome, today, summary),
+    )
+    cur.execute("UPDATE sources SET last_checked=? WHERE id=?", (today, source_id))
+    db.commit()
+    db.close()
+    print(f"{source_id} ← {outcome}：{summary[:60]}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

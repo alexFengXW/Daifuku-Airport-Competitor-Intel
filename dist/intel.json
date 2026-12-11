@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "method": "公司网络和控制权时间线覆盖集团已具名公司与公开地点；项目、招标和获标线索只限机场业务。集团财务注明集团口径，中标与交付分开标识。",
   "fx": {
     "asof": "2026-12-08",
@@ -1538,7 +1538,7 @@
       "active": true,
       "access_status": "open",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "last_change": "2026-12-07",
       "note": "2026-12-10 复核：AVN RFP 24-0156 仍列 Pending Council Approval，无签约/取消记录；旧系统保留 2025-04-14 前的正式招标。"
     },
@@ -4348,6 +4348,40 @@
       "note": "抬头为 Daifuku Airport America Corporation（30100 Cabot Drive, Novi, MI），致港方机械系统经理 Doug Sinclair，主题 SEA BHS Operations Support；Rev.2 更新了人工费率与选项 4、5 的报价，原始报价提交于 2024 年 8 月。"
     },
     {
+      "id": "S328",
+      "url": "https://apps.dfwairport.com/board/",
+      "title": "DFW 董事会文件索引（每月例会与委员会包）",
+      "publisher": "DFW Airport Board",
+      "kind": "业主董事会文件",
+      "category": "机场项目",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "last_change": "2026-12-11",
+      "note": "按月列出全部董事会/委员会议程与附件 PDF，2026 年 8–12 月共 11 场次 36 份文件。"
+    },
+    {
+      "id": "S329",
+      "url": "https://flypittsburgh.bonfirehub.com/portal/",
+      "title": "PIT 采购门户（Bonfire）：历史招标与授标",
+      "publisher": "Allegheny County Airport Authority",
+      "kind": "政府采购平台",
+      "category": "机场项目",
+      "country_code": "US",
+      "priority": 2,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "last_change": "2026-12-11",
+      "note": "公开 JSON 接口 /PublicPortal/getPastPublicOpportunitiesSectionData，可读全部历史招标（144 个）。"
+    },
+    {
       "id": "S33",
       "url": "https://www.daifuku.com/ir/assets/FY2026Q3e_presentation.pdf#page=6",
       "title": "FY2026 三季度业绩简报",
@@ -5261,7 +5295,7 @@
       "active": true,
       "access_status": "open",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-09T13:11:53+08:00",
+      "last_checked": "2026-12-11",
       "last_change": null,
       "note": "用于后续核对 8c 项目最终批准与合同签署。 本轮复核2026-12-09：会议纪要入口未出现新的签署结果。"
     },
@@ -5363,7 +5397,7 @@
       "active": true,
       "access_status": "open",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-11",
       "last_change": null,
       "note": "委员会仅建议 Full Commission 授予 2024–27 新合约；不能以此单独认定续约签署。"
     },
