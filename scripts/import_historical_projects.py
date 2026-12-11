@@ -122,6 +122,8 @@ def main() -> int:
             sid += 1
 
         new_id = f"P{pid}"
+        award_date = rec.get("award_date") or str(year)
+        award_status = rec.get("award_status") or "原文项目档案披露"
         if not args.dry_run:
             db.execute(
                 """insert into projects(id,name,airport,iata,country_code,country,region,latitude,longitude,
@@ -134,7 +136,7 @@ def main() -> int:
                  rec.get("milestone", ""), rec.get("metric", ""), rec.get("amount", ""),
                  rec.get("amount_basis", ""), rec.get("caveat", ""),
                  json.dumps(src_ids, ensure_ascii=False), rec.get("city", ""),
-                 rec.get("award_date") or str(year), rec.get("award_status", ""), rec.get("award_note", "")),
+                 award_date, award_status, rec.get("award_note", "")),
             )
         existing.append({"id": new_id, "iata": rec["iata"].upper(), "name": rec["name"],
                          "stage": stage, "award_date": rec.get("award_date") or str(year),

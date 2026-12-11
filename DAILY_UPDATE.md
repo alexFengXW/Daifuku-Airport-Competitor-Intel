@@ -161,3 +161,32 @@ python scripts/search_pos_meetings.py Daifuku --since 2024-01-01 --scan   # 下�
 ### 下一步（需业主决定）
 - 单日 10+10 的硬指标在**公开渠道**已连续不可达：高产的业主董事会与采购门户（TSA、DFW、PIT、SEA、TED）已扫到边界，剩余增量集中在①扫描件 PDF（需 OCR）②需登录/人机验证的门户（MIA、PHX Legistar、DEN、LAX）③总包内部授标名单（不公开）。
 - 建议把指标改成**滚动窗口**（如 7 日内 30 + 30），并对上述三类缺口单列「待人工 / 待 OCR」队列，而不是每日强行凑数。
+
+## 2026-12-11 扫描记录（第二次运行，当日 16:00 后）
+
+当日指标实况：**足迹 0/10 · 供应链 2/10 · 过往项目 9/20**（缺口 10 / 8 / 11，不填充）。
+
+### 新增入库
+| 类型 | 内容 | 证据 |
+|---|---|---|
+| 供应链 SL101 | ABBA Staffing（PF-C）：大福在 DFW PA1705 登机桥维保中承诺 20.74% M/WBE 参与由其承担 | DFW 董事会 2025-06-05 议程 docid=147840 p34（S331） |
+| 供应链 SL102 | TWG Supply, Inc（WM-C）：Elite Line 合同 2024-11 变更令，SBE 承诺 35.60%、当期 32.56% | DFW 董事会 2024-11-14 议程 docid=147226 p17（S332） |
+| 过往项目 P137–P145 | OAJ 2015-08 / CHS 2016 / SNA 2011-11 / OGG 2010-06 / YQB 2017-12 / SBP 2017 / SFB 2021 / DCA 新指廊 2021-04 / CAE 2023 | Airport Improvement 项目档案（S333–S341） |
+| 补录升级 | P124 FLL T4 CBIS：Jervis B. Webb 为 BHS 制造商，2021-01 上线，$38.2m（待核实→已交付）；P63 SMF T-B：2024-09 完工、$15.5m（待核实→已授标，运维在履） | S342、S92 |
+
+### 已跑渠道与结果
+| 渠道 | 动作 | 结果 |
+|---|---|---|
+| `daifuku.com` 新闻库 + `sitemap_gl/jp.xml`（660/719 URL） | 当年新闻 7 条、airport 相关各 5 条；53 个 casestudy 仅 Melbourne 为机场 | 全部在库，**无新增** |
+| `daifukuatec.com`（机场独立站，sitemap 146 URL） | 20 个 case-study + 15 条机场新闻 | DEN/IAH/SEA/BNE/MUC/EWR/LGA/MIA/DTW/MCO/DAL/YYZ/AMS/BRS/WUH/KUL/MEL/LSI/BES/MRS/CTS/KMG/TFU 均在库 |
+| TED `api.ted.europa.eu` | `winner-name~"daifuku"`（2 条）、`FT~("daifuku")`（14 条无中标人） | 仅 Air'py、Shannon，均已在库（O42/O06） |
+| PTT `passengerterminaltoday.com` | 站内搜索 HTML 可抓（约 8 条），RSS 与分页 403；文章页现由 Azure 网关挡回 403 | 无可取证新条目 |
+| DFW 董事会门户（往年年份） | `?year=2024`（91 份）、`?year=2025`（148 份）全文检索 | 命中的均为已入库的 PA1705（O29）与 Elite Line $5.53m（O41）；另得上述两家分包商 |
+| **`airportimprovement.com` 站内搜索** | 关键词：Daifuku、Logan Teleflex、Jervis B. Webb、Jervis Webb、Daifuku Airport Technologies | 每词最多 5 页（约 30 条），命中 9 个未入库机场项目 + 2 条待核实记录可定案 |
+| 公共 SearXNG / Bing / DDG / Brave / Startpage / Mojeek | 通用搜索 | 全部被反爬拦截，无通用搜索入口 |
+
+### 结论
+1. 足迹仍为 0：TSA/DFW/TED/SEA/PIT 等已入库渠道当日无新授标，且 Daifuku 2025–2026 无新机场中标公告。
+2. 供应链 +2 来自 DFW 董事会文件里的 M/WBE、SBE 分包承诺，是「业主董事会文件 → 分包商名单」这条链路的首次跑通，后续可复制到其他业主的授标附件。
+3. 过往项目 +9 说明：**行业媒体的项目档案是可枚举、可检索的富矿**，但其索引深度有限（每关键词 5 页），且只能拿到 2010–2024 的北美中小机场项目；国际项目仍依赖业主/厂商原文。
+4. 20 条/日的过往项目指标在现有渠道下不可持续：Daifuku 自有语料（官网 + Atec + 案例库）已被吃尽，媒体档案按关键词翻页后单日可得 8–12 条，之后需转向「业主董事会历史档案 + 机场总包商项目页」逐城挖掘，单日产出会降到 3–5 条。

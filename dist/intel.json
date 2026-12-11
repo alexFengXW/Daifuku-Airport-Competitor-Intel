@@ -4416,6 +4416,159 @@
       "note": "TED 公告检索接口可读字段：buyer Air'py、winner Daifuku Logan + Smith Detection、total-value €1,016,400.96；正文 PDF 返回 202 空体，需人工打开核对具体机场。"
     },
     {
+      "id": "S331",
+      "url": "https://apps.dfwairport.com/board/doc.php?docid=147840&date=Jun%205,%202025",
+      "title": "DFW 董事会 2025-06-05 议程：PA1705 登机桥维保授标、7 家投标表与 M/WBE 承诺",
+      "publisher": "Dallas Fort Worth International Airport",
+      "kind": "业主董事会文件",
+      "category": "投标足迹",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "last_change": "2026-12-11",
+      "note": "p34：Daifuku 承诺 20.74% M/WBE，由 ABBA Staffing (PF-C) 承担；p28 为 7 家投标报价表。"
+    },
+    {
+      "id": "S332",
+      "url": "https://apps.dfwairport.com/board/doc.php?docid=147226&date=Nov%2014,%202024",
+      "title": "DFW 董事会 2024-11-14 议程：Elite Line 登机桥维保变更令与 SBE 承诺",
+      "publisher": "Dallas Fort Worth International Airport",
+      "kind": "业主董事会文件",
+      "category": "投标足迹",
+      "country_code": "USA",
+      "priority": 1,
+      "frequency_days": 30,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "last_change": "2026-12-11",
+      "note": "p17：Daifuku 承诺 35.60% SBE，由 TWG Supply, Inc (WM-C) 承担，当期实际 32.56%。"
+    },
+    {
+      "id": "S333",
+      "url": "https://airportimprovement.com/article/albert-ellis-airport-sequences-funding-build-small-terminal-big-airport-swag/",
+      "title": "Albert Ellis Airport Sequences Funding to Build Small Terminal with Big-Airport",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S334",
+      "url": "https://airportimprovement.com/article/charleston-intl-renovates-terminal-just-time-record-setting-growth/",
+      "title": "Charleston Int'l Renovates Terminal Just in Time for Record-Setting Growth",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S335",
+      "url": "https://airportimprovement.com/article/john-wayne-airport-adds-third-passenger-terminal/",
+      "title": "John Wayne Airport Adds Third Passenger Terminal",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S336",
+      "url": "https://airportimprovement.com/article/kahului-airport-adds-inline-explosive-detection/",
+      "title": "Kahului Airport Adds Inline Explosive Detection",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S337",
+      "url": "https://airportimprovement.com/article/quebec-city-jean-lesage-int-l-prepares-terminal-airfield-2020-traffic/",
+      "title": "Quebec City Jean Lesage Int'l Prepares Terminal & Airfield for 2020 Traffic",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "CAN",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S338",
+      "url": "https://airportimprovement.com/article/san-luis-obispo-regional-celebrates-new-terminal/",
+      "title": "San Luis Obispo Regional Celebrates New Terminal",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S339",
+      "url": "https://airportimprovement.com/article/expansion-renovations-orlando-sanford-int-l-eliminate-pain-points-streamline-operations/",
+      "title": "Expansion, Renovations at Orlando Sanford Int'l Eliminate Pain Points, Streamline Operations",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
       "id": "S34",
       "url": "https://www.daifuku.com/ir/assets/profile2026_en.pdf#page=5",
       "title": "2026 公司概览：Airport 业务战略",
@@ -4431,6 +4584,57 @@
       "last_checked": "2026-12-06",
       "last_change": null,
       "note": "本轮核对；后续按原公告更新"
+    },
+    {
+      "id": "S340",
+      "url": "https://airportimprovement.com/article/new-concourse-reagan-national-adds-14-gates-american-airlines/",
+      "title": "New Concourse at Reagan National Adds 14 Gates for American Airlines",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S341",
+      "url": "https://airportimprovement.com/article/columbia-metropolitan-upgrades-baggage-system-and-ticketing-lobby/",
+      "title": "Columbia Metropolitan Upgrades Baggage System and Ticketing Lobby",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 180,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12",
+      "last_change": "2026-12-12",
+      "note": "历史项目原文出处"
+    },
+    {
+      "id": "S342",
+      "url": "https://airportimprovement.com/article/experience-pays-fourth-baggage-inspection-system-project-fort-lauderdale-int-l/",
+      "title": "Experience Pays Off in Fourth Baggage Inspection System Project at Fort Lauderdale",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "投标足迹",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 90,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "last_change": "2026-12-11",
+      "note": "Terminal 4 CBIS：BHS 制造商 Jervis B. Webb；2019-04-01 开工、2021-01-29 上线；$38.2m。"
     },
     {
       "id": "S35",
@@ -6641,17 +6845,16 @@
       "latitude": 26.0742,
       "longitude": -80.1506,
       "category": "BHS",
-      "scope": "Big Dog县级投标附件自述为Daifuku America下级分包，负责T4 BHS采购安装；承包商项目页另载其协调TSA BHIS并与Whiting-Turner建设CBIS。",
-      "stage": "阶段待核实",
-      "stage_asof": "2026-12-09",
+      "scope": "Terminal 4 行李检查系统（CBIS）重建：BHS 制造商 Jervis B. Webb，CTX 9800 由 Smiths 提供、Brock 做控制，2021-01 上线；$38.2m 为项目总投资。",
+      "stage": "已交付",
+      "stage_asof": "2021-01",
       "milestone": "2019-12资质材料自述NTE US$3m、计划2020-12完工；未找到业主合同、付款或最终验收文本。",
       "metric": "Big Dog自述BHS采购安装NTE $3.0m（待合同核实）",
       "amount": "",
       "amount_basis": "",
-      "caveat": "历史线索，不是近期获标。不同材料对CBIS与BHS合同链说法不一；金额是下级包上限而非Daifuku收入。",
+      "caveat": "媒体项目档案口径；大福（Jervis B. Webb）合同额未单列。",
       "source_ids": [
-        "S289",
-        "S290"
+        "S342"
       ],
       "city": "劳德代尔堡",
       "award_date": "",
@@ -6963,6 +7166,105 @@
       }
     },
     {
+      "id": "P137",
+      "name": "OAJ · 新航站楼行李系统",
+      "airport": "Albert J. Ellis",
+      "iata": "OAJ",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 34.8292,
+      "longitude": -77.6121,
+      "category": "BHS",
+      "scope": "新航站楼行李系统由 Grinnell Logan Teleflex（后并入大福）供货安装；航站楼 2015-08 启用。",
+      "stage": "已交付",
+      "stage_asof": "2015",
+      "milestone": "",
+      "metric": "",
+      "amount": "$43.9m",
+      "amount_basis": "项目总投资（非大福合同额）",
+      "caveat": "媒体项目档案口径；分包合同额未披露。",
+      "source_ids": [
+        "S333"
+      ],
+      "city": "Jacksonville, NC",
+      "award_date": "2015-08",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": {
+        "usd_m": 43.9,
+        "jpy_m": 7052.9,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P138",
+      "name": "CHS · 航站楼改扩建出港行李系统",
+      "airport": "Charleston International",
+      "iata": "CHS",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 32.8986,
+      "longitude": -80.0405,
+      "category": "BHS",
+      "scope": "航站楼改扩建中出港行李系统（Outbound BHS）由 Logan Teleflex 承担，进港系统为 Vanderlande；2016 年完工。",
+      "stage": "已交付",
+      "stage_asof": "2016",
+      "milestone": "",
+      "metric": "",
+      "amount": "$200m",
+      "amount_basis": "项目总投资（非大福合同额）",
+      "caveat": "媒体项目档案口径；大福分包额未披露。",
+      "source_ids": [
+        "S334"
+      ],
+      "city": "Charleston, SC",
+      "award_date": "2016",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": {
+        "usd_m": 200.0,
+        "jpy_m": 32131.66,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P139",
+      "name": "SNA · Terminal C 行李系统",
+      "airport": "John Wayne",
+      "iata": "SNA",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 33.6757,
+      "longitude": -117.8682,
+      "category": "BHS",
+      "scope": "Terminal C 行李系统设计-建造由 Jervis B. Webb（大福机场技术）承担；航站楼 2011-11 中旬启用。",
+      "stage": "已交付",
+      "stage_asof": "2011",
+      "milestone": "",
+      "metric": "",
+      "amount": "$211.5m",
+      "amount_basis": "项目总投资（非大福合同额）",
+      "caveat": "媒体项目档案口径；BHS 合同额未单列。",
+      "source_ids": [
+        "S335"
+      ],
+      "city": "Santa Ana, CA",
+      "award_date": "2011-11",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": {
+        "usd_m": 211.5,
+        "jpy_m": 33979.23,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
       "id": "P14",
       "name": "WUH · Terminal 3",
       "airport": "Wuhan Tianhe International Airport",
@@ -6987,6 +7289,184 @@
       "city": "武汉",
       "award_date": "",
       "award_status": "",
+      "award_note": "",
+      "money_display": null
+    },
+    {
+      "id": "P140",
+      "name": "OGG · 内联 EDS 行李系统运维",
+      "airport": "Kahului",
+      "iata": "OGG",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 20.8986,
+      "longitude": -156.4305,
+      "category": "BHS",
+      "scope": "内联行李系统 2010-06 投用（BHS 由 Horsley 承建），系统维护与运行由 Elite Line Services（大福子公司）承担。",
+      "stage": "已交付",
+      "stage_asof": "2010",
+      "milestone": "",
+      "metric": "",
+      "amount": "$24.6m",
+      "amount_basis": "系统投资（非大福合同额）",
+      "caveat": "大福角色为运维，非设备供货；运维合同额未披露。",
+      "source_ids": [
+        "S336"
+      ],
+      "city": "Maui, HI",
+      "award_date": "2010-06",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": {
+        "usd_m": 24.6,
+        "jpy_m": 3952.19,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P141",
+      "name": "YQB · 新航站楼行李系统",
+      "airport": "Québec City Jean Lesage",
+      "iata": "YQB",
+      "country_code": "CAN",
+      "country": "加拿大",
+      "region": "北美",
+      "latitude": 46.7911,
+      "longitude": -71.3933,
+      "category": "BHS",
+      "scope": "新航站楼行李处理系统由 Daifuku 供货；航站楼 2017-12 对旅客开放。",
+      "stage": "已交付",
+      "stage_asof": "2017",
+      "milestone": "",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "未披露",
+      "caveat": "媒体项目档案口径；合同额未披露。",
+      "source_ids": [
+        "S337"
+      ],
+      "city": "Québec City",
+      "award_date": "2017-12",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": null
+    },
+    {
+      "id": "P142",
+      "name": "SBP · 新航站楼行李系统",
+      "airport": "San Luis Obispo Regional",
+      "iata": "SBP",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 35.2372,
+      "longitude": -120.6426,
+      "category": "BHS",
+      "scope": "新航站楼行李系统由 Logan Teleflex/Daifuku 承担；2015-10 开工，2017 年航站楼启用。",
+      "stage": "已交付",
+      "stage_asof": "2017",
+      "milestone": "",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "未披露",
+      "caveat": "媒体项目档案口径；合同额未披露。",
+      "source_ids": [
+        "S338"
+      ],
+      "city": "San Luis Obispo, CA",
+      "award_date": "2017",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": null
+    },
+    {
+      "id": "P143",
+      "name": "SFB · 航站楼扩建行李转盘",
+      "airport": "Orlando Sanford International",
+      "iata": "SFB",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 28.7776,
+      "longitude": -81.2375,
+      "category": "BHS",
+      "scope": "航站楼扩建新增 3 台到港行李转盘，设备由 Logan Teleflex（现属大福）制造；扩建 2018 开工、2021 完工。",
+      "stage": "已交付",
+      "stage_asof": "2021",
+      "milestone": "",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "未披露",
+      "caveat": "媒体项目档案口径；设备合同额未披露。",
+      "source_ids": [
+        "S339"
+      ],
+      "city": "Sanford, FL",
+      "award_date": "2021",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": null
+    },
+    {
+      "id": "P144",
+      "name": "DCA · 新指廊 BHS 扩建",
+      "airport": "Reagan National",
+      "iata": "DCA",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 38.8512,
+      "longitude": -77.0402,
+      "category": "BHS",
+      "scope": "新增 14 登机口指廊（230,000 sqft）的行李处理系统由 Jervis B. Webb 承担；2021-04 软开放。",
+      "stage": "已交付",
+      "stage_asof": "2021",
+      "milestone": "",
+      "metric": "",
+      "amount": "$391.5m",
+      "amount_basis": "项目总投资（非大福合同额）",
+      "caveat": "与既有 P60（DCA BHS 维保合同）为不同合同；BHS 合同额未单列。",
+      "source_ids": [
+        "S340"
+      ],
+      "city": "Arlington, VA",
+      "award_date": "2021-04",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": {
+        "usd_m": 391.5,
+        "jpy_m": 62897.73,
+        "qualifier": "",
+        "original_currency": "USD"
+      }
+    },
+    {
+      "id": "P145",
+      "name": "CAE · 新建行李系统与票务大厅改造",
+      "airport": "Columbia Metropolitan",
+      "iata": "CAE",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 33.9388,
+      "longitude": -81.1195,
+      "category": "BHS",
+      "scope": "新建 18,000 sqft 行李系统设施与票务大厅改造，2023 年初完工；系统维护由 Elite Line Services（大福子公司）承担。",
+      "stage": "已交付",
+      "stage_asof": "2023",
+      "milestone": "",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "未披露",
+      "caveat": "大福角色为系统维护，非设备供货；合同额未披露。",
+      "source_ids": [
+        "S341"
+      ],
+      "city": "Columbia, SC",
+      "award_date": "2023",
+      "award_status": "原文项目档案披露",
       "award_note": "",
       "money_display": null
     },
@@ -8413,14 +8893,14 @@
       "latitude": 38.6954,
       "longitude": -121.5908,
       "category": "BHS",
-      "scope": "机场经理访谈确认大福为 T-B 行李系统 O&M 承包商，且有十年升级与维保协议；2024 现代化工程由 Brock 主承包、Redwood 电气施工。",
-      "stage": "阶段待核实",
-      "stage_asof": "2025-01",
+      "scope": "Terminal B 行李系统现代化（2021 启动评估、2024-09 完工，$15.5m）：Brock 主承包、Redwood 电气施工，Daifuku Services America 参与；机场与大福另签 10 年升级维保协议，运维在履。",
+      "stage": "已授标",
+      "stage_asof": "2024-09",
       "milestone": "2024-09 升级完成；2025-01 业主经理访谈披露 Daifuku 运维",
       "metric": "在役系统数字化改造",
       "amount": "",
       "amount_basis": "",
-      "caveat": "升级总投资不是大福合同额；公开访谈未写十年协议起止日期。",
+      "caveat": "阶段按「运维合同在履」记为已授标；改造工程本身已完工。",
       "source_ids": [
         "S92"
       ],
@@ -19246,6 +19726,54 @@
       "source_ids": [
         "S106"
       ]
+    },
+    {
+      "id": "SL101",
+      "name": "ABBA Staffing",
+      "role": "人员派遣分包（M/WBE，PF-C）",
+      "summary": "DFW 登机桥维保合同 PA1705 中，大福承诺的 20.74% M/WBE 参与率由 ABBA Staffing 承担；董事会文件未列分包金额。",
+      "period": "2025-06 起（PA1705 五年期）",
+      "project": "DFW · 登机桥维保（PA1705）",
+      "location": "达拉斯-沃斯堡, TX",
+      "airport": "DFW",
+      "amount": "未披露",
+      "amount_basis": "仅披露 M/WBE 参与率 20.74%，未列分包金额",
+      "hq": "美国",
+      "hq_country": "美国",
+      "relation": "大福分包（人员派遣）· 供方",
+      "role_group": "人力/服务分包",
+      "relation_group": "已授标·直接分包",
+      "evidence_level": "业主董事会文件（含 M/WBE 承诺）",
+      "todo": "补分包金额与合同期",
+      "source_url": "https://apps.dfwairport.com/board/doc.php?docid=147840&date=Jun%205,%202025",
+      "source_id": "S331",
+      "source_ids": [
+        "S331"
+      ]
+    },
+    {
+      "id": "SL102",
+      "name": "TWG Supply, Inc",
+      "role": "物资供应分包（SBE，WM-C）",
+      "summary": "DFW 登机桥维保合同（Elite Line Services，签约主体 Daifuku Services America）2024-11 变更令时，大福承诺的 35.60% SBE 参与率由 TWG Supply 承担，当期实际 32.56%；未列分包金额。",
+      "period": "2024-11（变更令当期）",
+      "project": "DFW · 登机桥维保（Elite Line 合同，2024 变更令）",
+      "location": "达拉斯-沃斯堡, TX",
+      "airport": "DFW",
+      "amount": "未披露",
+      "amount_basis": "仅披露 SBE 参与率 35.60%（当期 32.56%），未列分包金额",
+      "hq": "美国",
+      "hq_country": "美国",
+      "relation": "大福分包（物资供应）· 供方",
+      "role_group": "设备/物资供应",
+      "relation_group": "已授标·直接分包",
+      "evidence_level": "业主董事会文件（含 SBE 承诺）",
+      "todo": "补分包金额与供货范围",
+      "source_url": "https://apps.dfwairport.com/board/doc.php?docid=147226&date=Nov%2014,%202024",
+      "source_id": "S332",
+      "source_ids": [
+        "S332"
+      ]
     }
   ],
   "project_ledger": [
@@ -21109,6 +21637,28 @@
     },
     {
       "id": "L084",
+      "date": "2024-09",
+      "year": 2024,
+      "iata": "SMF",
+      "airport": "SMF · T-B 在役 BHS 运维",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "中标",
+      "title": "已授标",
+      "summary": "Terminal B 行李系统现代化（2021 启动评估、2024-09 完工，$15.5m）：Brock 主承包、Redwood 电气施工，Daifuku Services America 参与；机场与大福另签 10 年升级维保协议，运维在履。",
+      "role": "阶段按「运维合同在履」记为已授标；改造工程本身已完工。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S92"
+      ],
+      "project_id": "P63",
+      "outcome_id": ""
+    },
+    {
+      "id": "L085",
       "date": "2017",
       "year": 2017,
       "iata": "MSP",
@@ -21131,7 +21681,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L085",
+      "id": "L086",
       "date": "2008",
       "year": 2008,
       "iata": "BNE",
@@ -21153,7 +21703,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L086",
+      "id": "L087",
       "date": "2014",
       "year": 2014,
       "iata": "RDU",
@@ -21175,7 +21725,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L087",
+      "id": "L088",
       "date": "2015",
       "year": 2015,
       "iata": "MKE",
@@ -21197,7 +21747,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L088",
+      "id": "L089",
       "date": "2013-11",
       "year": 2013,
       "iata": "RAK",
@@ -21219,7 +21769,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L089",
+      "id": "L090",
       "date": "2015-05",
       "year": 2015,
       "iata": "STN",
@@ -21241,7 +21791,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L090",
+      "id": "L091",
       "date": "2023",
       "year": 2023,
       "iata": "BHX",
@@ -21263,7 +21813,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L091",
+      "id": "L092",
       "date": "2016",
       "year": 2016,
       "iata": "LAX",
@@ -21286,7 +21836,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L092",
+      "id": "L093",
       "date": "2010-10",
       "year": 2010,
       "iata": "NBO",
@@ -21309,7 +21859,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L093",
+      "id": "L094",
       "date": "2014-02",
       "year": 2014,
       "iata": "ADD",
@@ -21332,7 +21882,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L094",
+      "id": "L095",
       "date": "2013-12",
       "year": 2013,
       "iata": "WAW",
@@ -21355,7 +21905,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L095",
+      "id": "L096",
       "date": "2014-09",
       "year": 2014,
       "iata": "KRK",
@@ -21378,7 +21928,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L096",
+      "id": "L097",
       "date": "2019",
       "year": 2019,
       "iata": "CMN",
@@ -21402,7 +21952,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L097",
+      "id": "L098",
       "date": "2011-07",
       "year": 2011,
       "iata": "HRG",
@@ -21425,7 +21975,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L098",
+      "id": "L099",
       "date": "2011-08",
       "year": 2011,
       "iata": "VVO",
@@ -21447,7 +21997,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L099",
+      "id": "L100",
       "date": "2012-10",
       "year": 2012,
       "iata": "AHA",
@@ -21469,7 +22019,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L100",
+      "id": "L101",
       "date": "2012-06",
       "year": 2012,
       "iata": "KMG",
@@ -21491,7 +22041,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L101",
+      "id": "L102",
       "date": "2014-09",
       "year": 2014,
       "iata": "ANC",
@@ -21514,7 +22064,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L102",
+      "id": "L103",
       "date": "2020-10",
       "year": 2020,
       "iata": "SAV",
@@ -21537,7 +22087,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L103",
+      "id": "L104",
       "date": "2013-10",
       "year": 2013,
       "iata": "TSN",
@@ -21559,7 +22109,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L104",
+      "id": "L105",
       "date": "2016-02",
       "year": 2016,
       "iata": "MOT",
@@ -21582,7 +22132,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L105",
+      "id": "L106",
       "date": "2020-06",
       "year": 2020,
       "iata": "RIX",
@@ -21604,7 +22154,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L106",
+      "id": "L107",
       "date": "2020-03",
       "year": 2020,
       "iata": "PUF",
@@ -21626,7 +22176,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L107",
+      "id": "L108",
       "date": "2024-08",
       "year": 2024,
       "iata": "PUF",
@@ -21648,7 +22198,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L108",
+      "id": "L109",
       "date": "2024-05",
       "year": 2024,
       "iata": "RNO",
@@ -21670,7 +22220,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L109",
+      "id": "L110",
       "date": "2018-01",
       "year": 2018,
       "iata": "PNS",
@@ -21693,7 +22243,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L110",
+      "id": "L111",
       "date": "2010-03-29",
       "year": 2010,
       "iata": "LGW",
@@ -21717,7 +22267,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L111",
+      "id": "L112",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "FRA",
@@ -21741,7 +22291,29 @@
       "outcome_id": ""
     },
     {
-      "id": "L112",
+      "id": "L113",
+      "date": "2021-01",
+      "year": 2021,
+      "iata": "FLL",
+      "airport": "FLL · Terminal 4 BHS采购安装分包线索",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "Terminal 4 行李检查系统（CBIS）重建：BHS 制造商 Jervis B. Webb，CTX 9800 由 Smiths 提供、Brock 做控制，2021-01 上线；$38.2m 为项目总投资。",
+      "role": "媒体项目档案口径；大福（Jervis B. Webb）合同额未单列。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S342"
+      ],
+      "project_id": "P124",
+      "outcome_id": ""
+    },
+    {
+      "id": "L114",
       "date": "2009-12",
       "year": 2009,
       "iata": "KBP",
@@ -21764,7 +22336,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L113",
+      "id": "L115",
       "date": "2010-03-17",
       "year": 2010,
       "iata": "VOL",
@@ -21787,7 +22359,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L114",
+      "id": "L116",
       "date": "2010-10-20",
       "year": 2010,
       "iata": "DAR",
@@ -21810,7 +22382,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L115",
+      "id": "L117",
       "date": "2010-08-24",
       "year": 2010,
       "iata": "GVA",
@@ -21833,7 +22405,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L116",
+      "id": "L118",
       "date": "2018",
       "year": 2018,
       "iata": "MCO",
@@ -21855,7 +22427,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L117",
+      "id": "L119",
       "date": "日期未披露",
       "year": 0,
       "iata": "DTW",
@@ -21878,7 +22450,205 @@
       "outcome_id": ""
     },
     {
-      "id": "L118",
+      "id": "L120",
+      "date": "2015-08",
+      "year": 2015,
+      "iata": "OAJ",
+      "airport": "OAJ · 新航站楼行李系统",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "新航站楼行李系统由 Grinnell Logan Teleflex（后并入大福）供货安装；航站楼 2015-08 启用。",
+      "role": "媒体项目档案口径；分包合同额未披露。",
+      "amount_m": 43.9,
+      "amount_basis": "项目总投资（非大福合同额）",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S333"
+      ],
+      "project_id": "P137",
+      "outcome_id": ""
+    },
+    {
+      "id": "L121",
+      "date": "2016",
+      "year": 2016,
+      "iata": "CHS",
+      "airport": "CHS · 航站楼改扩建出港行李系统",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "航站楼改扩建中出港行李系统（Outbound BHS）由 Logan Teleflex 承担，进港系统为 Vanderlande；2016 年完工。",
+      "role": "媒体项目档案口径；大福分包额未披露。",
+      "amount_m": 200.0,
+      "amount_basis": "项目总投资（非大福合同额）",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S334"
+      ],
+      "project_id": "P138",
+      "outcome_id": ""
+    },
+    {
+      "id": "L122",
+      "date": "2011-11",
+      "year": 2011,
+      "iata": "SNA",
+      "airport": "SNA · Terminal C 行李系统",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "Terminal C 行李系统设计-建造由 Jervis B. Webb（大福机场技术）承担；航站楼 2011-11 中旬启用。",
+      "role": "媒体项目档案口径；BHS 合同额未单列。",
+      "amount_m": 211.5,
+      "amount_basis": "项目总投资（非大福合同额）",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S335"
+      ],
+      "project_id": "P139",
+      "outcome_id": ""
+    },
+    {
+      "id": "L123",
+      "date": "2010-06",
+      "year": 2010,
+      "iata": "OGG",
+      "airport": "OGG · 内联 EDS 行李系统运维",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "内联行李系统 2010-06 投用（BHS 由 Horsley 承建），系统维护与运行由 Elite Line Services（大福子公司）承担。",
+      "role": "大福角色为运维，非设备供货；运维合同额未披露。",
+      "amount_m": 24.6,
+      "amount_basis": "系统投资（非大福合同额）",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S336"
+      ],
+      "project_id": "P140",
+      "outcome_id": ""
+    },
+    {
+      "id": "L124",
+      "date": "2017-12",
+      "year": 2017,
+      "iata": "YQB",
+      "airport": "YQB · 新航站楼行李系统",
+      "country": "加拿大",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "新航站楼行李处理系统由 Daifuku 供货；航站楼 2017-12 对旅客开放。",
+      "role": "媒体项目档案口径；合同额未披露。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S337"
+      ],
+      "project_id": "P141",
+      "outcome_id": ""
+    },
+    {
+      "id": "L125",
+      "date": "2017",
+      "year": 2017,
+      "iata": "SBP",
+      "airport": "SBP · 新航站楼行李系统",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "新航站楼行李系统由 Logan Teleflex/Daifuku 承担；2015-10 开工，2017 年航站楼启用。",
+      "role": "媒体项目档案口径；合同额未披露。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S338"
+      ],
+      "project_id": "P142",
+      "outcome_id": ""
+    },
+    {
+      "id": "L126",
+      "date": "2021",
+      "year": 2021,
+      "iata": "SFB",
+      "airport": "SFB · 航站楼扩建行李转盘",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "航站楼扩建新增 3 台到港行李转盘，设备由 Logan Teleflex（现属大福）制造；扩建 2018 开工、2021 完工。",
+      "role": "媒体项目档案口径；设备合同额未披露。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S339"
+      ],
+      "project_id": "P143",
+      "outcome_id": ""
+    },
+    {
+      "id": "L127",
+      "date": "2021-04",
+      "year": 2021,
+      "iata": "DCA",
+      "airport": "DCA · 新指廊 BHS 扩建",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "新增 14 登机口指廊（230,000 sqft）的行李处理系统由 Jervis B. Webb 承担；2021-04 软开放。",
+      "role": "与既有 P60（DCA BHS 维保合同）为不同合同；BHS 合同额未单列。",
+      "amount_m": 391.5,
+      "amount_basis": "项目总投资（非大福合同额）",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S340"
+      ],
+      "project_id": "P144",
+      "outcome_id": ""
+    },
+    {
+      "id": "L128",
+      "date": "2023",
+      "year": 2023,
+      "iata": "CAE",
+      "airport": "CAE · 新建行李系统与票务大厅改造",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "已交付",
+      "summary": "新建 18,000 sqft 行李系统设施与票务大厅改造，2023 年初完工；系统维护由 Elite Line Services（大福子公司）承担。",
+      "role": "大福角色为系统维护，非设备供货；合同额未披露。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S341"
+      ],
+      "project_id": "P145",
+      "outcome_id": ""
+    },
+    {
+      "id": "L129",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "AKL",
@@ -21901,7 +22671,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L119",
+      "id": "L130",
       "date": "2020-02",
       "year": 2020,
       "iata": "LSI",
@@ -21923,7 +22693,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L120",
+      "id": "L131",
       "date": "2026-08",
       "year": 2026,
       "iata": "CGN",
@@ -21945,7 +22715,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L121",
+      "id": "L132",
       "date": "2026-08",
       "year": 2026,
       "iata": "NUE",
@@ -21967,7 +22737,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L122",
+      "id": "L133",
       "date": "2026-08",
       "year": 2026,
       "iata": "FRA",
@@ -21989,7 +22759,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L123",
+      "id": "L134",
       "date": "2024",
       "year": 2024,
       "iata": "LGW",
@@ -22011,7 +22781,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L124",
+      "id": "L135",
       "date": "2024",
       "year": 2024,
       "iata": "EDI",
@@ -22033,29 +22803,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L125",
-      "date": "2025-01",
-      "year": 2025,
-      "iata": "SMF",
-      "airport": "SMF · T-B 在役 BHS 运维",
-      "country": "美国",
-      "region": "北美",
-      "category": "BHS",
-      "result": "存量在位",
-      "title": "在册 · 非机会",
-      "summary": "机场经理访谈确认大福为 T-B 行李系统 O&M 承包商，且有十年升级与维保协议；2024 现代化工程由 Brock 主承包、Redwood 电气施工。",
-      "role": "升级总投资不是大福合同额；公开访谈未写十年协议起止日期。",
-      "amount_m": null,
-      "amount_basis": "未披露",
-      "confidence": "线索",
-      "source_ids": [
-        "S92"
-      ],
-      "project_id": "P63",
-      "outcome_id": ""
-    },
-    {
-      "id": "L126",
+      "id": "L136",
       "date": "2024",
       "year": 2024,
       "iata": "CPT",
@@ -22077,7 +22825,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L127",
+      "id": "L137",
       "date": "2018",
       "year": 2018,
       "iata": "NTE",
@@ -22099,7 +22847,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L128",
+      "id": "L138",
       "date": "2018",
       "year": 2018,
       "iata": "MPL",
@@ -22121,7 +22869,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L129",
+      "id": "L139",
       "date": "2018",
       "year": 2018,
       "iata": "TLS",
@@ -22143,7 +22891,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L130",
+      "id": "L140",
       "date": "2018",
       "year": 2018,
       "iata": "NCE",
@@ -22165,7 +22913,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L131",
+      "id": "L141",
       "date": "2018",
       "year": 2018,
       "iata": "BOD",
@@ -22187,7 +22935,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L132",
+      "id": "L142",
       "date": "2018",
       "year": 2018,
       "iata": "BVA",
@@ -22209,7 +22957,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L133",
+      "id": "L143",
       "date": "2018",
       "year": 2018,
       "iata": "SSH",
@@ -22231,7 +22979,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L134",
+      "id": "L144",
       "date": "2018",
       "year": 2018,
       "iata": "CRL",
@@ -22253,7 +23001,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L135",
+      "id": "L145",
       "date": "2018",
       "year": 2018,
       "iata": "GVA",
@@ -22275,7 +23023,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L136",
+      "id": "L146",
       "date": "2018",
       "year": 2018,
       "iata": "LHR",
@@ -22297,7 +23045,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L137",
+      "id": "L147",
       "date": "2018",
       "year": 2018,
       "iata": "ATL",
@@ -22319,7 +23067,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L138",
+      "id": "L148",
       "date": "2018",
       "year": 2018,
       "iata": "YUL",
@@ -22342,7 +23090,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L139",
+      "id": "L149",
       "date": "2025-07",
       "year": 2025,
       "iata": "HNL",
@@ -22364,7 +23112,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L140",
+      "id": "L150",
       "date": "2025-07",
       "year": 2025,
       "iata": "ITO",
@@ -22386,30 +23134,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L141",
-      "date": "2026-12-09",
-      "year": 2026,
-      "iata": "FLL",
-      "airport": "FLL · Terminal 4 BHS采购安装分包线索",
-      "country": "美国",
-      "region": "北美",
-      "category": "BHS",
-      "result": "待定标",
-      "title": "线索 · 待定标",
-      "summary": "Big Dog县级投标附件自述为Daifuku America下级分包，负责T4 BHS采购安装；承包商项目页另载其协调TSA BHIS并与Whiting-Turner建设CBIS。",
-      "role": "历史线索，不是近期获标。不同材料对CBIS与BHS合同链说法不一；金额是下级包上限而非Daifuku收入。",
-      "amount_m": null,
-      "amount_basis": "未披露",
-      "confidence": "线索",
-      "source_ids": [
-        "S289",
-        "S290"
-      ],
-      "project_id": "P124",
-      "outcome_id": ""
-    },
-    {
-      "id": "L142",
+      "id": "L151",
       "date": "日期未披露",
       "year": 0,
       "iata": "ATZ",
@@ -22432,7 +23157,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L143",
+      "id": "L152",
       "date": "日期未披露",
       "year": 0,
       "iata": "HBE",
@@ -22455,7 +23180,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L144",
+      "id": "L153",
       "date": "日期未披露",
       "year": 0,
       "iata": "HRG",
