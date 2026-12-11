@@ -257,3 +257,9 @@
 }
 .hero-credit{position:absolute;right:22px;bottom:14px;z-index:3;font-size:.66rem;color:#ffffff5c;letter-spacing:.04em}
 @media(max-width:760px){.hero-credit{right:16px;bottom:10px;font-size:.6rem}}
+
+/* 统计条：按条目数自动均分一行（首页 4 项 / 追踪页 6 项） */
+.stats-grid{grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:0}
+.stats-grid>div{padding:0 22px;align-items:flex-start}
+.stats-grid>div:first-child{padding-left:0}
+.stats-grid span{line-height:1.4}
