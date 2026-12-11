@@ -229,8 +229,8 @@
 .subject-art{opacity:1}
 
 /* ---------- Hero：全幅照片 + 文字叠加（按大福官网 banner 的处理方式） ---------- */
-.hero.hero-photo{position:relative;display:flex;align-items:center;min-height:560px;padding:0;overflow:hidden;background:#071c2e url("assets/hero-daifuku-hq.jpg") no-repeat 72% 58% / cover}
-.hero-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,#04162af7 0%,#051d33e8 36%,#061f3585 62%,#061f3326 100%)}
+.hero.hero-photo{position:relative;display:flex;align-items:center;min-height:560px;padding:0;overflow:hidden;background:#071c2e url("assets/hero-osaka.jpg") no-repeat center center/cover}
+.hero-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#04162af2 0%,#051d33d9 30%,#061f3570 50%,#061f3320 70%,#061f3300 100%)}
 .hero-photo:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(0deg,#04162ad6,transparent);pointer-events:none}
 .hero-photo .hero-grid{position:relative;z-index:2;min-height:560px;display:flex;align-items:center;padding:76px 0 68px;gap:0;grid-template-columns:none}
 .hero-copy{max-width:680px;min-width:0}
@@ -301,10 +301,10 @@
 
 /* ---------- 页面左侧分区导轨（文字标签） ---------- */
 .section-rail{display:none}
-@media(min-width:1560px){
-  .section-rail{display:flex;flex-direction:column;gap:2px;position:fixed;top:50%;transform:translateY(-50%);left:max(6px,calc((100vw - 1240px)/2 - 148px));z-index:24;padding:14px 10px;border-radius:10px;background:#062032a8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px #04192c2e}
+@media(min-width:1430px){
+  .section-rail{display:flex;flex-direction:column;gap:2px;position:fixed;top:50%;transform:translateY(-50%);left:max(8px,calc((100vw - 1240px)/2 - 96px));z-index:24;padding:12px 9px;border-radius:10px;background:#062032a8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px #04192c2e}
 }
-.section-rail a{display:block;padding:6px 2px 6px 7px;text-decoration:none;font-size:.66rem;font-weight:650;line-height:1.35;letter-spacing:.01em;color:#b6cad5;white-space:nowrap;transition:color .2s ease,padding .2s ease}
+.section-rail a{display:block;padding:6px 2px 6px 7px;text-decoration:none;font-size:.68rem;font-weight:650;line-height:1.35;letter-spacing:.01em;color:#b6cad5;white-space:nowrap;transition:color .2s ease,padding .2s ease}
 .section-rail a:hover{color:#e6f3f9}
 .section-rail a.active{color:#dce95a;font-weight:850;padding-left:10px;position:relative}
 .section-rail a.active:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:3px;height:14px;border-radius:2px;background:#dce95a}
@@ -314,3 +314,9 @@
 .section-head{align-items:flex-start}
 .section-head>p{padding-top:31px;margin-top:0}
 @media(max-width:760px){.section-head>p{padding-top:0}}
+
+
+/* 窄屏：整幅压暗，保证文字可读 */
+@media(max-width:900px){
+  .hero-photo:before{background:linear-gradient(90deg,#04162af8 0%,#04162aef 55%,#04162ad6 100%)}
+}
