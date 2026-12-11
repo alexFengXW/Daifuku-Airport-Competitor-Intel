@@ -301,11 +301,16 @@
 
 /* ---------- 页面左侧分区导轨（文字标签） ---------- */
 .section-rail{display:none}
-@media(min-width:1500px){
-  .section-rail{display:flex;flex-direction:column;gap:2px;position:fixed;top:50%;transform:translateY(-50%);left:10px;z-index:24;padding:20px 17px;border-radius:12px;background:#062032a8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px #04192c2e}
+@media(min-width:1560px){
+  .section-rail{display:flex;flex-direction:column;gap:2px;position:fixed;top:50%;transform:translateY(-50%);left:max(6px,calc((100vw - 1240px)/2 - 148px));z-index:24;padding:14px 10px;border-radius:10px;background:#062032a8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px #04192c2e}
 }
-.section-rail a{display:block;padding:7px 2px 7px 8px;text-decoration:none;font-size:.76rem;font-weight:650;line-height:1.35;letter-spacing:.01em;color:#b6cad5;white-space:nowrap;transition:color .2s ease,padding .2s ease}
+.section-rail a{display:block;padding:6px 2px 6px 7px;text-decoration:none;font-size:.66rem;font-weight:650;line-height:1.35;letter-spacing:.01em;color:#b6cad5;white-space:nowrap;transition:color .2s ease,padding .2s ease}
 .section-rail a:hover{color:#e6f3f9}
-.section-rail a.active{color:#dce95a;font-weight:850;padding-left:12px;position:relative}
+.section-rail a.active{color:#dce95a;font-weight:850;padding-left:10px;position:relative}
 .section-rail a.active:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:3px;height:14px;border-radius:2px;background:#dce95a}
 .section-rail a:focus-visible{outline:2px solid #dce95a;outline-offset:2px;border-radius:2px}
+
+/* 区块标题：右侧说明与左侧大标题同一水平线 */
+.section-head{align-items:flex-start}
+.section-head>p{padding-top:31px;margin-top:0}
+@media(max-width:760px){.section-head>p{padding-top:0}}
