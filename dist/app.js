@@ -554,3 +554,32 @@
   }
   fetch('intel.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(d=>{data=d;dialogSetup();setupLinkReports();const page=document.body.dataset.page;if(page==='about')return about();if(page==='tracking')return tracking();if(page==='comparison')return comparison();}).catch(err=>{const main=document.querySelector('main');const box=document.createElement('p');box.className='scope-note';box.textContent=`数据载入失败：${err.message}。请核对站点数据快照。`;main.prepend(box);});
 })();
+
+/* 页面左侧分区导轨：随滚动点亮当前区块 */
+(function () {
+  const rail = document.querySelector('.section-rail');
+  if (!rail) return;
+  const links = [...rail.querySelectorAll('a')];
+  const targets = links.map(a => document.getElementById(a.dataset.target)).filter(Boolean);
+  if (!targets.length) return;
+  const setActive = id => links.forEach(a => a.classList.toggle('active', a.dataset.target === id));
+  const update = () => {
+    const probe = window.scrollY + window.innerHeight * 0.34;
+    let current = null;
+    targets.forEach(sec => {
+      const top = sec.getBoundingClientRect().top + window.scrollY;
+      if (top <= probe) current = sec.id;
+    });
+    setActive(current || targets[0].id);
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  links.forEach(a => a.addEventListener('click', e => {
+    const t = document.getElementById(a.dataset.target);
+    if (!t) return;
+    e.preventDefault();
+    window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth' });
+    setActive(a.dataset.target);
+  }));
+  update();
+})();

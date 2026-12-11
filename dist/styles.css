@@ -298,20 +298,16 @@
   .stats-grid>div:nth-child(2n+1){padding-left:0}
 }
 
-/* Hero 右侧：本页快速定位 */
-.hero-photo .hero-grid{display:flex;align-items:center;justify-content:space-between;gap:52px}
-.hero-toc{position:relative;z-index:2;width:352px;flex:0 0 352px;margin-left:auto;background:#04182c66;border:1px solid #ffffff1f;padding:16px 20px;backdrop-filter:blur(3px)}
-.ht-label{display:block;font-size:.64rem;letter-spacing:.2em;color:#9ec9d8;font-weight:800;margin-bottom:4px}
-.hero-toc a{display:block;padding:8px 0;border-top:1px solid #ffffff1a;text-decoration:none}
-.hero-toc a:first-of-type{border-top:0}
-.hero-toc i{font-style:normal;font-size:.62rem;color:#dce95a;font-weight:800;letter-spacing:.1em;margin-right:8px}
-.hero-toc b{font-size:.82rem;color:#f1f8fb;font-weight:750}
-.hero-toc em{display:block;font-style:normal;font-size:.68rem;color:#a8c6d4;margin:2px 0 0 26px;line-height:1.5}
-.hero-toc a:hover b{color:#dce95a}
-@media(max-width:1080px){.hero-toc{width:300px;flex-basis:300px}}
-@media(max-width:760px){
-  .hero-photo .hero-grid{display:block}
-  .hero-toc{width:auto;flex:none;margin:26px 0 0;padding:14px 16px}
-  .hero-toc em{display:none}
-  .hero-toc a{padding:7px 0}
+
+/* ---------- 页面左侧分区导轨 ---------- */
+.section-rail{display:none}
+@media(min-width:1340px){
+  .section-rail{display:flex;flex-direction:column;gap:14px;position:fixed;top:50%;transform:translateY(-50%);left:clamp(10px,calc((100vw - 1240px)/2 - 58px),72px);z-index:24;padding:18px 12px;border-radius:24px;background:#0a2a3f47;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);box-shadow:0 12px 34px #04192c2e}
 }
+.section-rail a{position:relative;display:flex;align-items:center;height:12px;text-decoration:none;outline:none}
+.section-rail i{display:block;width:20px;height:2px;border-radius:1px;background:#a9c0cd;opacity:.5;transition:width .28s ease,background .28s ease,opacity .28s ease}
+.section-rail a:hover i{width:28px;opacity:.9;background:#dfeef5}
+.section-rail a.active i{width:36px;background:#dce95a;opacity:1;box-shadow:0 0 12px #dce95a66}
+.section-rail em{position:absolute;left:48px;top:50%;transform:translateY(-50%) translateX(-4px);white-space:nowrap;font-style:normal;font-size:.72rem;font-weight:700;color:#eaf4f9;background:#08283cd9;padding:5px 10px;border-radius:3px;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease}
+.section-rail a:hover em{opacity:1;transform:translateY(-50%) translateX(0)}
+.section-rail a:focus-visible i{outline:2px solid #dce95a;outline-offset:4px}
