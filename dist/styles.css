@@ -227,3 +227,33 @@
 .subject-rule small{color:#b9dae6;font-size:.66rem}
 .sa-labels text{fill:#c3e3ee}
 .subject-art{opacity:1}
+
+/* ---------- Hero：全幅照片 + 文字叠加（按大福官网 banner 的处理方式） ---------- */
+.hero.hero-photo{position:relative;display:flex;align-items:center;min-height:560px;padding:0;overflow:hidden;background:#071c2e url("assets/hero-bhs.jpg") no-repeat right center/cover}
+.hero-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,#04162af7 0%,#051d33e8 36%,#061f3585 62%,#061f3326 100%)}
+.hero-photo:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(0deg,#04162ad6,transparent);pointer-events:none}
+.hero-photo .hero-grid{position:relative;z-index:2;min-height:560px;display:flex;align-items:center;padding:76px 0 68px;gap:0;grid-template-columns:none}
+.hero-copy{max-width:680px;min-width:0}
+.hero-photo .eyebrow{color:#8fdcE4;letter-spacing:.22em}
+.hero-photo h1{font-size:clamp(2.7rem,5.2vw,4.55rem);line-height:1.08;letter-spacing:-.045em;margin:18px 0 16px;color:#fff;text-shadow:0 14px 44px #02101f8c}
+.hero-photo p{max-width:560px;color:#cfe3ee;font-size:1rem;line-height:1.85;margin:0;text-shadow:0 2px 14px #02101f66}
+.hero-photo .hero-actions{margin-top:30px;gap:24px}
+.hero-photo .btn{background:#dce95a;color:#12303f;padding:13px 25px;font-weight:850;letter-spacing:.01em}
+.hero-photo .btn:hover{background:#e7f26e}
+.hero-photo .ghost{border-bottom-color:#ffffff66;color:#f2f8fb}
+.hero-figures{display:flex;align-items:flex-end;gap:0;margin-top:38px;padding-top:17px;border-top:1px solid #ffffff2e;max-width:560px}
+.hero-figures>div{padding-right:30px;margin-right:30px;border-right:1px solid #ffffff26}
+.hero-figures b{display:block;color:#e9f16a;font-size:1.5rem;line-height:1.1;letter-spacing:-.02em}
+.hero-figures span{font-size:.74rem;color:#a7c7d6;letter-spacing:.06em}
+.hero-figures-note{margin-left:auto;font-size:.7rem;color:#8fb0c3;letter-spacing:.08em;white-space:nowrap;padding-bottom:3px}
+@media(max-width:760px){
+  .hero.hero-photo{min-height:0;background-position:62% center}
+  .hero-photo .hero-grid{min-height:0;padding:58px 0 46px}
+  .hero-photo h1{font-size:2.5rem}
+  .hero-photo p{font-size:.92rem}
+  .hero-figures{max-width:none}
+  .hero-figures>div{padding-right:18px;margin-right:18px}
+  .hero-figures-note{display:none}
+}
+.hero-credit{position:absolute;right:22px;bottom:14px;z-index:3;font-size:.66rem;color:#ffffff5c;letter-spacing:.04em}
+@media(max-width:760px){.hero-credit{right:16px;bottom:10px;font-size:.6rem}}
