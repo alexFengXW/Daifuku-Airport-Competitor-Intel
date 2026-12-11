@@ -96,3 +96,42 @@ python scripts/search_pos_meetings.py Daifuku --since 2024-01-01 --scan   # 下�
 
 ### 凤凰城：市议会文件仍是死角
 `phoenix.gov` 已可访问，但市议会日程/议案全部挂在 Legistar（403），市府自有页面只是导航壳，`/search?` 全 404。结论：PHX 的议会议案只能人工下载后交回解析，不再在站内绕。
+
+
+## 2026-12-11 扫描记录（当日新增：足迹 0 / 供应链 0）
+
+### 已跑渠道与结果
+| 渠道 | 动作 | 结果 |
+|---|---|---|
+| 美国联邦采购 `api.usaspending.gov` | 受奖方扩词 DAIFUKU / ELITE LINE SERVICES / JERVIS B WEBB / WYNRIGHT，2023-01-01 起全机构 A–D 类 | 9 条，全部已在库（O26/O31–O40）；**无新增**。ELITE LINE / JERVIS B WEBB / WYNRIGHT 无联邦合同 |
+| TSA 合同族 `70T*` | 逐条比对 `tender_outcomes.summary` | 70T04025F7672N014、70T04026F7672N015 均已在库（O37、O39） |
+| TED（EU）`api.ted.europa.eu/v3/notices/search` | winner-name 扩词 + baggage 关键词，2026 全年 | 仅 Air'py 503255-2024（已在库 S330）；无新增 |
+| DFW 董事会门户 `apps.dfwairport.com/board/` | 抓 2026-01-06 至 2026-12-09 全部 126 份议程/附件/纪要 PDF，逐页全文检索 `daifuku` | **0 命中**。文件均有文本层（非扫描件），检索可信 |
+| PIT 采购门户 Bonfire | 144 个历史机会全量，含 `IsPublicAward` 79 个 | 行李类仅 4 个备件/皮带包（2020、2022），**无大福**，无奖项名单可读 |
+| 西雅图港会议库 | `search_pos_meetings.py Daifuku --since 2025-01-01`；另检索 `baggage`、`Baggage Optimization` 全量 2026 文件 | 仅 2025-11-18 议程 8c（已在库 O18）；2026 年 30 份相关文件正文均无大福 |
+| GDELT 2.0 新闻 API | `"daifuku" baggage` / `"daifuku" airport`，2026 全年 | 0 条（检索窗口与索引限制，结果不可用） |
+| Bing / DuckDuckGo HTML | 站内与全站关键词 | 返回降级结果或 202 挑战页，不可用于取证 |
+| AviationPros 站内搜索 | Daifuku | 搜索页无结果注入，不可用 |
+
+### 结论与否决项
+1. 当日**没有**任何一条满足证据强度要求的新足迹；不填充、不推测，缺口如实记 0。
+2. TPA 2026 预算演示里的「Checked Baggage Technical Contract for Onsite Support / US$0.55m」只出现在 2026 年新提案清单，**未点名承包方**，且与 O18（US$3.4m，3+2 年，≈US$0.68m/年）口径年化相当，判定为同一合同的年度预算行，不新建记录。
+3. 联合技术、CAD 图纸类附件（Hensel Phelps TPA Airside D 微站）可枚举页面仅 8 个静态页，`wp-json` 与 `sitemap` 不暴露 `uploads/` 目录，无法批量取第二、第三个投标包的授标名单。
+
+### 渠道可达性更新（2026-12-11 实测）
+| 站点 | 状态 | 备注 |
+|---|---|---|
+| `apps.dfwairport.com/board/` | 200 | `doc.php?docid=` 直链 PDF 可取；2026 全年无大福 |
+| `flypittsburgh.bonfirehub.com/PublicPortal/...` | 200 | `getPastPublicOpportunitiesSectionData` 完整 JSON |
+| `tampaairport.com/business/procurement/...` | 200，但列表由 JS 渲染 | `/jsonapi` 与 `?_format=json` 均 403，取不到合同表 |
+| `tampaairsided.henselphelps.com` | 200（静态页） | `wp-json/wp/v2/media` 403；`page-sitemap.xml` 仅 8 页 |
+| `cltairport.com/business/contract-opportunities/` | 200 | 实际跳 `charlottenc.gov` 市级采购系统，需另接线 |
+| `vendors.planetbids.com/portal/16725`（SAN）、`/15598`（PDX） | 200 | 公开门户；机会列表走前端接口，未逐一枚举 |
+| `massport.com/business/bids-and-opportunities` | 200 | 有 Capital Bids / Upcoming Projects 两栏 |
+| `flydenver.com`、`flylax.com`、`yvr.ca` | 403 | 机房段被挡 |
+| `aviationpros.com/search` | 200 但无结果注入 | 站内搜索不可用；单篇 press-release 仍可直取 |
+| Bing / DuckDuckGo / Brave / Startpage / Mojeek | 挑战页 / 429 / 空结果 | 本轮全部不可用作取证入口 |
+
+### 下一步（需业主决定）
+- 单日 10+10 的硬指标在**公开渠道**已连续不可达：高产的业主董事会与采购门户（TSA、DFW、PIT、SEA、TED）已扫到边界，剩余增量集中在①扫描件 PDF（需 OCR）②需登录/人机验证的门户（MIA、PHX Legistar、DEN、LAX）③总包内部授标名单（不公开）。
+- 建议把指标改成**滚动窗口**（如 7 日内 30 + 30），并对上述三类缺口单列「待人工 / 待 OCR」队列，而不是每日强行凑数。
