@@ -168,3 +168,13 @@
 .sc-note b{font-size:.95rem}
 .sc-note p{line-height:1.75}
 .sc-note #pair-line{color:#0d6284;font-weight:700}
+
+/* 签约主体与别名：改为对照表，避免与上方时间线抢夺主视觉 */
+.alias-block{border-top:1px solid var(--line);margin:30px 0 0;padding-top:22px}
+.alias-table-wrap{overflow-x:auto}
+.alias-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.alias-table th{text-align:left;font-size:.7rem;letter-spacing:.04em;color:#7b93a0;font-weight:800;padding:0 12px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.alias-table td{padding:11px 12px;border-bottom:1px solid #e7eff2;vertical-align:top;color:#456779;line-height:1.6}
+.alias-table td:first-child{color:#123c4a;white-space:nowrap}
+.alias-table td b{color:#123c4a}
+.alias-table tr:hover td{background:#f4fafc}

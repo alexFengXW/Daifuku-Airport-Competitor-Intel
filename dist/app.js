@@ -486,8 +486,19 @@
   }
   function tracking() {
     const aliases=data.entity_aliases||[];
+    if($('corporate-timeline')&&data.corporate_events){
+      const timeline=$('corporate-timeline');
+      const events=[...data.corporate_events].sort((a,b)=>a.event_date.localeCompare(b.event_date)||a.id.localeCompare(b.id));
+      if($('corporate-summary'))$('corporate-summary').textContent=`${events.length} 个关键节点 · 从创立、机场业务并购到 2026 年最新并表披露；这不是所有法人变更的完整登记册。`;
+      timeline.replaceChildren(...events.map(e=>{
+        const card=document.createElement('article');card.className='timeline-event';
+        const moneyBlock=e.money_display?`<div class="evidence-money"><strong>US$${compactMoney(e.money_display.usd_m)}m</strong><small>≈ ¥${compactMoney(e.money_display.jpy_m)}m · ${esc(fxNote())}</small><small>${esc(e.amount_basis)}</small></div>`:'';
+        card.innerHTML=`<time>${esc(e.event_date)}</time><div class="timeline-event-body"><span class="timeline-type">${esc(e.event_type)}</span><h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p><p class="timeline-control"><b>控制权 / 组织变化：</b>${esc(e.ownership_change)}</p><p class="timeline-airport"><b>与机场业务的关系：</b>${esc(e.airport_relevance)}</p>${moneyBlock}${links(e.source_ids)}</div>`;
+        return card;
+      }));
+    }
     if($('alias-block')){
-      $('alias-block').innerHTML=aliases.length?`<h3>签约主体与别名</h3><p class="alias-intro">大福并不总用「Daifuku」签约。检索合同足迹时必须按下表扩词，否则会漏掉整段历史。</p><div class="alias-grid">${aliases.map(a=>`<article class="alias-card"><div class="alias-head"><b>${esc(a.alias)}</b><span class="alias-type">${esc(a.alias_type||'别名')}</span></div><p>${esc(a.canonical)}</p><small>${esc(a.jurisdiction||'')}${a.note?` · ${esc(a.note)}`:''}</small>${links(a.source_ids)}</article>`).join('')}</div>`:'';
+      $('alias-block').innerHTML=aliases.length?`<h3>附：签约主体与别名对照表</h3><p class="alias-intro">大福并不总用「Daifuku」签约。检索合同足迹时必须按下表扩词，否则会漏掉整段历史；同一主体的一律归并计数，不重复计入台账。</p><div class="alias-table-wrap"><table class="alias-table"><thead><tr><th>签约名 / 别名</th><th>对应法人</th><th>类型</th><th>属地与说明</th><th>依据</th></tr></thead><tbody>${aliases.map(a=>`<tr><td><b>${esc(a.alias)}</b></td><td>${esc(a.canonical)}</td><td><span class="alias-type">${esc(a.alias_type||'别名')}</span></td><td>${esc(a.jurisdiction||'')}${a.note?` · ${esc(a.note)}`:''}</td><td>${links(a.source_ids)}</td></tr>`).join('')}</tbody></table></div>`:'';
     }
     const ledger=data.project_ledger||[];
     const countResult=r=>ledger.filter(x=>x.result===r).length;
