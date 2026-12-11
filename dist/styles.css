@@ -263,3 +263,63 @@
 .stats-grid>div{padding:0 22px;align-items:flex-start}
 .stats-grid>div:first-child{padding-left:0}
 .stats-grid span{line-height:1.4}
+
+/* Hero：去掉数字上方的长横线，左侧只留标题、说明、按钮与数据 */
+.hero-figures{border-top:0;margin-top:30px;padding-top:0}
+.hero-photo p{margin-top:4px}
+
+/* 地图右侧：本页导航 */
+.page-toc{padding:24px 26px}
+.page-toc .side-top{letter-spacing:.13em}
+.toc-note{color:#8aa9b8;font-weight:700;letter-spacing:.06em;font-size:.68rem}
+.page-toc h3{font-size:1.2rem;margin:12px 0 14px}
+.toc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.toc-list li{border-bottom:1px solid #e7eff2}
+.toc-list a{display:block;padding:12px 0;text-decoration:none}
+.toc-list a:hover b{color:#0a719d}
+.toc-list b{display:block;font-size:.9rem;color:#123c4a;line-height:1.4}
+.toc-list span{display:block;font-size:.74rem;color:#6d8b99;line-height:1.55;margin-top:3px}
+.page-toc .inline-link{margin-top:16px}
+
+/* 地图下方：当前选择明细带 */
+.map-detail{border:1px solid #cfe0e8;background:#f4fafb;margin-top:14px;padding:18px 22px 20px}
+.map-detail .md-head{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#5c91a5;font-weight:800;font-size:.7rem;letter-spacing:.13em}
+.map-detail .md-head button{background:transparent;border:0;color:#0c6d9a;font-size:.77rem;font-weight:750;letter-spacing:0;margin-left:14px}
+.map-detail h3{font-size:1.15rem;margin:9px 0 4px}
+.map-detail>p{font-size:.82rem;color:#617b89;margin:0 0 10px}
+.map-detail .market-tags{max-height:96px;border-bottom:0;padding-bottom:8px}
+.map-detail .city-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.map-detail .market-projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;max-height:220px;overflow:auto}
+.map-detail .market-projects button{border:1px solid #dbe8ee;background:#fff;padding:9px 11px}
+
+/* 台账表格 */
+.ledger-table th,.ledger-table td{vertical-align:top}
+.ledger-table td.lg-airport b{display:block;color:#123c4a}
+.ledger-table td.lg-airport small{display:block;color:#7b93a0;font-size:.72rem;margin-top:2px}
+.ledger-table .lg-title{color:#5a7684;font-size:.78rem;margin-top:3px}
+.ledger-table tr.lg-row{cursor:pointer}
+.ledger-table tr.lg-row:hover td{background:#f4fafc}
+.ledger-table tr.lg-row.open td{background:#eef7fa}
+.ledger-table td.lg-money{white-space:nowrap}
+.ledger-table td.lg-money small{display:block;color:#7b93a0;font-size:.7rem;white-space:normal;max-width:220px}
+.ledger-table .sc-detail td{background:#f7fbfc;padding:16px 14px}
+.ledger-table .sc-detail p{margin:0 0 10px;color:#4f6b79;font-size:.83rem;line-height:1.75}
+.ledger-table .sc-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:.75rem;color:#6d8b99;margin-bottom:10px}
+.lg-empty{text-align:center;color:#7895a3;padding:26px 0!important}
+@media(max-width:760px){
+  .map-detail{padding:15px 16px 17px}
+  .map-detail .market-projects{grid-template-columns:1fr}
+  .ledger-table .sc-detail td{padding:13px 10px}
+}
+.ledger-table .outcome-badge{white-space:nowrap}
+.ledger-table th:nth-child(2),.ledger-table td:nth-child(2){width:104px}
+.ledger-table td:nth-child(3){white-space:nowrap;width:104px}
+.ledger-table th:nth-child(5),.ledger-table td:nth-child(5){width:190px}
+.ledger-table th:nth-child(6),.ledger-table td:nth-child(6){width:88px}
+.ledger-table .lg-src a{margin-right:12px}
+@media(max-width:760px){
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid>div{padding:0 14px 14px;border-right:1px solid #cadde5}
+  .stats-grid>div:nth-child(2n){border-right:0}
+  .stats-grid>div:nth-child(2n+1){padding-left:0}
+}
