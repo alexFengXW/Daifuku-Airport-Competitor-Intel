@@ -229,7 +229,7 @@
 .subject-art{opacity:1}
 
 /* ---------- Hero：全幅照片 + 文字叠加（按大福官网 banner 的处理方式） ---------- */
-.hero.hero-photo{position:relative;display:flex;align-items:center;min-height:560px;padding:0;overflow:hidden;background:#071c2e url("assets/hero-bhs.jpg") no-repeat right center/cover}
+.hero.hero-photo{position:relative;display:flex;align-items:center;min-height:560px;padding:0;overflow:hidden;background:#071c2e url("assets/hero-bhs-real.jpg") no-repeat 62% center/cover}
 .hero-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,#04162af7 0%,#051d33e8 36%,#061f3585 62%,#061f3326 100%)}
 .hero-photo:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(0deg,#04162ad6,transparent);pointer-events:none}
 .hero-photo .hero-grid{position:relative;z-index:2;min-height:560px;display:flex;align-items:center;padding:76px 0 68px;gap:0;grid-template-columns:none}
@@ -299,15 +299,13 @@
 }
 
 
-/* ---------- 页面左侧分区导轨 ---------- */
+/* ---------- 页面左侧分区导轨（文字标签） ---------- */
 .section-rail{display:none}
-@media(min-width:1340px){
-  .section-rail{display:flex;flex-direction:column;gap:14px;position:fixed;top:50%;transform:translateY(-50%);left:clamp(10px,calc((100vw - 1240px)/2 - 58px),72px);z-index:24;padding:18px 12px;border-radius:24px;background:#0a2a3f47;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);box-shadow:0 12px 34px #04192c2e}
+@media(min-width:1500px){
+  .section-rail{display:flex;flex-direction:column;gap:2px;position:fixed;top:50%;transform:translateY(-50%);left:10px;z-index:24;padding:20px 17px;border-radius:12px;background:#062032a8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px #04192c2e}
 }
-.section-rail a{position:relative;display:flex;align-items:center;height:12px;text-decoration:none;outline:none}
-.section-rail i{display:block;width:20px;height:2px;border-radius:1px;background:#a9c0cd;opacity:.5;transition:width .28s ease,background .28s ease,opacity .28s ease}
-.section-rail a:hover i{width:28px;opacity:.9;background:#dfeef5}
-.section-rail a.active i{width:36px;background:#dce95a;opacity:1;box-shadow:0 0 12px #dce95a66}
-.section-rail em{position:absolute;left:48px;top:50%;transform:translateY(-50%) translateX(-4px);white-space:nowrap;font-style:normal;font-size:.72rem;font-weight:700;color:#eaf4f9;background:#08283cd9;padding:5px 10px;border-radius:3px;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease}
-.section-rail a:hover em{opacity:1;transform:translateY(-50%) translateX(0)}
-.section-rail a:focus-visible i{outline:2px solid #dce95a;outline-offset:4px}
+.section-rail a{display:block;padding:7px 2px 7px 8px;text-decoration:none;font-size:.76rem;font-weight:650;line-height:1.35;letter-spacing:.01em;color:#b6cad5;white-space:nowrap;transition:color .2s ease,padding .2s ease}
+.section-rail a:hover{color:#e6f3f9}
+.section-rail a.active{color:#dce95a;font-weight:850;padding-left:12px;position:relative}
+.section-rail a.active:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:3px;height:14px;border-radius:2px;background:#dce95a}
+.section-rail a:focus-visible{outline:2px solid #dce95a;outline-offset:2px;border-radius:2px}
