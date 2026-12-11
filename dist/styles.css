@@ -229,7 +229,7 @@
 .subject-art{opacity:1}
 
 /* ---------- Hero：全幅照片 + 文字叠加（按大福官网 banner 的处理方式） ---------- */
-.hero.hero-photo{position:relative;display:flex;align-items:center;min-height:560px;padding:0;overflow:hidden;background:#071c2e url("assets/hero-bhs-real.jpg") no-repeat 62% center/cover}
+.hero.hero-photo{position:relative;display:flex;align-items:center;min-height:560px;padding:0;overflow:hidden;background:#071c2e url("assets/hero-daifuku-hq.jpg") no-repeat 72% 58% / cover}
 .hero-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,#04162af7 0%,#051d33e8 36%,#061f3585 62%,#061f3326 100%)}
 .hero-photo:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(0deg,#04162ad6,transparent);pointer-events:none}
 .hero-photo .hero-grid{position:relative;z-index:2;min-height:560px;display:flex;align-items:center;padding:76px 0 68px;gap:0;grid-template-columns:none}
