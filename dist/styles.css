@@ -336,3 +336,23 @@
 /* 中等宽度下说明栏略收，避免挤压长标题 */
 @media(max-width:1650px){.section-head>p{flex:0 1 560px;max-width:560px}}
 @media(max-width:1100px){.section-head>p{flex:0 1 480px;max-width:480px}}
+
+/* 地图卡片与右侧信息框等高，地图等比填充（裁切两端海域） */
+.map-layout{align-items:stretch}
+.map-shell{height:100%}
+.map-shell>svg{flex:1 1 auto;min-height:0;width:100%;height:100%;display:block}
+
+/* 地图与右侧信息框等高：地图随行高等比放大 */
+.map-layout{align-items:stretch}
+.map-shell{height:100%}
+.map-shell>svg{flex:1 1 auto;min-height:300px;width:100%;height:100%;display:block}
+@media(max-width:900px){.map-shell>svg{min-height:240px}}
+
+/* 财务区：标题与四张卡片之间收紧（用户反馈距离过远） */
+#finance .section-head{margin-bottom:14px}
+
+
+/* 2026-12-11：区块说明栏不再顶到容器右缘，改为紧跟标题块（用户反馈离标题太远） */
+.section-head{justify-content:flex-start;gap:clamp(44px,4vw,76px)}
+.section-head>div{flex:0 0 auto}
+@media(max-width:760px){.section-head{gap:0}}
