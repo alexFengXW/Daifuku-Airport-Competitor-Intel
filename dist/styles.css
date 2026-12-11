@@ -356,3 +356,7 @@
 .section-head{justify-content:flex-start;gap:clamp(44px,4vw,76px)}
 .section-head>div{flex:0 0 auto}
 @media(max-width:760px){.section-head{gap:0}}
+
+
+/* 2026-12-11：区块上下留白收紧（原 82/88 → 40/40），用户反馈区块之间差太高 */
+@media(min-width:761px){.section{padding-top:40px;padding-bottom:40px}}
