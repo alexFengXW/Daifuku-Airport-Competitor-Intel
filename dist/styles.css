@@ -302,7 +302,7 @@
 /* ---------- 页面左侧分区导轨（文字标签） ---------- */
 .section-rail{display:none}
 @media(min-width:1430px){
-  .section-rail{display:flex;flex-direction:column;gap:3px;position:fixed;top:50%;transform:translateY(-50%);left:max(8px,calc((100vw - 1240px)/2 - 84px));z-index:24;padding:16px 4px;border-radius:10px;background:#062032a8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px #04192c2e}
+  .section-rail{display:flex;flex-direction:column;gap:3px;position:fixed;top:50%;transform:translateY(-50%);left:max(8px,calc((57.5vw - 662px)/2));z-index:24;padding:16px 4px;border-radius:10px;background:#062032a8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px #04192c2e}
 }
 .section-rail a{display:block;padding:11px 0 11px 4px;text-decoration:none;font-size:.75rem;font-weight:650;line-height:1.3;letter-spacing:-.02em;color:#b6cad5;white-space:nowrap;transition:color .2s ease,padding .2s ease}
 .section-rail a:hover{color:#e6f3f9}
@@ -319,4 +319,14 @@
 /* 窄屏：整幅压暗，保证文字可读 */
 @media(max-width:900px){
   .hero-photo:before{background:linear-gradient(90deg,#04162af8 0%,#04162aef 55%,#04162ad6 100%)}
+}
+
+
+/* hero：导轨+文案作为一个整体，在深色区域内水平居中 */
+@media(min-width:1430px){
+  .hero-photo .hero-grid{max-width:none;width:100%;padding-left:0;padding-right:0}
+  .hero-photo .hero-copy{margin-left:max(24px,calc((57.5vw - 662px)/2 + 102px));margin-right:0}
+}
+@media(max-width:1429px){
+  .hero-photo .hero-copy{margin-left:0;margin-right:0}
 }
