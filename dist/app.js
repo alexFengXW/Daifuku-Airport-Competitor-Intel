@@ -401,21 +401,22 @@
     $('map-back').addEventListener('click',()=>selectRegion(market.region==='全部'?'全部':market.region));
     $('map-zoom-in').addEventListener('click',()=>setZoom(market.scale*1.35));
     $('map-zoom-out').addEventListener('click',()=>setZoom(market.scale/1.35));
-    $('partner-record-count').textContent=data.partners.length;
-    $('component-supplier-count').textContent=unique(data.partners.filter(p=>p.evidence_level?.includes('部件级供应')).map(p=>p.name)).length;
-    $('direct-subcontract-count').textContent=data.partners.filter(p=>p.evidence_level?.startsWith('已授标 · 直接分包')).length;
-    $('new-partner-count').textContent=data.partners.filter(p=>['R32','R33','R34','R35','R36','R37','R38'].includes(p.id)).length;
-    const partners=$('partner-grid');
-    const evidenceRank = level => level?.startsWith('已授标') ? 0 : level?.startsWith('已供货') || level?.startsWith('已交付') ? 1 : level?.startsWith('报价计划') ? 2 : 3;
-    [...data.partners].sort((a,b)=>evidenceRank(a.evidence_level)-evidenceRank(b.evidence_level)||a.id.localeCompare(b.id)).forEach(p=>{const card=document.createElement('article');card.className='partner-card';card.innerHTML=`<div class="evidence-pill">${esc(p.evidence_level || '项目公开关系')}</div><span>${esc(p.role)} / ${esc(p.project)}</span><h3>${esc(p.name)}</h3><p>${esc(p.relationship)}</p>${partnerMoney(p)}<small>${esc(p.caveat)}</small>${links(p.source_ids)}`;partners.append(card);});
-    const supplyState={airport:'全部',role:'全部',hq:'全部',relation:'全部',evidence:'全部',q:'',supplyOnly:true};
+    // 伙伴卡片已并入供应链明细上方的「还要核实」提示框，这里只保留汇总口径。
+    const pairTotal=data.partners.length;
+    const componentFirms=unique(data.partners.filter(p=>p.evidence_level?.includes('部件级供应')).map(p=>p.name)).length;
+    const directSubs=data.partners.filter(p=>p.evidence_level?.startsWith('已授标 · 直接分包')).length;
+    const freshPairs=data.partners.filter(p=>['R32','R33','R34','R35','R36','R37','R38'].includes(p.id)).length;
+    if($('pair-line'))$('pair-line').textContent=`项目伙伴与供货关系共 ${pairTotal} 条，其中 ${componentFirms} 家有可量化的部件供货案例、${directSubs} 个包件为已披露的直接分包，${freshPairs} 条为本轮新增。`;
+    const supplyState={region:'全部',airport:'全部',role:'全部',hq:'全部',relation:'全部',evidence:'全部',q:'',supplyOnly:true};
+    const REGION_MAP=[['美国','北美'],['加拿大','北美'],['墨西哥','北美'],['英国','欧洲'],['德国','欧洲'],['法国','欧洲'],['瑞典','欧洲'],['荷兰','欧洲'],['意大利','欧洲'],['西班牙','欧洲'],['瑞士','欧洲'],['丹麦','欧洲'],['土耳其','中东'],['阿联酋','中东'],['沙特','中东'],['卡塔尔','中东'],['以色列','中东'],['日本','亚太'],['韩国','亚太'],['中国','亚太'],['新加坡','亚太'],['印度','亚太'],['澳大利亚','大洋洲'],['巴西','南美'],['南非','非洲']];
+    const regionsOf=r=>{const src=`${r.hq_country||''} ${r.hq||''} ${r.location||''}`;const hit=unique(REGION_MAP.filter(([k])=>src.includes(k)).map(([,v])=>v));return hit.length?hit:['其他'];};
     const NON_SUPPLY='总包/同场/顾问·非供方';
     const SUPPLY_GROUPS=['已授标·直接分包','下级分包·相对方待核','设备部件供方'];
     const supplyGroupRank=g=>['已授标·直接分包','报价计划·未核签约','下级分包·相对方待核','设备部件供方','总包/同场/顾问·非供方','采购角色待核'].indexOf(g);
     function renderSupply(){
       const all=data.supplier_links||[];
       const q=supplyState.q.trim().toLowerCase();
-      const rows=all.filter(r=>(!supplyState.supplyOnly||r.relation_group!==NON_SUPPLY)&&(supplyState.airport==='全部'||r.airport===supplyState.airport)&&(supplyState.role==='全部'||r.role_group===supplyState.role)&&(supplyState.hq==='全部'||r.hq_country===supplyState.hq)&&(supplyState.relation==='全部'||r.relation_group===supplyState.relation)&&(supplyState.evidence==='全部'||r.evidence_level===supplyState.evidence)&&(!q||[r.name,r.role,r.project,r.summary,r.airport,r.location,r.hq].join(' ').toLowerCase().includes(q)))
+      const rows=all.filter(r=>(!supplyState.supplyOnly||r.relation_group!==NON_SUPPLY)&&(supplyState.region==='全部'||regionsOf(r).includes(supplyState.region))&&(supplyState.airport==='全部'||r.airport===supplyState.airport)&&(supplyState.role==='全部'||r.role_group===supplyState.role)&&(supplyState.hq==='全部'||r.hq_country===supplyState.hq)&&(supplyState.relation==='全部'||r.relation_group===supplyState.relation)&&(supplyState.evidence==='全部'||r.evidence_level===supplyState.evidence)&&(!q||[r.name,r.role,r.project,r.summary,r.airport,r.location,r.hq].join(' ').toLowerCase().includes(q)))
         .sort((a,b)=>a.airport.localeCompare(b.airport,'zh-CN')||supplyGroupRank(a.relation_group)-supplyGroupRank(b.relation_group)||a.name.localeCompare(b.name,'zh-CN'));
       const pool=all.filter(r=>!supplyState.supplyOnly||r.relation_group!==NON_SUPPLY);
       const firm=pool.filter(r=>SUPPLY_GROUPS.includes(r.relation_group)).length;
@@ -443,6 +444,9 @@
       $('sc-total').textContent=links.length;
       $('sc-vendors').textContent=unique(links.map(r=>r.name)).length;
       $('sc-airports').textContent=unique(links.map(r=>r.airport)).length;
+      const regionOrder=['北美','欧洲','中东','亚太','南美','非洲','大洋洲','其他'];
+      const present=unique(links.flatMap(r=>regionsOf(r)));
+      if($('sc-region'))options($('sc-region'),['全部',...regionOrder.filter(r=>present.includes(r)),...present.filter(r=>!regionOrder.includes(r))]);
       options($('sc-airport'),['全部',...unique(links.map(r=>r.airport)).sort()]);
       const roleOrder=['安检 · 弱电专项','机电 · 电气','土建 · 结构','BHS · 输送集成','总包 · 施工管理','设计 · 工程咨询','现场 · 物流服务','现场 · 劳务运维','竞标 · 业主方'];
       options($('sc-role'),['全部',...unique(links.map(r=>r.role_group)).sort((x,y)=>roleOrder.indexOf(x)-roleOrder.indexOf(y))]);
@@ -450,13 +454,13 @@
       options($('sc-relation'),['全部',...unique(links.map(r=>r.relation_group)).sort((a,b)=>supplyGroupRank(a)-supplyGroupRank(b))]);
       options($('sc-evidence'),['全部',...unique(links.map(r=>r.evidence_level))]);
       const bind=(id,key)=>{const el=$(id);if(el)el.addEventListener('change',e=>{supplyState[key]=e.target.value;renderSupply();});};
-      bind('sc-airport','airport');bind('sc-role','role');bind('sc-hq','hq');bind('sc-relation','relation');bind('sc-evidence','evidence');
+      bind('sc-region','region');bind('sc-airport','airport');bind('sc-role','role');bind('sc-hq','hq');bind('sc-relation','relation');bind('sc-evidence','evidence');
       $('sc-q').addEventListener('input',e=>{supplyState.q=e.target.value;renderSupply();});
       if($('sc-supply-only'))$('sc-supply-only').addEventListener('change',e=>{supplyState.supplyOnly=e.target.checked;renderSupply();});
       $('sc-reset').addEventListener('click',()=>{
-        Object.assign(supplyState,{airport:'全部',role:'全部',hq:'全部',relation:'全部',evidence:'全部',q:'',supplyOnly:true});
+        Object.assign(supplyState,{region:'全部',airport:'全部',role:'全部',hq:'全部',relation:'全部',evidence:'全部',q:'',supplyOnly:true});
         if($('sc-supply-only'))$('sc-supply-only').checked=true;
-        ['sc-airport','sc-role','sc-hq','sc-relation','sc-evidence'].forEach(id=>{$(id).value='全部';});
+        ['sc-region','sc-airport','sc-role','sc-hq','sc-relation','sc-evidence'].forEach(id=>{if($(id))$(id).value='全部';});
         $('sc-q').value='';renderSupply();
       });
       renderSupply();
