@@ -326,7 +326,7 @@
 /* hero：导轨+文案作为一个整体，在深色区域内水平居中 */
 @media(min-width:1430px){
   .hero-photo .hero-grid{max-width:none;width:100%;padding-left:0;padding-right:0}
-  .hero-photo .hero-copy{margin-left:max(24px,calc((57.5vw - 662px)/2 + 82px));margin-right:0}
+  .hero-photo .hero-copy{margin-left:max(24px,calc((55vw - 662px)/2 + 78px));margin-right:0}
 }
 @media(max-width:1429px){
   .hero-photo .hero-copy{margin-left:0;margin-right:0}
