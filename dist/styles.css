@@ -268,30 +268,6 @@
 .hero-figures{border-top:0;margin-top:30px;padding-top:0}
 .hero-photo p{margin-top:4px}
 
-/* 地图右侧：本页导航 */
-.page-toc{padding:24px 26px}
-.page-toc .side-top{letter-spacing:.13em}
-.toc-note{color:#8aa9b8;font-weight:700;letter-spacing:.06em;font-size:.68rem}
-.page-toc h3{font-size:1.2rem;margin:12px 0 14px}
-.toc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.toc-list li{border-bottom:1px solid #e7eff2}
-.toc-list a{display:block;padding:12px 0;text-decoration:none}
-.toc-list a:hover b{color:#0a719d}
-.toc-list b{display:block;font-size:.9rem;color:#123c4a;line-height:1.4}
-.toc-list span{display:block;font-size:.74rem;color:#6d8b99;line-height:1.55;margin-top:3px}
-.page-toc .inline-link{margin-top:16px}
-
-/* 地图下方：当前选择明细带 */
-.map-detail{border:1px solid #cfe0e8;background:#f4fafb;margin-top:14px;padding:18px 22px 20px}
-.map-detail .md-head{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#5c91a5;font-weight:800;font-size:.7rem;letter-spacing:.13em}
-.map-detail .md-head button{background:transparent;border:0;color:#0c6d9a;font-size:.77rem;font-weight:750;letter-spacing:0;margin-left:14px}
-.map-detail h3{font-size:1.15rem;margin:9px 0 4px}
-.map-detail>p{font-size:.82rem;color:#617b89;margin:0 0 10px}
-.map-detail .market-tags{max-height:96px;border-bottom:0;padding-bottom:8px}
-.map-detail .city-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.map-detail .market-projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;max-height:220px;overflow:auto}
-.map-detail .market-projects button{border:1px solid #dbe8ee;background:#fff;padding:9px 11px}
-
 /* 台账表格 */
 .ledger-table th,.ledger-table td{vertical-align:top}
 .ledger-table td.lg-airport b{display:block;color:#123c4a}
@@ -307,8 +283,6 @@
 .ledger-table .sc-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:.75rem;color:#6d8b99;margin-bottom:10px}
 .lg-empty{text-align:center;color:#7895a3;padding:26px 0!important}
 @media(max-width:760px){
-  .map-detail{padding:15px 16px 17px}
-  .map-detail .market-projects{grid-template-columns:1fr}
   .ledger-table .sc-detail td{padding:13px 10px}
 }
 .ledger-table .outcome-badge{white-space:nowrap}
@@ -322,4 +296,22 @@
   .stats-grid>div{padding:0 14px 14px;border-right:1px solid #cadde5}
   .stats-grid>div:nth-child(2n){border-right:0}
   .stats-grid>div:nth-child(2n+1){padding-left:0}
+}
+
+/* Hero 右侧：本页快速定位 */
+.hero-photo .hero-grid{display:flex;align-items:center;justify-content:space-between;gap:52px}
+.hero-toc{position:relative;z-index:2;width:352px;flex:0 0 352px;margin-left:auto;background:#04182c66;border:1px solid #ffffff1f;padding:16px 20px;backdrop-filter:blur(3px)}
+.ht-label{display:block;font-size:.64rem;letter-spacing:.2em;color:#9ec9d8;font-weight:800;margin-bottom:4px}
+.hero-toc a{display:block;padding:8px 0;border-top:1px solid #ffffff1a;text-decoration:none}
+.hero-toc a:first-of-type{border-top:0}
+.hero-toc i{font-style:normal;font-size:.62rem;color:#dce95a;font-weight:800;letter-spacing:.1em;margin-right:8px}
+.hero-toc b{font-size:.82rem;color:#f1f8fb;font-weight:750}
+.hero-toc em{display:block;font-style:normal;font-size:.68rem;color:#a8c6d4;margin:2px 0 0 26px;line-height:1.5}
+.hero-toc a:hover b{color:#dce95a}
+@media(max-width:1080px){.hero-toc{width:300px;flex-basis:300px}}
+@media(max-width:760px){
+  .hero-photo .hero-grid{display:block}
+  .hero-toc{width:auto;flex:none;margin:26px 0 0;padding:14px 16px}
+  .hero-toc em{display:none}
+  .hero-toc a{padding:7px 0}
 }
