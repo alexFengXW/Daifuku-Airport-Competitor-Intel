@@ -202,3 +202,28 @@ python scripts/search_pos_meetings.py Daifuku --since 2024-01-01 --scan   # 下�
 2. 供应链 +2 来自 DFW 董事会文件里的 M/WBE、SBE 分包承诺，是「业主董事会文件 → 分包商名单」这条链路的首次跑通，后续可复制到其他业主的授标附件。
 3. 过往项目 +9 说明：**行业媒体的项目档案是可枚举、可检索的富矿**，但其索引深度有限（每关键词 5 页），且只能拿到 2010–2024 的北美中小机场项目；国际项目仍依赖业主/厂商原文。
 4. 20 条/日的过往项目指标在现有渠道下不可持续：Daifuku 自有语料（官网 + Atec + 案例库）已被吃尽，媒体档案按关键词翻页后单日可得 8–12 条，之后需转向「业主董事会历史档案 + 机场总包商项目页」逐城挖掘，单日产出会降到 3–5 条。
+
+## 2026-12-13 扫描记录（今日 足迹 0/10 · 供应链 15/10 · 过往项目 今日 1 条、近 7 日累计 10/70）
+
+### 今日新增
+| 类型 | 内容 | 证据 |
+|---|---|---|
+| 供应链 SL103–SL116（14 条） | 同场参与方 / 设备供方：Vanderlande（CHS 进港 BHS）、Horsley（OGG 系统承建）、L-3（OGG EDS）、Brock（FLL 控制）、Smiths Detection（FLL CTX 9800）、JSM & Associates（CAE 设计顾问）、Automatic Systems（CAE 输送机）、Leidos（CAE EDS）、SEW-EURODRIVE（CAE 电机）、ADB Safegate / ITW GSE / ThyssenKrupp Airport Systems（DCA 指廊）、JBT AeroTech / Infax（OAJ） | 均为 Airport Improvement 项目档案 facts&figures 供应商清单原文（S333–S342） |
+| 供应链 SL117 | Facility Solutions Group (FSG)：IAH Terminal E CBIS 电气分包（同场） | S345 |
+| 过往项目 P146 | IAH · Terminal E 票务大厅扩建与 BHS，2024-11 启用，行李系统安装 Daifuku/Jarvis Webb，Terminal E 总投资 $1.4bn | S345 |
+| 补录升级（不计入 70） | P67 ORD T3 美航 BHS：2024 秋完工（实施中→已交付）；P68 PIT 新航站楼 BHS：2025 秋完工（补年份与完工证据） | S100、S103 |
+
+### 已跑渠道与结果
+| 渠道 | 动作 | 结果 |
+|---|---|---|
+| USAspending | 5 个别名，2024-01 起 A–D 类 | 9 条 TSA 合同全在库，**0 新增** |
+| TED | `winner-name~"daifuku"`（ACTIVE 范围） | 重试后返回 0 条 |
+| DFW 董事会 2026 现行 126 份 | 下载 31 份后终止（单份慢），全文检索 daifuku/jervis/elite line | **0 命中**（与前次 126 份全量结论一致） |
+| 西雅图港会议库 | `search_pos_meetings.py Daifuku --since 2025-06-01` | `meetings.portseattle.org` 读超时 60s，本次不可用 |
+| Airport Improvement 站内搜索 | Daifuku baggage / Crisplant / Logan Teleflex / Jervis / Elite Line 等 8 个词 | 新增 1 个项目（IAH）+ 2 条定案；Crisplant 经核实属 BEUMER，不予收录 |
+| Airport Improvement 栏目枚举 | `?cat=baggage` 仅返回 108 条且分页失效（paged 参数无效） | 无法作为穷举入口，只能靠站内搜索 |
+
+### 结论
+1. 足迹仍为 0：本条线已连续三日无新增，2025–2026 年大福在北美/欧洲没有可取证的新机场中标；TSA 合同族 2026-09 之后无新单。
+2. 供应链 15 条全部是「同场参与方 / 设备供方」，不是大福的直接分包；`relation_group` 已按 `总包/同场/顾问·非供方` 与 `设备部件供方` 分开标注，避免与 SL101/SL102 那类真实分包混淆。
+3. 过往项目近 7 日累计 10/70，缺口 60。当前唯一稳定入口（媒体档案）已被按关键词翻到底，后续需转向业主董事会历史档案逐城挖（DFW/MIA/SEA/PIT 的往年年份索引），单日产出预计 3–5 条。
