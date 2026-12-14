@@ -517,7 +517,7 @@
     $('company-reset').addEventListener('click',()=>selectCompanyRegion('全部'));
     $('company-zoom-in').addEventListener('click',()=>companyZoom(companyMap.scale*1.35));
     $('company-zoom-out').addEventListener('click',()=>companyZoom(companyMap.scale/1.35));
-    const geo=await fetch('world-110m-lite.json').then(r=>{if(!r.ok)throw Error('地图数据不可用');return r.json();});drawMap(geo);drawCompanyMap(geo);
+    const geo=window.__WORLD__||await fetch('world-110m-lite.json').then(r=>{if(!r.ok)throw Error('地图数据不可用');return r.json();});drawMap(geo);drawCompanyMap(geo);
   }
 
   function due(s) {
@@ -593,7 +593,8 @@
     const root=$('comparison-list');
     data.comparisons.forEach(c=>{const row=document.createElement('article');row.className='comparison-row';row.innerHTML=`<h3>${esc(c.dimension)}</h3><p>${esc(c.daifuku)}</p><p>${esc(c.pteris)}</p><p class="readout">${esc(c.readout)}<small>证据把握：${esc(c.confidence)} · 分析判断</small>${links(c.source_ids)}</p>`;root.append(row);});
   }
-  fetch('intel.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(d=>{data=d;dialogSetup();setupLinkReports();const page=document.body.dataset.page;if(page==='about')return about();if(page==='tracking')return tracking();if(page==='comparison')return comparison();}).catch(err=>{const main=document.querySelector('main');const box=document.createElement('p');box.className='scope-note';box.textContent=`数据载入失败：${err.message}。请核对站点数据快照。`;main.prepend(box);});
+  const loadIntel=()=>window.__INTEL__?Promise.resolve(window.__INTEL__):fetch('intel.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();});
+  loadIntel().then(d=>{data=d;dialogSetup();setupLinkReports();const page=document.body.dataset.page;if(page==='about')return about();if(page==='tracking')return tracking();if(page==='comparison')return comparison();}).catch(err=>{const main=document.querySelector('main');const box=document.createElement('p');box.className='scope-note';box.textContent=`数据载入失败：${err.message}。请核对站点数据快照。`;main.prepend(box);});
 })();
 
 /* 页面左侧分区导轨：随滚动点亮当前区块 */

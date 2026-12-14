@@ -4,3 +4,6 @@ outputs/
 .cache-pos/
 
 .scratch/
+# 离线分发包（生成物，不入库；用 Releases 或网盘分发）
+build/
+*.zip
