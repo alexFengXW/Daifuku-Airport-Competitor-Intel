@@ -531,3 +531,15 @@ main a{color:#51489d}
 .sc-head h3,#dialog-body h3,.map-side h3{color:#51489d}
 
 #dialog-body h2{color:#51489d}
+
+/* ==== 2026-12-14：左侧导轨选中项改紫 ==== */
+.section-rail a.active{color:#b6adeb}
+.section-rail a.active:before{background:#b6adeb}
+.section-rail a:focus-visible{outline-color:#b6adeb}
+
+/* 导轨：底色加深，选中紫更亮，保证浅色页面滚动时也清楚 */
+.section-rail{background:rgba(26,26,26,.82)}
+.section-rail a{color:#d4d4d9}
+.section-rail a:hover{color:#fff}
+.section-rail a.active{color:#c9befc}
+.section-rail a.active:before{background:#a294ee}
