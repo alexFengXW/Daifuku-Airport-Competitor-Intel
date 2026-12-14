@@ -105,10 +105,10 @@
 .sc-kpis span{font-size:.7rem;color:#6b7280}
 .sc-filters{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;padding:12px 20px;border-top:1px solid #ededed;border-bottom:1px solid #ededed;background:#f5f5f5}
 .sc-field{display:flex;flex-direction:column;gap:4px;font-size:.7rem;color:#6b7280}
-.sc-field select,.sc-field input{height:32px;padding:0 8px;border:1px solid #e4e4e4;border-radius:7px;background:#fff;font:inherit;font-size:.8rem;color:#2b2450;min-width:132px}
+.sc-field select,.sc-field input{height:32px;padding:0 8px;border:1px solid #e4e4e4;border-radius:7px;background:#fff;font:inherit;font-size:.8rem;color:#1a1a1a;min-width:132px}
 .sc-search input{min-width:200px}
 .sc-field select:focus,.sc-field input:focus{outline:2px solid #c9c9ce;border-color:#8a8a90}
-.sc-toggle .sc-check{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 12px;border:1px solid #e4e4e4;border-radius:7px;background:#fff;font-size:.8rem;color:#2b2450;cursor:pointer;white-space:nowrap}
+.sc-toggle .sc-check{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 12px;border:1px solid #e4e4e4;border-radius:7px;background:#fff;font-size:.8rem;color:#1a1a1a;cursor:pointer;white-space:nowrap}
 .sc-toggle .sc-check input{width:15px;height:15px;min-width:0;margin:0;accent-color:#1a1a1a;cursor:pointer}
 .sc-toggle .sc-check:hover{border-color:#8a8a90;background:#f5f5f5}
 .sc-reset{height:32px;padding:0 14px;border:1px solid #e4e4e4;border-radius:7px;background:#f5f5f5;color:#2b2b2b;font-size:.8rem;cursor:pointer}
@@ -157,7 +157,7 @@
 .alias-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .alias-card{border:1px solid #e4e4e4;background:#fff;padding:14px 16px}
 .alias-head{display:flex;align-items:center;gap:8px;justify-content:space-between}
-.alias-head b{font-size:.95rem;color:#2b2450}
+.alias-head b{font-size:.95rem;color:#51489d}
 .alias-type{font-size:.66rem;font-weight:800;padding:3px 7px;background:#f5f5f5;color:#1a1a1a;white-space:nowrap}
 .alias-card p{font-size:.82rem;color:#1a1a1a;margin:7px 0 5px}
 .alias-card small{font-size:.72rem;color:#6b7280;line-height:1.5;display:block}
@@ -176,8 +176,8 @@
 .alias-table{width:100%;border-collapse:collapse;font-size:.8rem}
 .alias-table th{text-align:left;font-size:.7rem;letter-spacing:.04em;color:#6b7280;font-weight:800;padding:0 12px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
 .alias-table td{padding:11px 12px;border-bottom:1px solid #ededed;vertical-align:top;color:#6b6b70;line-height:1.6}
-.alias-table td:first-child{color:#2b2450;white-space:nowrap}
-.alias-table td b{color:#2b2450}
+.alias-table td:first-child{color:#51489d;white-space:nowrap}
+.alias-table td b{color:#51489d}
 .alias-table tr:hover td{background:#f5f5f5}
 
 /* ---------- 统计条：四项均分 ---------- */
@@ -271,7 +271,7 @@
 
 /* 台账表格 */
 .ledger-table th,.ledger-table td{vertical-align:top}
-.ledger-table td.lg-airport b{display:block;color:#2b2450}
+.ledger-table td.lg-airport b{display:block;color:#51489d}
 .ledger-table td.lg-airport small{display:block;color:#6b7280;font-size:.72rem;margin-top:2px}
 .ledger-table .lg-title{color:#6b6b70;font-size:.78rem;margin-top:3px}
 .ledger-table tr.lg-row{cursor:pointer}
@@ -478,3 +478,56 @@ h2{color:#51489d}
 .timeline-event-body:before{background:#51489d;box-shadow:0 0 0 1px #51489d}
 .timeline-event>time{color:#51489d}
 .timeline-type{color:#51489d}
+
+/* ==== 财务卡片：装饰条与关键文字用紫色系，四张卡四种深浅区分信息框 ==== */
+.financial-grid .financial-card{--fin:#51489d;border-top:3px solid var(--fin)}
+.financial-grid .financial-card:nth-child(1){--fin:#372e6b;background:linear-gradient(180deg,#372e6b12,#fff 48%)}
+.financial-grid .financial-card:nth-child(2){--fin:#51489d;background:linear-gradient(180deg,#51489d10,#fff 48%)}
+.financial-grid .financial-card:nth-child(3){--fin:#6a5fb0;background:linear-gradient(180deg,#6a5fb00e,#fff 48%)}
+.financial-grid .financial-card:nth-child(4){--fin:#7c71b8;background:linear-gradient(180deg,#7c71b812,#fff 48%)}
+.financial-grid .financial-card>span{color:var(--fin)}
+.financial-grid .financial-card strong{color:var(--fin)}
+.financial-grid .financial-card h3{color:var(--fin)}
+.financial-grid .financial-card a{color:var(--fin);text-decoration:none;border-bottom:1px solid var(--fin);padding-bottom:1px}
+.financial-grid .financial-card a:hover{color:#2f2861;border-bottom-color:#2f2861}
+.financial-grid .financial-card .money-secondary{color:#6f66a0}
+/* 股东持股比例数字：品牌紫强调 */
+.share-row b{color:#51489d}
+
+/* ==== 2026-12-14：信息框标题与链接文字统一改紫 ==== */
+.financial-card h3,.financial-grid .financial-card h3,.action-grid h3,.partner-card h3,
+.signal-card h3,.project-card h3,.tender-card h3,.award-card h3,#dialog-body h3,
+.timeline-event-body h3,.comparison-row h3,.alias-block h3,.surface h3{color:#51489d}
+.dark h3,.dark .strategy-grid h3,.dark .action-grid h3{color:#fff}
+
+.inline-link,.small-note a,.financial-card a,.financial-grid .financial-card a,
+.partner-card a,.source-links a,.fx-method a,#dialog-body a,.foot a,.report-link,
+.sc-detail a,.strip-link{color:#51489d}
+.inline-link:hover,.small-note a:hover,.financial-card a:hover,.financial-grid .financial-card a:hover,
+.partner-card a:hover,.source-links a:hover,.fx-method a:hover,#dialog-body a:hover,.foot a:hover,
+.report-link:hover,.report-link:focus-visible,.sc-detail a:hover,.strip-link:hover{color:#3f3878}
+
+.dark a,.dark .action-grid a,.dark .strategy-grid a,.dark .strategy-method a,.dark .foot a,
+.dark .light-link,.dark .section-head a{color:#b6adeb}
+.dark a:hover,.dark .action-grid a:hover,.dark .strategy-grid a:hover{color:#dcd8f5}
+
+/* ==== 2026-12-14：信息框标题（含深色区）与链接统一为紫色 ==== */
+.timeline b,.company-location b,.report-panel b,.sc-detail b,.alias-card b{color:#51489d}
+/* 深色区信息框标题：浅紫，保证在 #1a1a1a 上的可读性 */
+.dark h3,.dark .strategy-grid h3,.dark .action-grid h3,.hero-panel b{color:#b6adeb}
+/* 深色区链接：浅紫 */
+.dark .strategy-grid article a,.dark .action-grid article a,.dark .strategy-method a,
+.dark .light-link,.dark .subject-mark a{color:#b6adeb}
+.dark .strategy-grid article a:hover,.dark .action-grid article a:hover,
+.dark .light-link:hover,.dark .strategy-method a:hover{color:#dcd8f5}
+
+/* ==== 2026-12-14：全站 h3 信息框标题与正文链接统一紫 ==== */
+h3{color:#51489d}
+.dark h3{color:#b6adeb}
+main a{color:#51489d}
+.dark a,main .dark a{color:#b6adeb}
+.dark a:hover,main .dark a:hover{color:#dcd8f5}
+
+.sc-head h3,#dialog-body h3,.map-side h3{color:#51489d}
+
+#dialog-body h2{color:#51489d}
