@@ -330,7 +330,7 @@
     return g;
   }
   function companyLocationKind(l){
-    return l.location_type==='总部'?'entity-hq':l.location_type==='工厂'||l.location_type==='装配厂'?'entity-plant':'entity-office';
+    return l.location_type==='总部'?'entity-hq':l.location_type==='分支办公室'?'entity-branch':l.location_type==='工厂'||l.location_type==='装配厂'?'entity-plant':'entity-office';
   }
   function renderCompanyMap(){
     if(!companyGeography)return;
@@ -365,7 +365,7 @@
       });
     }
     const visible=region==='全部'?data.company_locations:data.company_locations.filter(l=>l.region===region);
-    for(const [kind,id] of [['entity-hq','company-legend-hq'],['entity-office','company-legend-office'],['entity-plant','company-legend-plant']]){
+    for(const [kind,id] of [['entity-hq','company-legend-hq'],['entity-office','company-legend-office'],['entity-branch','company-legend-branch'],['entity-plant','company-legend-plant']]){
       const count=visible.filter(l=>companyLocationKind(l)===kind).length;
       $(id).textContent=count;
     }
