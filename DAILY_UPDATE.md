@@ -227,3 +227,32 @@ python scripts/search_pos_meetings.py Daifuku --since 2024-01-01 --scan   # 下�
 1. 足迹仍为 0：本条线已连续三日无新增，2025–2026 年大福在北美/欧洲没有可取证的新机场中标；TSA 合同族 2026-09 之后无新单。
 2. 供应链 15 条全部是「同场参与方 / 设备供方」，不是大福的直接分包；`relation_group` 已按 `总包/同场/顾问·非供方` 与 `设备部件供方` 分开标注，避免与 SL101/SL102 那类真实分包混淆。
 3. 过往项目近 7 日累计 10/70，缺口 60。当前唯一稳定入口（媒体档案）已被按关键词翻到底，后续需转向业主董事会历史档案逐城挖（DFW/MIA/SEA/PIT 的往年年份索引），单日产出预计 3–5 条。
+
+## 2026-12-14 扫描记录（今日 足迹 0/10 · 供应链 10/10 · 过往项目 今日 2 条、近 7 日累计 12/70）
+
+### 今日新增
+| 类型 | 内容 | 证据 |
+|---|---|---|
+| 过往项目 P147 | DFW · Terminal A 行李系统：Jervis B. Webb 安装，7 台 Morpho CTX 9400，工期 2.5 年，2011-05 全面投运 | S346 |
+| 过往项目 P148 | ECP · Northwest Florida Beaches 新机场内联行李系统：Logan Teleflex 供货、TSA 资助，2010-05 启用 | S349 |
+| 供应链 SL118–SL122（DFW T-A） | Morpho Detection（EDS ×7）、Forbo Siegling（输送带）、SEW-EURODRIVE（553 台齿轮电机）、Phillips/May（总包）、CAGE（设计） | S346 |
+| 供应链 SL123–SL125（LGA T-B） | Brock Solutions（控制）、Rohde & Schwarz（安检设备）、K2 Security Solutions（安检集成） | S347 |
+| 供应链 SL126–SL127（DAL） | BEUMER Glidepath（临时到港系统）、L3（EDS） | S348 |
+
+### 渠道与方法变化（重要）
+**Airport Improvement 的 WordPress REST 接口打通**：`/wp-json/wp/v2/posts?search=<词>&per_page=100&_fields=id,date,link,title,content` 可绕过站内搜索的 5 页上限，拿全量命中与正文。本轮用它把 Daifuku / Logan Teleflex / Jervis / Elite Line / Webb Airport Systems 等 7 个词一次跑完，得 118 篇去重文章、43 篇含大福系实体，逐篇比对后新增 2 个项目。这是目前最高效的历史项目入口，应写入常规渠道表。
+
+### 已跑渠道与结果
+| 渠道 | 动作 | 结果 |
+|---|---|---|
+| USAspending | 2026-10-01 起 FY2027 别名检索 | **0 条**新授标 |
+| DFW 董事会 `?year=` | 2016–2023 全部「Board Agenda and Actions / Board of Directors」16 份全文检索 | **0 命中** |
+| DFW 2026 现行 126 份 | 抽查 31 份 | 0 命中（与前次全量一致） |
+| 西雅图港 | `meetings.portseattle.org` | **403**（12-13 曾超时，现直接封） |
+| PIT Bonfire | `getPastPublicOpportunitiesSectionData` | **404**，接口已变更 |
+| Airport Improvement REST | 7 个关键词全量 | 新增 2 个项目 + 10 条同场/设备方 |
+
+### 结论
+1. 足迹连续第四日为 0。FY2027 联邦侧无新单，DFW 往年档案（2016–2023）全量无大福，业主侧已无未挖渠道。
+2. 供应链 10 条达标，但仍是「同场参与方 / 设备部件供方」口径，不是大福直接分包；真实分包仍只有 SL101/SL102（DFW PA1705 的 M/WBE、SBE 承诺）。
+3. 历史项目近 7 日 12/70。REST 接口打开后，媒体档案的可挖深度从「5 页」变成「全量」，后续几天的重点应是把 43 篇命中里尚未入库的机场逐个核（MFR、MCO Airside 4、DAL 分期等），预计还能出 5–8 条。

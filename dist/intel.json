@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-13",
+  "asof": "2026-12-14",
   "method": "公司网络和控制权时间线覆盖集团已具名公司与公开地点；项目、招标和获标线索只限机场业务。集团财务注明集团口径，中标与交付分开标识。",
   "fx": {
     "asof": "2026-12-08",
@@ -4654,6 +4654,74 @@
       "note": "Terminal E 票务大厅扩建 2024-11 启用；行李系统安装 Daifuku/Jarvis Webb。"
     },
     {
+      "id": "S346",
+      "url": "https://airportimprovement.com/article/dallasfort-worth-intl-establishes-new-model/",
+      "title": "Dallas/Fort Worth Int'l Establishes New Model（Terminal A，2011-05 全面投运）",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 120,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "last_change": "2026-12-14",
+      "note": "Terminal A：Jervis B. Webb 安装，7 台 Morpho CTX 9400，2011-05 全面投运。"
+    },
+    {
+      "id": "S347",
+      "url": "https://airportimprovement.com/article/pedestrian-bridge-facilitates-construction-new-arrivals-departures-hall-laguardia-terminal-b/",
+      "title": "Pedestrian Bridge Facilitates Construction of New Arrivals & Departures Hall at LaGuardia Terminal B",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 120,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "last_change": "2026-12-14",
+      "note": "LaGuardia T-B：行李系统 Daifuku Webb + Brock + SEW；安检设备 L3/Smiths/Rohde & Schwarz/K2。"
+    },
+    {
+      "id": "S348",
+      "url": "https://airportimprovement.com/article/love-field-thinks-outside-baggage-box-temporary-bag-claim/",
+      "title": "Love Field Thinks Outside the Baggage Box With Temporary Bag Claim",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 120,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "last_change": "2026-12-14",
+      "note": "DAL 临时到港行李系统由 BEUMER Glidepath 供货、Jervis B. Webb 安装。"
+    },
+    {
+      "id": "S349",
+      "url": "https://airportimprovement.com/article/forecast-looks-sunny-clear-new-florida-airport/",
+      "title": "Forecast Looks Sunny & Clear for New Florida Airport（ECP，2010-05 启用）",
+      "publisher": "Airport Improvement",
+      "kind": "行业媒体项目档案",
+      "category": "历史项目",
+      "country_code": "USA",
+      "priority": 2,
+      "frequency_days": 120,
+      "active": true,
+      "access_status": "open",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "last_change": "2026-12-14",
+      "note": "Northwest Florida Beaches 新机场 2010-05 启用，内联行李系统由 Logan Teleflex 提供（TSA 资助）。"
+    },
+    {
       "id": "S35",
       "url": "https://www.daifuku.com/company/history/",
       "title": "公司历史：机场业务收购链",
@@ -7519,6 +7587,62 @@
         "qualifier": "",
         "original_currency": "USD"
       }
+    },
+    {
+      "id": "P147",
+      "name": "DFW · Terminal A 行李系统",
+      "airport": "Dallas/Fort Worth International",
+      "iata": "DFW",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 32.8998,
+      "longitude": -97.0403,
+      "category": "BHS",
+      "scope": "Terminal A（约 100 万 sqft，美航使用）行李系统改造：Jervis B. Webb（大福）安装，7 台 Morpho CTX 9400，项目历时 2.5 年，2011-05 全面投运。",
+      "stage": "已交付",
+      "stage_asof": "2011-05",
+      "milestone": "投运",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "未披露",
+      "caveat": "媒体项目档案口径；BHS 合同额未披露。",
+      "source_ids": [
+        "S346"
+      ],
+      "city": "Dallas-Fort Worth, TX",
+      "award_date": "2011-05",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": null
+    },
+    {
+      "id": "P148",
+      "name": "ECP · 新机场内联行李系统",
+      "airport": "Northwest Florida Beaches International",
+      "iata": "ECP",
+      "country_code": "USA",
+      "country": "美国",
+      "region": "北美",
+      "latitude": 30.3582,
+      "longitude": -85.7957,
+      "category": "BHS",
+      "scope": "新机场 2010-05 启用，内联行李系统由 Logan Teleflex（后并入大福）提供，设备由 TSA 资助。",
+      "stage": "已交付",
+      "stage_asof": "2010-05",
+      "milestone": "投运",
+      "metric": "",
+      "amount": "",
+      "amount_basis": "未披露",
+      "caveat": "媒体项目档案口径；设备合同额未披露。",
+      "source_ids": [
+        "S349"
+      ],
+      "city": "Panama City, FL",
+      "award_date": "2010-05",
+      "award_status": "原文项目档案披露",
+      "award_note": "",
+      "money_display": null
     },
     {
       "id": "P15",
@@ -20182,6 +20306,246 @@
       "source_ids": [
         "S345"
       ]
+    },
+    {
+      "id": "SL118",
+      "name": "Morpho Detection",
+      "role": "EDS 爆炸物探测设备（CTX 9400 ×7）",
+      "summary": "DFW Terminal A 行李系统配置 7 台 Morpho Detection CTX 9400，系统由 Jervis B. Webb 安装。",
+      "period": "2011-05 投运",
+      "project": "DFW · Terminal A 行李系统",
+      "location": "Dallas-Fort Worth, TX",
+      "airport": "DFW",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "美国",
+      "hq_country": "美国",
+      "relation": "设备供方 · 采购主体待核",
+      "role_group": "安检 · 弱电专项",
+      "relation_group": "设备部件供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补台数口径与金额",
+      "source_url": "https://airportimprovement.com/article/dallasfort-worth-intl-establishes-new-model/",
+      "source_id": "S346",
+      "source_ids": [
+        "S346"
+      ]
+    },
+    {
+      "id": "SL119",
+      "name": "Forbo Siegling",
+      "role": "输送带（Amp-Miser）",
+      "summary": "DFW Terminal A 行李系统使用 Forbo Siegling 的 Amp-Miser 输送带。",
+      "period": "2011-05 投运",
+      "project": "DFW · Terminal A 行李系统",
+      "location": "Dallas-Fort Worth, TX",
+      "airport": "DFW",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "瑞士",
+      "hq_country": "瑞士",
+      "relation": "部件供方 · 采购主体待核",
+      "role_group": "机电 · 电气",
+      "relation_group": "设备部件供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补用量与金额",
+      "source_url": "https://airportimprovement.com/article/dallasfort-worth-intl-establishes-new-model/",
+      "source_id": "S346",
+      "source_ids": [
+        "S346"
+      ]
+    },
+    {
+      "id": "SL120",
+      "name": "SEW-EURODRIVE",
+      "role": "齿轮电机（553 台）",
+      "summary": "DFW Terminal A 行李系统使用 553 台 SEW Eurodrive 齿轮电机。",
+      "period": "2011-05 投运",
+      "project": "DFW · Terminal A 行李系统",
+      "location": "Dallas-Fort Worth, TX",
+      "airport": "DFW",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "德国",
+      "hq_country": "德国",
+      "relation": "部件供方 · 采购主体待核",
+      "role_group": "机电 · 电气",
+      "relation_group": "设备部件供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补合同额",
+      "source_url": "https://airportimprovement.com/article/dallasfort-worth-intl-establishes-new-model/",
+      "source_id": "S346",
+      "source_ids": [
+        "S346"
+      ]
+    },
+    {
+      "id": "SL121",
+      "name": "Phillips/May",
+      "role": "总包（同场）",
+      "summary": "DFW Terminal A 改造由 Phillips/May 总承包，Jervis B. Webb 负责行李系统安装。",
+      "period": "2011-05 投运",
+      "project": "DFW · Terminal A 行李系统",
+      "location": "Dallas-Fort Worth, TX",
+      "airport": "DFW",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "美国",
+      "hq_country": "美国",
+      "relation": "同场总包 · 非大福供方",
+      "role_group": "总包 · 施工管理",
+      "relation_group": "总包/同场/顾问·非供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补总包合同额",
+      "source_url": "https://airportimprovement.com/article/dallasfort-worth-intl-establishes-new-model/",
+      "source_id": "S346",
+      "source_ids": [
+        "S346"
+      ]
+    },
+    {
+      "id": "SL122",
+      "name": "CAGE",
+      "role": "设计（同场）",
+      "summary": "DFW Terminal A 改造设计由 CAGE 承担。",
+      "period": "2011-05 投运",
+      "project": "DFW · Terminal A 行李系统",
+      "location": "Dallas-Fort Worth, TX",
+      "airport": "DFW",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "美国",
+      "hq_country": "美国",
+      "relation": "同场设计 · 非大福供方",
+      "role_group": "设计 · 工程咨询",
+      "relation_group": "总包/同场/顾问·非供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补设计合同额",
+      "source_url": "https://airportimprovement.com/article/dallasfort-worth-intl-establishes-new-model/",
+      "source_id": "S346",
+      "source_ids": [
+        "S346"
+      ]
+    },
+    {
+      "id": "SL123",
+      "name": "Brock Solutions",
+      "role": "行李控制系统（同场）",
+      "summary": "LaGuardia Terminal B 行李系统为 Daifuku Webb，控制系统由 Brock Solutions 承担，驱动为 SEW。",
+      "period": "2018 启用",
+      "project": "LGA · Terminal B",
+      "location": "New York, NY",
+      "airport": "LGA",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "加拿大",
+      "hq_country": "加拿大",
+      "relation": "控制集成 · 与大福同类角色",
+      "role_group": "BHS · 输送集成",
+      "relation_group": "设备部件供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补控制分包额",
+      "source_url": "https://airportimprovement.com/article/pedestrian-bridge-facilitates-construction-new-arrivals-departures-hall-laguardia-terminal-b/",
+      "source_id": "S347",
+      "source_ids": [
+        "S347"
+      ]
+    },
+    {
+      "id": "SL124",
+      "name": "Rohde & Schwarz",
+      "role": "安检设备（同场）",
+      "summary": "LaGuardia Terminal B 安检通道设备含 Rohde & Schwarz，另有 L3、Smiths、K2。",
+      "period": "2018 启用",
+      "project": "LGA · Terminal B",
+      "location": "New York, NY",
+      "airport": "LGA",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "德国",
+      "hq_country": "德国",
+      "relation": "设备供方 · 采购主体为 PANYNJ",
+      "role_group": "安检 · 弱电专项",
+      "relation_group": "设备部件供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补设备清单与金额",
+      "source_url": "https://airportimprovement.com/article/pedestrian-bridge-facilitates-construction-new-arrivals-departures-hall-laguardia-terminal-b/",
+      "source_id": "S347",
+      "source_ids": [
+        "S347"
+      ]
+    },
+    {
+      "id": "SL125",
+      "name": "K2 Security Solutions Group",
+      "role": "安检集成（同场）",
+      "summary": "LaGuardia Terminal B 安检系统的集成由 K2 Security Solutions Group 承担。",
+      "period": "2018 启用",
+      "project": "LGA · Terminal B",
+      "location": "New York, NY",
+      "airport": "LGA",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "美国",
+      "hq_country": "美国",
+      "relation": "同场集成 · 非大福供方",
+      "role_group": "安检 · 弱电专项",
+      "relation_group": "总包/同场/顾问·非供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补合同范围",
+      "source_url": "https://airportimprovement.com/article/pedestrian-bridge-facilitates-construction-new-arrivals-departures-hall-laguardia-terminal-b/",
+      "source_id": "S347",
+      "source_ids": [
+        "S347"
+      ]
+    },
+    {
+      "id": "SL126",
+      "name": "BEUMER Glidepath",
+      "role": "临时到港行李系统（同场）",
+      "summary": "Love Field 改造期临时到港行李系统由 BEUMER Glidepath 供货，Jervis B. Webb 负责安装。",
+      "period": "2014",
+      "project": "DAL · BHS / CBRA",
+      "location": "Dallas, TX",
+      "airport": "DAL",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "德国/新西兰",
+      "hq_country": "德国",
+      "relation": "同场供货 · 非大福供方",
+      "role_group": "BHS · 输送集成",
+      "relation_group": "总包/同场/顾问·非供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补合同额",
+      "source_url": "https://airportimprovement.com/article/love-field-thinks-outside-baggage-box-temporary-bag-claim/",
+      "source_id": "S348",
+      "source_ids": [
+        "S348"
+      ]
+    },
+    {
+      "id": "SL127",
+      "name": "L3 Security & Detection Systems",
+      "role": "EDS 爆炸物探测设备",
+      "summary": "Love Field 改造期行李系统配置 L3 爆炸物探测设备。",
+      "period": "2014",
+      "project": "DAL · BHS / CBRA",
+      "location": "Dallas, TX",
+      "airport": "DAL",
+      "amount": "未披露",
+      "amount_basis": "项目档案未列分包额",
+      "hq": "美国",
+      "hq_country": "美国",
+      "relation": "设备供方 · 采购主体为市/TSA",
+      "role_group": "安检 · 弱电专项",
+      "relation_group": "设备部件供方",
+      "evidence_level": "行业媒体项目档案（供应商清单）",
+      "todo": "补台数与金额",
+      "source_url": "https://airportimprovement.com/article/love-field-thinks-outside-baggage-box-temporary-bag-claim/",
+      "source_id": "S348",
+      "source_ids": [
+        "S348"
+      ]
     }
   ],
   "project_ledger": [
@@ -23079,6 +23443,50 @@
     },
     {
       "id": "L130",
+      "date": "2011-05",
+      "year": 2011,
+      "iata": "DFW",
+      "airport": "DFW · Terminal A 行李系统",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "原文项目档案披露",
+      "summary": "Terminal A（约 100 万 sqft，美航使用）行李系统改造：Jervis B. Webb（大福）安装，7 台 Morpho CTX 9400，项目历时 2.5 年，2011-05 全面投运。",
+      "role": "媒体项目档案口径；BHS 合同额未披露。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S346"
+      ],
+      "project_id": "P147",
+      "outcome_id": ""
+    },
+    {
+      "id": "L131",
+      "date": "2010-05",
+      "year": 2010,
+      "iata": "ECP",
+      "airport": "ECP · 新机场内联行李系统",
+      "country": "美国",
+      "region": "北美",
+      "category": "BHS",
+      "result": "完成",
+      "title": "原文项目档案披露",
+      "summary": "新机场 2010-05 启用，内联行李系统由 Logan Teleflex（后并入大福）提供，设备由 TSA 资助。",
+      "role": "媒体项目档案口径；设备合同额未披露。",
+      "amount_m": null,
+      "amount_basis": "未披露",
+      "confidence": "项目档案",
+      "source_ids": [
+        "S349"
+      ],
+      "project_id": "P148",
+      "outcome_id": ""
+    },
+    {
+      "id": "L132",
       "date": "2026-12-09",
       "year": 2026,
       "iata": "AKL",
@@ -23101,7 +23509,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L131",
+      "id": "L133",
       "date": "2020-02",
       "year": 2020,
       "iata": "LSI",
@@ -23123,7 +23531,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L132",
+      "id": "L134",
       "date": "2026-08",
       "year": 2026,
       "iata": "CGN",
@@ -23145,7 +23553,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L133",
+      "id": "L135",
       "date": "2026-08",
       "year": 2026,
       "iata": "NUE",
@@ -23167,7 +23575,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L134",
+      "id": "L136",
       "date": "2026-08",
       "year": 2026,
       "iata": "FRA",
@@ -23189,7 +23597,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L135",
+      "id": "L137",
       "date": "2024",
       "year": 2024,
       "iata": "LGW",
@@ -23211,7 +23619,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L136",
+      "id": "L138",
       "date": "2024",
       "year": 2024,
       "iata": "EDI",
@@ -23233,7 +23641,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L137",
+      "id": "L139",
       "date": "2024",
       "year": 2024,
       "iata": "CPT",
@@ -23255,7 +23663,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L138",
+      "id": "L140",
       "date": "2018",
       "year": 2018,
       "iata": "NTE",
@@ -23277,7 +23685,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L139",
+      "id": "L141",
       "date": "2018",
       "year": 2018,
       "iata": "MPL",
@@ -23299,7 +23707,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L140",
+      "id": "L142",
       "date": "2018",
       "year": 2018,
       "iata": "TLS",
@@ -23321,7 +23729,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L141",
+      "id": "L143",
       "date": "2018",
       "year": 2018,
       "iata": "NCE",
@@ -23343,7 +23751,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L142",
+      "id": "L144",
       "date": "2018",
       "year": 2018,
       "iata": "BOD",
@@ -23365,7 +23773,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L143",
+      "id": "L145",
       "date": "2018",
       "year": 2018,
       "iata": "BVA",
@@ -23387,7 +23795,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L144",
+      "id": "L146",
       "date": "2018",
       "year": 2018,
       "iata": "SSH",
@@ -23409,7 +23817,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L145",
+      "id": "L147",
       "date": "2018",
       "year": 2018,
       "iata": "CRL",
@@ -23431,7 +23839,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L146",
+      "id": "L148",
       "date": "2018",
       "year": 2018,
       "iata": "GVA",
@@ -23453,7 +23861,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L147",
+      "id": "L149",
       "date": "2018",
       "year": 2018,
       "iata": "LHR",
@@ -23475,7 +23883,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L148",
+      "id": "L150",
       "date": "2018",
       "year": 2018,
       "iata": "ATL",
@@ -23497,7 +23905,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L149",
+      "id": "L151",
       "date": "2018",
       "year": 2018,
       "iata": "YUL",
@@ -23520,7 +23928,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L150",
+      "id": "L152",
       "date": "2025-07",
       "year": 2025,
       "iata": "HNL",
@@ -23542,7 +23950,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L151",
+      "id": "L153",
       "date": "2025-07",
       "year": 2025,
       "iata": "ITO",
@@ -23564,7 +23972,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L152",
+      "id": "L154",
       "date": "日期未披露",
       "year": 0,
       "iata": "ATZ",
@@ -23587,7 +23995,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L153",
+      "id": "L155",
       "date": "日期未披露",
       "year": 0,
       "iata": "HBE",
@@ -23610,7 +24018,7 @@
       "outcome_id": ""
     },
     {
-      "id": "L154",
+      "id": "L156",
       "date": "日期未披露",
       "year": 0,
       "iata": "HRG",
