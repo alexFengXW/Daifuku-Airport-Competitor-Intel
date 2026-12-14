@@ -454,6 +454,47 @@
       }));
       if(!rows.length) body.innerHTML='<tr><td colspan="8" class="sc-empty">没有符合条件的记录，调整筛选或点「重置」。</td></tr>';
     }
+    function openVendorCard(g,recs){
+      let dlg=$('vendor-card');
+      if(!dlg){
+        dlg=document.createElement('div');dlg.id='vendor-card';dlg.className='vendor-card';dlg.setAttribute('role','dialog');dlg.setAttribute('aria-modal','true');
+        dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('.vc-close'))dlg.classList.remove('open');});
+        document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.classList.contains('open'))dlg.classList.remove('open');});
+        document.body.append(dlg);
+      }
+      const imgTag=g.img?`<figure class="vc-figure"><img class="vc-img" src="${esc(g.img)}" alt="${esc(g.names[0])} 实景图" loading="lazy">${g.img_note?`<figcaption>${esc(g.img_note)}${g.img_source?` · <a href="${safe(g.img_source)}" target="_blank" rel="noopener noreferrer">原图</a>`:``}</figcaption>`:``}</figure>`:`<div class="vc-noimg">该供应商暂无公开实景图<br><small>可在下方来源中查看官方页面</small></div>`;
+      const rows=recs.map(r=>`<li><div class="vc-line"><b>${esc(r.airport)}</b> · ${esc(r.project.replace(/^[A-Z]{3} · /,''))}</div><div class="vc-tags"><span class="sc-rel g${Math.max(supplyGroupRank(r.relation_group),0)}">${esc(r.relation_group)}</span><span class="vc-role">${esc(r.role)}</span></div><div class="vc-meta">${esc(r.period)} · ${esc(r.amount)}<small>${esc(r.amount_basis)}</small></div>${r.todo?`<div class="vc-todo">待核实：${esc(r.todo)}</div>`:''}<a href="${safe(r.source_url)}" target="_blank" rel="noopener noreferrer">来源 ↗</a></li>`).join('');
+      dlg.innerHTML=`<div class="vc-panel"><button class="vc-close" type="button" aria-label="关闭">×</button>${imgTag}<div class="vc-body"><div class="vc-kicker">SUPPLIER PROFILE</div><h3>${esc(g.names.join(' / '))}</h3><p class="vc-city">${esc(g.city)}${g.precision==='state'?'<span class="vc-prec">州级定位</span>':''}</p><ul class="vc-list">${rows}</ul></div></div>`;
+      dlg.classList.add('open');
+    }
+    function renderSupplierMap(){
+      const host=$('supplier-us-map');if(!host)return;
+      const load=()=>window.__SUPPLIERMAP__?Promise.resolve(window.__SUPPLIERMAP__):fetch('supplier-map.json').then(r=>r.ok?r.json():null);
+      load().then(m=>{
+        if(!m||!m.states)return;
+        const NS='http://www.w3.org/2000/svg';
+        const cv=document.createElementNS(NS,'svg');
+        cv.setAttribute('viewBox',m.viewBox);cv.setAttribute('class','us-map-svg');cv.setAttribute('role','img');cv.setAttribute('aria-label','美国供应商分布图');
+        m.states.forEach(s=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',s.d);p.setAttribute('class','us-state');cv.append(p);});
+        const links=data.supplier_links||[];
+        const groups=new Map();
+        m.points.forEach(pt=>{const k=pt.x+','+pt.y;if(!groups.has(k))groups.set(k,Object.assign({},pt,{names:[]}));groups.get(k).names.push(pt.name);});
+        groups.forEach(g=>{
+          const recs=links.filter(r=>g.names.includes(r.name));
+          const ok=recs.some(r=>r.relation_group==='设备部件供方'||r.relation_group==='已授标·直接分包');
+          const c=document.createElementNS(NS,'circle');
+          c.setAttribute('cx',g.x);c.setAttribute('cy',g.y);c.setAttribute('r',ok?7.5:5.5);
+          c.setAttribute('class','us-pin '+(ok?'pin-ok':'pin-todo'));
+          c.addEventListener('click',()=>openVendorCard(g,recs));
+          const ttl=document.createElementNS(NS,'title');ttl.textContent=g.names.join(' / ')+' · '+g.city;c.append(ttl);
+          cv.append(c);
+        });
+        host.replaceChildren(cv);
+        const note=$('sc-map-note');
+        if(note)note.textContent=`美国境内 ${groups.size} 个定位点、${new Set(m.points.map(p=>p.name)).size} 家供应商；紫色为已核实的设备部件供方或已授标分包，灰色为报价计划、下级分包与角色待核。${(m.unlocated||[]).length?`另有 ${m.unlocated.length} 家总部城市未确认，暂未上图：${m.unlocated.join('、')}。`:''}点开查看逐项目记录与来源。`;
+      }).catch(()=>{});
+    }
+    renderSupplierMap();
     if(data.supplier_links&&$('sc-body')){
       const links=data.supplier_links;
       $('sc-total').textContent=links.length;

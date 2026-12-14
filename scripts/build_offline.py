@@ -17,7 +17,8 @@ DIST = os.path.join(ROOT, "dist")
 BUILD = os.path.join(ROOT, "build")
 OUT = os.path.join(BUILD, "offline")
 PAGES = ["index.html", "tracking.html", "comparison.html"]
-DATA_SCRIPTS = ['<script src="intel.data.js"></script>', '<script src="world.data.js"></script>']
+DATA_SCRIPTS = ['<script src="intel.data.js"></script>', '<script src="world.data.js"></script>',
+                 '<script src="supplier.data.js"></script>']
 
 
 def js_literal(obj):
@@ -74,6 +75,7 @@ def main():
 
     n1 = write_data_js("intel.data.js", "intel.json", "__INTEL__")
     n2 = write_data_js("world.data.js", "world-110m-lite.json", "__WORLD__")
+    n3 = write_data_js("supplier.data.js", "supplier-map.json", "__SUPPLIERMAP__")
     patched = [p for p in PAGES if os.path.exists(os.path.join(OUT, p)) and patch_html(p)]
 
     stamp = datetime.date.today().strftime("%Y%m%d")
@@ -87,7 +89,7 @@ def main():
 
     total = sum(os.path.getsize(os.path.join(b, f)) for b, _, fs in os.walk(OUT) for f in fs)
     print("离线目录:", OUT)
-    print("数据脚本: intel.data.js %.0f KB / world.data.js %.0f KB" % (n1 / 1024, n2 / 1024))
+    print("数据脚本: intel %.0f KB / world %.0f KB / supplier %.0f KB" % (n1 / 1024, n2 / 1024, n3 / 1024))
     print("已插入数据脚本:", ", ".join(patched) or "无")
     print("目录总体积: %.1f MB" % (total / 1024 / 1024))
     print("压缩包:", zip_path, "%.1f MB" % (os.path.getsize(zip_path) / 1024 / 1024))

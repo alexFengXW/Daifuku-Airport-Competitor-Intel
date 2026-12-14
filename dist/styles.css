@@ -543,3 +543,57 @@ main a{color:#51489d}
 .section-rail a:hover{color:#fff}
 .section-rail a.active{color:#c9befc}
 .section-rail a.active:before{background:#a294ee}
+
+/* ── 供应链关系标签：已核实=紫，待核=灰 ───────────────── */
+.sc-rel{border:1px solid transparent}
+.sc-rel.g0,.sc-rel.g3{background:#f2eefb;color:#51489d;border-color:#ded7f6}
+.sc-rel.g1,.sc-rel.g2,.sc-rel.g5{background:#f5f5f5;color:#6b6b70;border-color:#e3e3e3}
+.sc-rel.g4{background:#fafafa;color:#9a9aa2;border-color:#ececef}
+
+/* ── 美国供应商地图 ───────────────────────────────────── */
+.sc-map-block{margin:18px 0 22px;border:1px solid #e3e3e3;border-radius:14px;background:#fff;padding:18px 20px 8px}
+.sc-map-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:4px}
+.sc-map-head h3{margin:0 0 5px;font-size:1rem}
+.sc-map-head p{margin:0;color:#6b7280;font-size:.82rem;line-height:1.6;max-width:780px}
+.sc-map-legend{display:flex;gap:14px;font-size:.75rem;color:#6b7280;white-space:nowrap;padding-top:4px}
+.sc-map-legend .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.dot-ok{background:#51489d}
+.dot-todo{background:#b9b9c0}
+.us-map{position:relative;margin-top:2px}
+.us-map-svg{width:100%;height:auto;display:block;overflow:visible}
+.us-state{fill:#f4f4f6;stroke:#dededf;stroke-width:1;stroke-linejoin:round}
+.us-pin{cursor:pointer;transition:r .12s ease,fill .12s ease}
+.pin-ok{fill:#51489d;stroke:#fff;stroke-width:1.6}
+.pin-todo{fill:#b0b0b8;stroke:#fff;stroke-width:1.4}
+.us-pin:hover,.us-pin:focus{fill:#2f2a5e;outline:none;r:9}
+.pin-todo:hover,.pin-todo:focus{fill:#6b6b70}
+
+/* ── 供应商信息卡 ─────────────────────────────────────── */
+.vendor-card{position:fixed;inset:0;display:none;place-items:center;background:rgba(18,18,20,.55);z-index:70;padding:24px}
+.vendor-card.open{display:grid}
+.vc-panel{position:relative;display:grid;grid-template-columns:300px 1fr;max-width:780px;width:100%;max-height:84vh;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 24px 64px rgba(0,0,0,.3)}
+.vc-img{width:100%;height:100%;min-height:280px;object-fit:cover;border-radius:16px 0 0 16px;background:#f5f5f7}
+.vc-noimg{display:grid;place-items:center;align-content:center;gap:6px;background:#f5f5f7;color:#9a9aa2;font-size:.82rem;border-radius:16px 0 0 16px;min-height:280px;padding:16px;text-align:center}
+.vc-noimg small{font-size:.72rem;color:#b0b0b8}
+.vc-body{padding:22px 24px 18px;min-width:0}
+.vc-kicker{font-size:.62rem;letter-spacing:.14em;color:#9a9aa2}
+.vc-body h3{margin:6px 0 2px;font-size:1.1rem;line-height:1.35}
+.vc-city{margin:0 0 14px;color:#6b7280;font-size:.8rem}
+.vc-prec{margin-left:8px;font-size:.68rem;color:#8a8a92;background:#f5f5f5;border-radius:999px;padding:1px 7px}
+.vc-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.vc-list li{border-top:1px solid #f0f0f2;padding-top:11px}
+.vc-line{font-size:.88rem;color:#1a1a1a;margin-bottom:5px}
+.vc-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px}
+.vc-role{font-size:.72rem;color:#6b6b70}
+.vc-meta{font-size:.74rem;color:#8a8a92;line-height:1.5}
+.vc-meta small{display:block;color:#b0b0b8;font-size:.7rem}
+.vc-todo{margin-top:4px;font-size:.72rem;color:#8a6a00;background:#fff8e6;border-radius:6px;padding:3px 7px;display:inline-block}
+.vc-list a{display:inline-block;margin-top:5px;font-size:.74rem;color:#51489d}
+.vc-close{position:absolute;top:10px;right:12px;width:30px;height:30px;border:0;border-radius:50%;background:rgba(255,255,255,.9);color:#1a1a1a;font-size:1.15rem;line-height:1;cursor:pointer;z-index:2}
+.vc-close:hover{background:#f0f0f2}
+@media (max-width:760px){.vc-panel{grid-template-columns:1fr}.vc-img,.vc-noimg{min-height:180px;height:180px;border-radius:16px 16px 0 0}.sc-map-head{flex-direction:column;gap:8px}}
+.vc-figure{margin:0;position:relative;background:#f5f5f7;border-radius:16px 0 0 16px;overflow:hidden;display:flex;flex-direction:column}
+.vc-figure .vc-img{border-radius:0;flex:1;min-height:0;height:100%;object-fit:cover}
+.vc-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;font-size:.68rem;line-height:1.45;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.vc-figure figcaption a{color:#dcd6ff}
+@media (max-width:760px){.vc-figure{border-radius:16px 16px 0 0}}
