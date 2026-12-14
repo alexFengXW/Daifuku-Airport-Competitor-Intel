@@ -425,3 +425,56 @@ h2{color:#51489d}
 .dark .strategy-grid article a:hover,.dark .action-grid article a:hover{color:#fff}
 .dark .strategy-grid span,.dark .action-grid span{color:#9a9aa0}
 .financial-card.main-fin{border-top-color:#1a1a1a}
+
+/* ==== 2026-12-14：公司地点按类型分紫阶（总部→分支→办公室→工厂空心） ==== */
+.company-pin.entity-hq circle{fill:#443a8e}
+.company-pin.entity-office circle{fill:#8579c7}
+.company-pin.entity-branch circle{fill:#b8aee2}
+.company-pin.entity-plant circle{fill:#fff;stroke:#51489d;stroke-width:2}
+.company-pin.entity-hq:hover circle,.company-pin.entity-office:hover circle,
+.company-pin.entity-branch:hover circle,.company-pin.entity-plant:hover circle{fill:#1a1a1a;stroke:#1a1a1a}
+.company-legend i,.location-type:before{background:#8579c7}
+.company-legend .entity-hq i,.location-type.entity-hq:before{background:#443a8e}
+.company-legend .entity-office i,.location-type.entity-office:before{background:#8579c7}
+.company-legend .entity-branch i,.location-type.entity-branch:before{background:#b8aee2}
+.company-legend .entity-plant i,.location-type.entity-plant:before{background:#fff;box-shadow:inset 0 0 0 2px #51489d}
+.company-location .location-type{color:#51489d}
+.company-location .location-type.entity-branch{color:#7d70bd}
+/* ==== 2026-12-14：两张地图的标点统一改为紫色系 ==== */
+/* 项目地图：区域/机场聚合点 */
+.map-cluster circle,.map-cluster.region circle,.map-cluster.airport circle,.map-cluster.airport-group circle{
+  fill:#51489d;stroke:#fff;stroke-width:2.2;filter:drop-shadow(0 2px 5px #2c265755)}
+.map-cluster:hover circle,.map-cluster:focus-visible circle{fill:#7a6fbe;stroke:#fff}
+.map-cluster.selected circle{fill:#2c2657;stroke:#fff;stroke-width:2.6}
+.map-cluster.selected .cluster-count,.map-cluster:hover .cluster-count{fill:#fff}
+.map-pin{fill:#51489d;stroke:#fff;stroke-width:1.8}
+.map-pin:hover{fill:#7a6fbe}
+.map-pin.selected{fill:#2c2657;stroke:#fff;stroke-width:2.2}
+
+/* 分公司地图：区域聚合点与各类地点 */
+.company-pin.region circle{fill:#51489d;stroke:#fff;stroke-width:2.2}
+.company-pin.entity-hq circle{fill:#443a8e;stroke:#fff;stroke-width:1.8}
+.company-pin.entity-branch circle{fill:#8579c7;stroke:#fff;stroke-width:1.6}
+.company-pin.entity-office circle{fill:#b8aee2;stroke:#fff;stroke-width:1.4}
+.company-pin.entity-plant circle{fill:#fff;stroke:#51489d;stroke-width:2}
+.company-pin.entity-hq:hover circle,.company-pin.entity-branch:hover circle,
+.company-pin.entity-office:hover circle,.company-pin.entity-plant:hover circle,
+.company-pin.region:hover circle,.company-pin.selected circle{fill:#2c2657;stroke:#fff;stroke-width:2.2}
+.company-pin.region:hover .cluster-count,.company-pin.selected .cluster-count{fill:#fff}
+
+/* 图例与地点类型圆点 */
+.company-legend i,.location-type:before{background:#8579c7}
+.company-legend .entity-hq i,.location-type.entity-hq:before{background:#443a8e}
+.company-legend .entity-branch i,.location-type.entity-branch:before{background:#8579c7}
+.company-legend .entity-office i,.location-type.entity-office:before{background:#b8aee2}
+.company-legend .entity-plant i,.location-type.entity-plant:before{background:#fff;box-shadow:inset 0 0 0 2px #51489d}
+.company-pin-leader{stroke:#8a80c4}
+/* 时间线：线段与年份文字改紫色系（组织架构 / 机场业务形成路径） */
+.timeline{border-left-color:#51489d}
+.timeline div:before{background:#51489d}
+.timeline b{color:#51489d}
+.timeline li:before{background:#51489d}
+.timeline-event-body{border-left-color:#51489d}
+.timeline-event-body:before{background:#51489d;box-shadow:0 0 0 1px #51489d}
+.timeline-event>time{color:#51489d}
+.timeline-type{color:#51489d}
