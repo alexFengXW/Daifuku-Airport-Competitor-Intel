@@ -1,6 +1,7 @@
 /* Static renderer. The tracked SQLite file is canonical; intel.json is an export. */
 (() => {
   const $ = id => document.getElementById(id);
+  let supplyRows = [];   // 当前筛选后的供应链行，供导出复用
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safe = url => { const s=String(url==null?'':url).trim(); if(!s||/^(javascript|data|vbscript):/i.test(s)) return '#'; try { const u = new URL(s, location.href); return (u.protocol==='https:'||(u.protocol==='http:'&&u.origin===location.origin)) ? u.href : '#'; } catch { return '#'; } };
   const svgNS = 'http://www.w3.org/2000/svg';
@@ -99,6 +100,7 @@
   const svg = (tag,attrs={}) => {const e=document.createElementNS(svgNS,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,String(v)));return e;};
   const clamp = (n,low,high) => Math.max(low,Math.min(high,n));
   function clampCenter() {
+    // meet 模式下整幅世界地图都在视口内，缩放后按可视范围夹取中心
     const s=market.scale;
     market.center=[clamp(market.center[0],480/s,960-480/s),clamp(market.center[1],240/s,480-240/s)];
   }
@@ -111,6 +113,17 @@
     market.center=[market.center[0]+(anchor.x-480)*(1/old-1/s),market.center[1]+(anchor.y-240)*(1/old-1/s)];
     market.scale=s;clampCenter();updateMap();
   }
+  let resizeTimer=null;
+  function watchResize() {
+    window.addEventListener('resize',()=>{
+      clearTimeout(resizeTimer);
+      resizeTimer=setTimeout(()=>{
+        if(market){clampCenter();updateMap();}
+        if(typeof renderCompanyMap==='function'){clampCompanyCenter();renderCompanyMap();}
+      },160);
+    });
+  }
+
   function setupPanZoom() {
     const root=$('world-map');
     root.addEventListener('pointerdown',e=>{
@@ -121,7 +134,7 @@
       if(!dragStart||e.pointerId!==dragStart.id)return;
       const point=pointerPoint(e),dx=point.x-dragStart.point.x,dy=point.y-dragStart.point.y;
       if(!dragStart.moved && Math.hypot(dx,dy)<5)return;
-      if(!dragStart.moved){dragStart.moved=true;root.setPointerCapture(e.pointerId);root.classList.add('dragging');}
+      if(!dragStart.moved){dragStart.moved=true;try{root.setPointerCapture(e.pointerId);}catch(err){root.classList.add('dragging');}}
       market.center=[dragStart.center[0]-dx/dragStart.scale,dragStart.center[1]-dy/dragStart.scale];
       clampCenter();updateMap();e.preventDefault();
     });
@@ -160,6 +173,7 @@
     });
     root.append(svg('g',{id:'map-markers'}));
     setupPanZoom();
+    watchResize();
     updateMap();
   }
   function selectRegion(region) {
@@ -380,7 +394,7 @@
       if(!companyDrag||companyDrag.id!==e.pointerId)return;
       const p=companyPointer(e),dx=p.x-companyDrag.point.x,dy=p.y-companyDrag.point.y;
       if(!companyDrag.moved&&Math.hypot(dx,dy)<5)return;
-      if(!companyDrag.moved){companyDrag.moved=true;root.setPointerCapture(e.pointerId);root.classList.add('dragging');}
+      if(!companyDrag.moved){companyDrag.moved=true;try{root.setPointerCapture(e.pointerId);}catch(err){root.classList.add('dragging');}}
       companyMap.center=[companyDrag.center[0]-dx/companyDrag.scale,companyDrag.center[1]-dy/companyDrag.scale];clampCompanyCenter();renderCompanyMap();e.preventDefault();
     });
     const end=e=>{if(!companyDrag||companyDrag.id!==e.pointerId)return;if(companyDrag.moved){companyDraggedAt=performance.now();if(root.hasPointerCapture(e.pointerId))root.releasePointerCapture(e.pointerId);}root.classList.remove('dragging');companyDrag=null;};
@@ -423,6 +437,7 @@
       $('sc-count').textContent=`显示 ${rows.length} / ${pool.length} 条 · ${unique(rows.map(r=>r.name)).length} 家供应商 · ${supplyState.supplyOnly?`供方口径（确证 ${firm} 条 / 全部 ${all.length} 条）`:`含同场参与方（全部 ${all.length} 条）`}`;
       if($('sc-total')){$('sc-total').textContent=pool.length;$('sc-vendors').textContent=unique(pool.map(r=>r.name)).length;$('sc-airports').textContent=unique(pool.map(r=>r.airport)).length;}
       if($('sc-summary')){$('sc-summary').textContent=supplyState.supplyOnly?`仅统计与大福有供货或分包关系的主体：确证 ${firm} 条、待核 ${pool.length-firm} 条；另有 ${all.length-pool.length} 条同场设计方/总包/顾问已隐藏，取消勾选「只看供方」即可展开。`:`当前显示全部 ${all.length} 条，其中 ${all.length-pool.length} 条为同场设计方、总包、顾问或竞标对手，不构成大福的供应链。`;}
+      supplyRows = rows;
       const body=$('sc-body');
       body.replaceChildren(...rows.map(r=>{
         const tr=document.createElement('tr');tr.className='sc-row';
@@ -463,6 +478,32 @@
         ['sc-region','sc-airport','sc-role','sc-hq','sc-relation','sc-evidence'].forEach(id=>{if($(id))$(id).value='全部';});
         $('sc-q').value='';renderSupply();
       });
+      if($('sc-export')){
+        $('sc-export').addEventListener('click',()=>{
+          const rows=supplyRows||[];
+          if(!rows.length){alert('当前筛选没有可导出的记录');return;}
+          if(!window.XlsxLite){alert('导出组件未加载，请刷新页面重试');return;}
+          const headers=['供应商','与大福关系','负责环节','项目','机场','参与时间','金额','金额口径','供应商属地','总部','证据级别','待核实','说明','消息来源'];
+          const data=rows.map(r=>[r.name,r.relation_group,r.role_group,r.project,r.airport,r.period,r.amount,
+            r.amount_basis,r.hq_country,r.hq,r.evidence_level,r.todo||'',r.summary,r.source_url]);
+          const filters=[['导出时间',new Date().toLocaleString('zh-CN')],
+            ['区域',supplyState.region],['项目机场',supplyState.airport],['负责环节',supplyState.role],
+            ['供应商属地',supplyState.hq],['与大福关系',supplyState.relation],['证据级别',supplyState.evidence],
+            ['关键词',supplyState.q||'（空）'],['只看供方',supplyState.supplyOnly?'是':'否'],
+            ['导出条数',rows.length],['供应商家数',unique(rows.map(r=>r.name)).length],
+            ['口径','金额为逐项目授标额或报价计划，不等于大福合同额；金额未知一律写「未披露」']];
+          const bytes=window.XlsxLite.build([
+            {name:'供应链明细',rows:[headers].concat(data),widths:[26,22,18,34,8,20,12,34,12,20,22,24,60,52]},
+            {name:'筛选与口径',rows:[['项目','值']].concat(filters),widths:[16,90]}
+          ]);
+          const d=new Date(), pad=n=>String(n).padStart(2,'0');
+          const name=`大福供应链_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}.xlsx`;
+          const blob=new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+          const url=URL.createObjectURL(blob), a=document.createElement('a');
+          a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(()=>URL.revokeObjectURL(url),3000);
+        });
+      }
       renderSupply();
     }
     const companyCountries=unique(data.company_locations.map(l=>l.country_code)).length;
